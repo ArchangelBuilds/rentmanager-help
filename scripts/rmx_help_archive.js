@@ -101,8 +101,31 @@ async function readJsonIfExists(file, fallback) {
   }
 }
 
+// One dropped connection used to abort the whole crawl (Dec 1, 2026: "fetch failed" at page
+// 2211 of 2630). Retry network errors and 429/5xx responses with a growing wait before giving up.
+const RETRY_WAITS_MS = [2000, 5000, 15000, 30000, 60000];
+
+async function fetchWithRetry(url, options) {
+  for (let attempt = 0; ; attempt += 1) {
+    try {
+      const res = await fetch(url, options);
+      if ((res.status === 429 || res.status >= 500) && attempt < RETRY_WAITS_MS.length) {
+        console.error(`retry ${attempt + 1}/${RETRY_WAITS_MS.length} after ${res.status} for ${url}`);
+      } else {
+        return res;
+      }
+    } catch (error) {
+      if (attempt >= RETRY_WAITS_MS.length) {
+        throw new Error(`${error.message} for ${url} after ${attempt + 1} attempts`, { cause: error });
+      }
+      console.error(`retry ${attempt + 1}/${RETRY_WAITS_MS.length} after "${error.message}" for ${url}`);
+    }
+    await new Promise((resolve) => setTimeout(resolve, RETRY_WAITS_MS[attempt]));
+  }
+}
+
 async function fetchText(url) {
-  const res = await fetch(url, {
+  const res = await fetchWithRetry(url, {
     headers: {
       'user-agent': 'OpenClaw RMX help archiver (+local operator controlled)',
       accept: 'text/html,application/xhtml+xml,application/xml,text/xml,text/plain,*/*',
@@ -115,7 +138,7 @@ async function fetchText(url) {
 }
 
 async function fetchPageMetadata(url) {
-  const res = await fetch(url, {
+  const res = await fetchWithRetry(url, {
     method: 'HEAD',
     headers: {
       'user-agent': 'OpenClaw RMX help archiver (+local operator controlled)',
@@ -168,7 +191,7 @@ function mergeValidators(previous, current) {
 }
 
 async function fetchBytes(url) {
-  const res = await fetch(url, {
+  const res = await fetchWithRetry(url, {
     headers: {
       'user-agent': 'OpenClaw RMX help archiver (+local operator controlled)',
       accept: 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8',
