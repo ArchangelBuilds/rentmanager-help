@@ -12,8 +12,10 @@ A bank reconciliation is an essential business process that involves comparing y
  Privilege
  Column
 
- Banks/Checks
+ Banks / Checks
+
  Reconciled transactions
+
  Add
 
  For more information, refer to Control User Access .
@@ -76,8 +78,10 @@ The transactions from the bank statement display in the Imported Transactions se
  Privilege
  Column
 
- Banks/Checks
+ Banks / Checks
+
  Bank deposits
+
  Add
 
  For more information, refer to Control User Access .
@@ -95,7 +99,9 @@ The transactions from the bank statement display in the Imported Transactions se
  Column
 
  Accounting
+
  Journal entries
+
  Add, View
 
  For more information, refer to Control User Access .
@@ -110,8 +116,10 @@ The transactions from the bank statement display in the Imported Transactions se
  Privilege
  Column
 
- Banks/Checks
+ Banks / Checks
+
  Checks
+
  View, Add
 
  For more information, refer to Control User Access .
@@ -126,8 +134,10 @@ The transactions from the bank statement display in the Imported Transactions se
  Privilege
  Column
 
- Banks/Checks
+ Banks / Checks
+
  Override sequential check number enforcement
+
  Enabled
 
  For more information, refer to Checks/Bills General (System Preferences) .
@@ -144,8 +154,10 @@ Alternatively, click Save For Later if you do not wish to complete the process a
  Privilege
  Column
 
- Banks/Checks
+ Banks / Checks
+
  Reconciled transactions
+
  Add, Edit
 
  For more information, refer to Control User Access .
@@ -195,7 +207,9 @@ Alternatively, click Save For Later if you do not wish to complete the process a
  Column
 
  Accounting
+
  Journal entries
+
  Add, View
 
  For more information, refer to Control User Access .
@@ -253,7 +267,7 @@ Alternatively, click Save For Later if you do not wish to complete the process a
  To disburse the amount of the service charge, do the following:
 
  -
- In the Service Charges section header, click arrow_forward Disburse Amount .
+ In the Service Charges section header, click arrow_forward   Disburse Amount .
 The Disburse Amount pop-up displays.
 
  -
@@ -290,7 +304,9 @@ A service charge line item is created for each property, unit, or GL account bas
  Column
 
  Accounting
+
  Journal entries
+
  Add, View
 
  For more information, refer to Control User Access .
@@ -339,7 +355,7 @@ A service charge line item is created for each property, unit, or GL account bas
  Enter the amount of the interest transaction to allocate to the selected property (and unit, if applicable).
 
  -
- Add as many lines for additional interest transactions as needed. Optionally, you can click arrow_forward Duplicate to create a copy of an existing line item, which is added to the list with the same information prepopulated to save time.
+ Add as many lines for additional interest transactions as needed. Optionally, you can click arrow_forward   Duplicate to create a copy of an existing line item, which is added to the list with the same information prepopulated to save time.
 
  Option 2: Disburse Interest Amount
 
@@ -443,8 +459,10 @@ Alternatively, click Save For Later if you do not wish to complete the process a
  Privilege
  Column
 
- Banks/Checks
+ Banks / Checks
+
  Reconciled transactions
+
  Add, Edit
 
  For more information, refer to Control User Access .

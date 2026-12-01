@@ -121,7 +121,7 @@ There are many actions and procedures you perform in Rent Manager on a regular b
 
  Payables
 
- Payables privileges provide access to bill paying features, such as adding and updating bills, adding and updating credit card transactions, adding vendors and updating vendor transactions, adjusting Vendor 1099 reports, and using AvidInvoice and AvidPay functions.
+ Payables privileges provide access to bill paying features, such as adding and updating bills, adding and updating credit card transactions, adding vendors and updating vendor transactions, adjusting Vendor 1099 reports, and using AvidInvoice and VendorPay functions.
 
  For more information, refer to Payables Privilege Group .
 

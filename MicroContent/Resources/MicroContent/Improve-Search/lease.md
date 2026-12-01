@@ -16,8 +16,10 @@ From a tenant's View Leases pop-up, you can add, edit, renew, and delete leases 
  Privilege
  Column
 
- Tenants/Prospects
+ Tenants / Prospects
+
  Tenants
+
  View
 
  For more information, refer to Control User Access .

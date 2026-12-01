@@ -43,7 +43,9 @@ Read-only users can view information in Rent Manager , but they cannot change an
  Column
 
  System
+
  Manage all users and privileges
+
  View, Edit
 
  For more information, refer to Control User Access .
@@ -98,8 +100,10 @@ The user's details page displays.
  Privilege
  Column
 
- Letter/Email Templates/Reports/Packets
- Letter/Email templates/packets
+ Letter / Email Templates / Reports / Packets
+
+ Letter / Email templates / packets
+
  View
 
  For more information, refer to Control User Access .

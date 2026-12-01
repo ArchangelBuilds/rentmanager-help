@@ -10,13 +10,15 @@ In Rent Manager , prospects are potential tenants. These individuals express int
  Privilege
  Column
 
- Tenants/Prospects
+ Tenants / Prospects
+
  Prospects
+
  View, Edit
 
- For more information, refer to Control User Access .
+ For more information, refer to Control User Access
 
- A prospect's details page allows you to view and update information about an individual prospect. To view a prospect's information, go to arrow_forward Rental Info arrow_forward General arrow_forward Prospects and select a prospect from the list.
+ A prospect's details page allows you to view and update information about an individual prospect. To view a prospect's information, go to arrow_forward Rental Info arrow_forward General arrow_forward Prospect Detail .
 
  The following tiles display by default. If a custom layout is applied to your details page, you might not see all of the following tiles. For more information about creating and assigning layouts, refer to My Layouts (Page) and System Layouts (Page) .
 
@@ -25,6 +27,8 @@ In Rent Manager , prospects are potential tenants. These individuals express int
  More Information
 
  Some Rent Manager integrations may display additional banners of information below the scoreboard regarding the feature.
+
+ To access the quick action prospect list, click to the left of the scoreboard. This allows you to easily switch between prospect accounts from within a prospect record so that you can complete tasks without leaving the page. The prospect list also features right-click and bulk select actions to complete tasks faster without unnecessary navigation and filtering options so you can reprioritize your work without losing your place. Additionally, you can customize the order in which prospects display in the list (e.g., account number, address, name, unit, property, etc.). For more information on filters and bulk actions, refer to Prospect Register (Page) .
 
  Addresses
 
@@ -368,7 +372,7 @@ In Rent Manager , prospects are potential tenants. These individuals express int
 
  Screening/Verification
 
- Information about a completed prospect screening, including credit, criminal, and eviction history. If you have Income and ID Verification through AmRent , the status of each verification process also displays. Additionally, click Run Screening to begin the screening or verification process for the prospect.
+ Information about a completed prospect screening, including credit, criminal, and eviction history. If you have Income and ID Verification through AmRent , the status of each verification process and, if applicable, the date that the screening report was last Updated also displays. Additionally, click Run Screening to begin the screening or verification process for the prospect.
 
  Related Preferences
 
@@ -431,11 +435,13 @@ In Rent Manager , prospects are potential tenants. These individuals express int
  Column
 
  Service Manager
+
  Workflow Projects
+
  View
 
  For more information, refer to Control User Access .
 
  If the prospect is linked to an active workflow, this tile displays each stage of that workflow process and the number of steps that are completed for each stage. Additionally, you can view each step and its assigned user by clicking to display the Workflow Project Overview .
 
- This tile displays only if the associated workflow project was created from a template with the Show workflow projects on prospect details option enabled. For more information, refer to Workflow Template Details (Pop-Up) .
+ This tile displays only if the associated workflow project was created from a template with the Show workflow projects on prospect details option enabled. For more information, refer to Workflow Template Details (Page) .

@@ -219,13 +219,21 @@ Scripting is Rent Manager 's command-based language that gives you read-only acc
 
  Both FirstDayOfMonth and LastDayOfMonth have one optional parameter each for determining the date that you want to examine. If no value is set, today's date is assumed.
 
- [TotalCharged("RC",FirstDayOfMonth(DateAdd("m",-1)),LastDayOfMonth(DateAdd("m",-1))]
+ [TotalCharged("RC",FirstDayOfMonth(DateAdd("m",-1)),
+
+ LastDayOfMonth(DateAdd("m",-1))]
 
  In this script, an optional parameter was specified for the FirstDayOfMonth and LastDayOfMonth functions. In both cases, the DateAdd was used, which has its own collection of parameters. The purpose of DateAdd is to add or subtract a certain period time from a date. In this script, the DateAdd function subtracts one month from the current date, and then the FirstDayOfMonth function takes the resulting day and changes it to be the first day of that month. This new script displays the total amount of rent charges posted to a specific tenant last month.
 
  Variables
 
  Variables store data and can be used throughout a script when you need that value either displayed or used in a calculation. Variables always begin with a dollar sign. You must set an initial value for any variable you create. It's possible to have scripts later in a template that change the value of the stored variable.
+
+ Comparison operators are used in condition parameters, such as the parameters in If and While, to establish how Rent Manager evaluates the parameter values and if TruePart or FalsePart should be returned.
+
+ More Information
+
+ When using variables with conditional parameters, such as the parameters in If and While, you can establish how Rent Manager evaluates the parameter values and determines the result that should be returned. For example, you can enter ++ to add one to the variable's value, or enter -- to subtract one from its value. For more information, refer to If Function (Script) and While Function (Script) .
 
  [$counter=0]
 
@@ -245,13 +253,13 @@ Scripting is Rent Manager 's command-based language that gives you read-only acc
 
  More Information
 
- Notice that the variables in these examples are not in double quotes. If $chargetype is placed within double quotes, Rent Manager looks for a charge type literally named $chargetype, which doesn't exist.
+ Notice that the variables in these examples are not in double quotes. If $chargetype is placed within double quotes, Rent Manager looks for a charge type literally named $chargetype, which does not exist.
 
  System Variables
 
  System variables work the same as user variables, but these variables are already created by Rent Manager and cannot be changed by you. Certain functions have reserved system variables that can be used as special parameters in the function, and other tools, like Report Writer , have system variables that can be used in custom reports.
 
- System variables always begin with a dollar sign followed by an underscore: $_ . For example, $_asof is a system variable in Report Writer that always contains the date selected by the user in the report options of a report.
+ System variables always begin with a dollar sign followed by an underscore: $_ . For example, $_asof is a system variable in Report Writer that always contains the date selected by the user in the report options of a report. For more information, refer to Scripting System Variables .
 
  [Tenant.Balance($_asof)]
 

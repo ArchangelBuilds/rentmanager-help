@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Class (Script)</title>
+  <style>
+    body { color: #202428; font-family: Arial, Helvetica, sans-serif; line-height: 1.5; margin: 0; background: #f7f8fa; }
+    main { box-sizing: border-box; max-width: 980px; margin: 0 auto; padding: 32px 24px 56px; background: #fff; min-height: 100vh; }
+    .source { color: #5d6873; font-size: 13px; margin: 0 0 24px; overflow-wrap: anywhere; }
+    h1, h2, h3, h4 { color: #13314c; line-height: 1.2; }
+    img { max-width: 100%; height: auto; }
+    table { border-collapse: collapse; max-width: 100%; overflow-x: auto; }
+    th, td { border: 1px solid #d7dde3; padding: 6px 8px; vertical-align: top; }
+    th { background: #eef3f7; }
+    code, pre { background: #f1f3f5; border-radius: 4px; }
+    pre { overflow-x: auto; padding: 12px; }
+    a { color: #006da8; }
+  </style>
+</head>
+<body>
+<main>
+  <p class="source">Source: <a href="https://rmxhelp.rentmanager.com/Topics/Express/Scripts/Class/Contact.htm">https://rmxhelp.rentmanager.com/Topics/Express/Scripts/Class/Contact.htm</a></p>
+
+                                                        <h1 id="ContactClassScript" data-magellan-target="ContactClassScript"><a name="aanchor2058"></a>
+                                                            <a name="kanchor2051"></a><a name="H1"></a>Contact Class (Script)</h1>
+                                                        <p>This class examines contacts on tenant, prospect, or vendor accounts. When this class is preceded by the Tenant, Prospect, or Vendor class, it can be followed either by a contact-level scripting function or another class associated with the contact. This class can also be preceded by the Owner class. However, these classes can only use a subset of the available functions.</p>
+                                                        <table style="width: 100%;mc-table-style: url('../../../../Resources/Tablestyles/Script.css');margin-left: auto;margin-right: auto;" class="TableStyle-Script" cellspacing="0">
+                                                            <col class="TableStyle-Script-Column-Header" />
+                                                            <col class="TableStyle-Script-Column-Column2" />
+                                                            <tbody>
+                                                                <tr class="TableStyle-Script-Body-Body1">
+                                                                    <td class="TableStyle-Script-BodyE-Header-Body1" role="rowheader">Example</td>
+                                                                    <td class="TableStyle-Script-BodyD-Column2-Body1">
+                                                                        <p class="Formula">[Tenant().Contact().Email]</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Script-Body-Body1">
+                                                                    <td class="TableStyle-Script-BodyB-Header-Body1" role="rowheader">Result</td>
+                                                                    <td class="TableStyle-Script-BodyA-Column2-Body1">
+                                                                        <p>Displays the <span class="Field">Email</span> address of the first contact listed on the tenant's account.</p>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <table style="width: 100%;mc-table-style: url('../../../../Resources/Tablestyles/Script.css');margin-left: auto;margin-right: auto;" class="TableStyle-Script" cellspacing="0">
+                                                            <col class="TableStyle-Script-Column-Header" />
+                                                            <col class="TableStyle-Script-Column-Column2" />
+                                                            <tbody>
+                                                                <tr class="TableStyle-Script-Body-Body1">
+                                                                    <td class="TableStyle-Script-BodyE-Header-Body1" role="rowheader">Example</td>
+                                                                    <td class="TableStyle-Script-BodyD-Column2-Body1">
+                                                                        <p class="Formula">[Prospect().Contact().FirstName]</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Script-Body-Body1">
+                                                                    <td class="TableStyle-Script-BodyB-Header-Body1" role="rowheader">Result</td>
+                                                                    <td class="TableStyle-Script-BodyA-Column2-Body1">
+                                                                        <p>Displays the <span class="Field">First Name</span> of the first contact listed on the prospect's account.</p>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <table style="width: 100%;mc-table-style: url('../../../../Resources/Tablestyles/Script.css');margin-left: auto;margin-right: auto;" class="TableStyle-Script" cellspacing="0">
+                                                            <col class="TableStyle-Script-Column-Header" />
+                                                            <col class="TableStyle-Script-Column-Column2" />
+                                                            <tbody>
+                                                                <tr class="TableStyle-Script-Body-Body1">
+                                                                    <td class="TableStyle-Script-BodyE-Header-Body1" role="rowheader">Example</td>
+                                                                    <td class="TableStyle-Script-BodyD-Column2-Body1">
+                                                                        <p class="Formula">[Prospect().Contact().IncomeVerification().Status]</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Script-Body-Body1">
+                                                                    <td class="TableStyle-Script-BodyB-Header-Body1" role="rowheader">Result</td>
+                                                                    <td class="TableStyle-Script-BodyA-Column2-Body1">
+                                                                        <p>Displays the income verification <span class="Field">Status</span> for the first contact listed on the prospect's account.</p>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <h2 id="ClassParameter" data-magellan-target="ClassParameter"><a name="H2_1"></a>Class Parameter</h2>
+                                                        <p>This class can be passed a single, optional parameter: an index.</p>
+                                                        <h3><a name="H3_1"></a>Index</h3>
+                                                        <p>An index allows you to return information about a specific contact on an account by using a number to identify each contact listed. For example, if there are three contacts listed on a tenant's account, they are referenced by indexes 0, 1, and 2. You can specify which contact you want <span class="mc-variable Products.RM variable">Rent Manager</span> to return information about by referencing an index in your script. If no index is specified, <span class="mc-variable Products.RM variable">Rent Manager</span> defaults to an index of 0, which represents the first contact in the list.</p>
+                                                        <div class="info">
+                                                            <p class="label1">More Information</p>
+                                                            <p>An index can be specified only for the Contact class if it is preceded by the Tenant, Vendor, or Prospect class. If it is preceded by the Owner class, no index can be specified.</p>
+                                                        </div>
+                                                        <p class="Example">[Tenant().Contact(1).FirstName]</p>
+                                                        <p>Displays the <span class="Field">First Name</span> of the second contact listed on the tenant's account.</p>
+                                                        <p class="Example">[Tenant().Contact(2).LastName]</p>
+                                                        <p>Display the <span class="Field">Last Name</span> of the third contact listed on the tenant's account.</p>
+                                                        <h2 id="RecommendedClasses" data-magellan-target="RecommendedClasses"><a name="H2_2"></a>Recommended Classes</h2>
+                                                        <p data-mc-conditions="Scripting.Exclude-Content">This class is often followed by one of these recommended classes. Adding an additional class lets you use a function in the additional class.</p>
+                                                        <p data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type,Scripting.Financial-Property,Scripting.Home,Scripting.Ownership"><span class="Required"><span class="Formula">Class().</span></span> represents a required parent class. If the parent class is not defined at the beginning of your script, <span class="mc-variable Products.RM variable">Rent Manager</span> defaults to the most appropriate class based on the location of the script.</p>
+                                                        <p><span class="Required"><span class="Formula">Function</span></span> represents a scripting function that must be inserted into the script. For a complete list of functions, refer to <a href="../Functions.html">Script Functions</a>.</p>
+                                                        <div data-mc-conditions="Scripting.Exclude-Content">
+                                                            <div class="info" data-mc-conditions="Scripting.Contact">
+                                                                <p class="label1">More Information</p>
+                                                                <p>If the class is preceded by the Owner class, you can only follow with the PhoneNumber class.</p>
+                                                            </div>
+                                                        </div>
+                                                        <table style="width: 100%;mc-table-style: url('../../../../Resources/Tablestyles/Standard.css');" class="TableStyle-Standard" cellspacing="0">
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <thead>
+                                                                <tr class="TableStyle-Standard-Head-Header1">
+                                                                    <th class="TableStyle-Standard-HeadE-Column1-Header1">Class</th>
+                                                                    <th class="TableStyle-Standard-HeadD-Column1-Header1">Description</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Tenant,Scripting.Contact,Scripting.Owner,Scripting.Property,Scripting.Prospect,Scripting.Unit,Scripting.Vendor,Scripting.Contact-By-Type,Scripting.Financial-Property,Scripting.Owner-Prospect,Scripting.Partner,Scripting.Primary-Owner">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="Address.html">Address</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().Address().<span class="Required">Function</span>]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">This class retrieves address data from the <span class="Section">Addresses</span> section on the <span class="Window">View Contacts</span> pop-up for the tenant or prospect account.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="Income-Verification.html">Income Verification</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().IncomeVerification().<span class="Required">Function</span>]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">This class retrieves income verification data from a contact listed on the <span class="Window">View Contacts</span> pop-up for the tenant or prospect account.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type,Scripting.Property,Scripting.Financial-Property,Scripting.Owner-Prospect,Scripting.Prospect,Scripting.Vendor,Scripting.Owner,Scripting.Tenant">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="Phone-Number.html">Phone Number</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().PhoneNumber().<span class="Required">Function</span>]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">This class retrieves phone number data for vendor or owner account, or from a contact listed on the <span class="Window">View Contacts</span> pop-up for the tenant or prospect account.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyB-Column1-Body1">
+                                                                        <p><a href="Screening.html">Screening</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyA-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().Screening.<span class="Required">Function</span>]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">This class retrieves screening data for a contact listed on the <span class="Window">View Contacts</span> pop-up for the tenant or prospect account.</p>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <h2 id="AvailableFunctions" data-magellan-target="AvailableFunctions"><a name="H2_3"></a>Available Functions</h2>
+                                                        <p data-mc-conditions="Scripting.Exclude-Content">This class can be followed by any of these scripting functions. Functions with parameters are hyperlinked in the table below.</p>
+                                                        <p data-mc-conditions="Scripting.Address,Scripting.Contact,Scripting.Contact-By-Type,Scripting.Financial-Property,Scripting.Home,Scripting.Management-Company,Scripting.Marketing,Scripting.Pet,Scripting.Phone-Number,Scripting.Screening,Scripting.Service-Manager,Scripting.Ownership,Scripting.Primary-Owner,Scripting.Reservation"><span class="Required"><span class="Formula">Class().</span></span> represents a required parent class. If the parent class is not defined at the beginning of your script, <span class="mc-variable Products.RM variable">Rent Manager</span> defaults to the most appropriate class based on the location of the script.</p>
+                                                        <div data-mc-conditions="Scripting.Exclude-Content">
+                                                            <div class="info" data-mc-conditions="Scripting.Contact">
+                                                                <p class="label1">More Information</p>
+                                                                <p>If you are using an owner-type letter template, the Contact class can either be followed by the PhoneNumber class or the Email function.</p>
+                                                            </div>
+                                                        </div>
+                                                        <table style="width: 100%;mc-table-style: url('../../../../Resources/Tablestyles/Standard.css');" class="TableStyle-Standard" cellspacing="0">
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <thead>
+                                                                <tr class="TableStyle-Standard-Head-Header1">
+                                                                    <th class="TableStyle-Standard-HeadE-Column1-Header1">Function</th>
+                                                                    <th class="TableStyle-Standard-HeadD-Column1-Header1">Description</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Active</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[<span class="Required">Class().</span>Contact().Active]</p>
+                                                                        <p>Displays whether the contact has <span class="Field">Active</span> checked on the <span class="Window">View Contacts</span> pop-up. The function displays <span class="Input">True</span> if the contact is active. Otherwise, <span class="Input">False</span> displays.</p>
+                                                                        <div class="warning">
+                                                                            <p class="label1">Warning</p>
+                                                                            <p>The Active function applies only when it is used with the Tenant or Prospect classes.</p>
+                                                                        </div>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Tenant,Scripting.Owner,Scripting.Owner-Prospect,Scripting.Primary-Owner,Scripting.Property,Scripting.Unit,Scripting.Vendor,Scripting.Prospect">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Address Count</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().AddressCount]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the total number of addresses entered on the <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type,Scripting.Pet">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Age</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <div id="microcontent9">
+                                                                            <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().Age]</p>
+                                                                            <p data-mc-conditions="Scripting.Contact">Displays the age of the contact based on the <span class="Field">Birthday</span> field.</p>
+                                                                        </div>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type,Scripting.Screening">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Annual Income</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().AnnualIncome]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">Annual Income</span> of the contact as entered on the <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type,Scripting.Screening,Scripting.Income-Verification">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Birth Date</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().BirthDate]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the contact's <span class="Field">Birthday</span> as entered on the <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Board-Member-Status.html">Board Member Status</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[<span class="Required">Class().</span>Contact().BoardMemberStatus()]</p>
+                                                                        <p>Displays whether or not the association board member is currently active, was active, or will be active.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Board-Role.html">Board Role</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[<span class="Required">Class().</span>Contact().BoardRole()]</p>
+                                                                        <p>Displays the role of the association board member.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Board-Term-End.html">Board Term End</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[<span class="Required">Class().</span>Contact().BoardTermEnd()]</p>
+                                                                        <p>Displays the term end date of the association board member.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Board-Term-Start.html">Board Term Start</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[<span class="Required">Class().</span>Contact().BoardTermStart()]</p>
+                                                                        <p>Displays the term start date of the association board member.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Car</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().Car]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">Vehicle</span> as entered on the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Asset,Scripting.Financial-Property,Scripting.Financial-Unit,Scripting.Home,Scripting.Tenant,Scripting.Owner,Scripting.Owner-Prospect,Scripting.Property,Scripting.Unit,Scripting.Vendor,Scripting.Renewal-Offers,Scripting.Primary-Owner,Scripting.Reservation,Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Comment</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().Comment()]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the text entered in the <span class="Section">Comment</span> section of the vendor's contact.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Committee-Name.html">Committee Name</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[<span class="Required">Class().</span>Contact().CommitteeName()]</p>
+                                                                        <p>Displays the name of the committee to which the contact was added.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Contact ID</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().ContactID]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the system-generated identification number of the contact.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type,Scripting.Financial-Property,Scripting.Owner-Prospect,Scripting.Property,Scripting.Income-Verification">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Email</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().Email]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">Email</span> as entered on the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Employer</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().Employer]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">Employer</span> as entered on the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Federal Tax ID</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().FederalTaxID]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">Soc Sec#</span> on the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type,Scripting.Screening,Scripting.Tenant,Scripting.Income-Verification">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>First Name</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <div id="microcontent70">
+                                                                            <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().FirstName]</p>
+                                                                            <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">First Name</span> as entered on the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                        </div>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Full-Name.html">Full Name</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().FullName()]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays information from the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Greeting Name</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().GreetingName]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">First Name</span> and <span class="Field">Last Name</span> as entered on the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.System,Scripting.Financial-Property,Scripting.Property,Scripting.Pet,Scripting.Violation">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Image.html">Image</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().Image(Contact.ImagePath)]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the image uploaded to the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Image Path</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().ImagePath]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the file path of the image uploaded to the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Asset,Scripting.Contact,Scripting.Current-User,Scripting.Eviction,Scripting.Home,Scripting.Job,Scripting.Loan,Scripting.Owner,Scripting.Owner-Prospect,Scripting.Primary-Owner,Scripting.Property,Scripting.Prospect,Scripting.Service-Manager,Scripting.System,Scripting.Tenant,Scripting.Unit,Scripting.Vendor">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Image-User-Defined-Field.html">Image User Defined Field</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().ImageUserDefinedField()]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the image in the specified image UDF for the contact.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Is-Board-Member.html">Is Board Member</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[<span class="Required">Class().</span>Contact().IsBoardMember()]</p>
+                                                                        <p>Displays whether or not the contact is an active association board member in <span class="mc-variable Products.RM12 variable">Rent Manager 12</span>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Is Committee Member</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <div id="microcontent87">
+                                                                            <p class="Formula">[<span class="Required">Class().</span>Contact().IsCommitteeMember]</p>
+                                                                            <p>Displays whether or not the contact is an association committee member in <span class="mc-variable Products.RM12 variable">Rent Manager 12</span>.</p>
+                                                                        </div>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Is Primary</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().IsPrimary]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays <span class="Input">1</span> if the contact is checked as <span class="Field">Primary</span> on the <span class="Window">View Contacts</span> pop-up. Otherwise, displays <span class="Input">0</span>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Tenant,Scripting.Contact-By-Type,Scripting.Screening,Scripting.Income-Verification">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Last Name</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().LastName]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">Last Name</span> as entered on the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>License</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().License]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">License</span> number as entered on the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Screening,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Middle Name</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().MiddleName]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">Middle Name</span> as entered on the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Owner,Scripting.Primary-Owner,Scripting.Owner-Prospect,Scripting.Property,Scripting.Financial-Property,Scripting.Unit,Scripting.Financial-Unit,Scripting.Unit-Type,Scripting.Asset,Scripting.Home,Scripting.Pet,Scripting.Stage,Scripting.Job,Scripting.Vendor,Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">Name</td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().Name]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">Name</span> as entered on the contact.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Owner-Prospect,Scripting.Property">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">Phone Number Count</td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().PhoneNumberCount]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the total count of phone numbers as entered on contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Tenant,Scripting.Contact">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">Screening Count</td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().ScreeningCount]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the number of screening reports on the contact’s <span class="Window">History/Notes</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Show On Bill</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().ShowOnBill]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays <span class="Input">1</span> if <span class="Field">Show On Statement/Labels</span> is checked on the contact's <span class="Window">View Contacts</span> pop-up. Otherwise, <span class="Input">0</span>displays.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Asset,Scripting.Contact-By-Type,Scripting.Home">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Type Description</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().TypeDescription]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">Description</span> as entered on the <span class="Window">Contact Types Details</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Contact-By-Type">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Type Name</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().TypeName]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the <span class="Field">Type</span> name selected on the contact's <span class="Window">View Contacts</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Tenant,Scripting.System,Scripting.Loan,Scripting.Asset,Scripting.Current-User,Scripting.Home,Scripting.Owner,Scripting.Owner-Prospect,Scripting.Prospect,Scripting.Primary-Owner,Scripting.Renewals,Scripting.Service-Manager,Scripting.Unit,Scripting.Vendor,Scripting.Property,Scripting.Lease,Scripting.Job,Scripting.Eviction">
+                                                                    <td class="TableStyle-Standard-BodyB-Column1-Body1">
+                                                                        <p><a href="../Functions/User-Defined-Field.html">User Defined Field</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyA-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Contact">[<span class="Required">Class().</span>Contact().UserDefinedField()]</p>
+                                                                        <p data-mc-conditions="Scripting.Contact">Displays the value of a contact-type user defined field (UDF). The <span class="Field">Name</span> of the desired UDF must be specified as a parameter. An example is shown below.</p>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                    
+</main>
+</body>
+</html>

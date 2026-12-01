@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" lang="en-us" xml:lang="en-us" class="_Skins_Top_Navigation" data-mc-search-type="Stem" data-mc-help-system-file-name="Default.xml" data-mc-path-to-help-system="../../../" data-mc-output-analytics-server="https://lcs202202281700482.api.madcapcentral.com/" data-mc-output-analytics-topic-id="1xBCeJNnhjAPyXZp0OqabpHvWdZB8I86vlAtwWUMkh0C31xc1Ixy+Uv90OuQetJV0vTDrc4d3gZiR668T5rz0iKrRM/Og+XROwLgQQbfuteWCOYiY2NIlXNTL3U8yaE2/3e/eWnFY2hlnmvk1aeYQ93FDmkFcw0Efw/slMarbmc=" data-mc-has-content-body="True" data-mc-searchable="True" data-mc-conditions="Status.Published" data-mc-target-type="WebHelp2" data-mc-runtime-file-type="Topic;Default" data-mc-preload-images="false" data-mc-in-preview-mode="false">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <meta name="msapplication-config" content="../../../Skins/Favicons/browserconfig.xml" />
+        <link rel="apple-touch-icon" sizes="180x180" href="../../../Skins/Favicons/apple-touch-icon.png" />
+        <link rel="shortcut icon" href="../../../Skins/Favicons/favicon-32x32.png" />
+        <link rel="icon" sizes="96x96" href="../../../Skins/Favicons/favicon-96x96.png" />
+        <link rel="icon" sizes="32x32" href="../../../Skins/Favicons/favicon-32x32.png" />
+        <link rel="icon" sizes="16x16" href="../../../Skins/Favicons/favicon-16x16.png" /><title>Site Manager</title>
+        <label class="mode-switcher" id="theme-toggle">
+            <input type="checkbox" name="checkbox" /><span class="slider round"></span>
+        </label>
+        <link href="../../../Skins/Default/Stylesheets/Slideshow.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/TextEffects.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Topic.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Default/Stylesheets/Components/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Fluid/Stylesheets/foundation.6.2.3.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Fluid/Stylesheets/Styles.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Fluid/Stylesheets/Tablet.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Fluid/Stylesheets/Mobile.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Skins/Fluid/Stylesheets/Print.css" rel="stylesheet" type="text/css" data-mc-generated="True" />
+        <link href="../../../Resources/Stylesheets/RMX-Branding.css" rel="stylesheet" type="text/css" />
+        <link href="../../../Resources/Stylesheets/MainStyles.css" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+        <link href="../../../Resources/Stylesheets/lity.css" rel="stylesheet" />
+        <link href="../../../Resources/Stylesheets/MainStylesDark.css" rel="stylesheet" type="text/css" data-theme="dark-main" />
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+        <style>/*&lt;meta /&gt;*/
+
+.button.remove-highlight-button
+{
+	-pie-background: linear-gradient(transparent, transparent);
+}
+
+.needs-pie
+{
+	behavior: url('../../../Resources/Scripts/PIE-no-motw.htc');
+}
+
+</style>
+        <link href="../../../Resources/Tablestyles/Standard.css" rel="stylesheet" data-mc-stylesheet-type="table" />
+        <link rel="apple-touch-icon" sizes="180x180" href="../../../Skins/Favicons/apple-touch-icon.png" />
+        <link rel="shortcut icon" href="../../../Skins/Favicons/favicon-32x32.png" />
+        <link rel="icon" sizes="96x96" href="../../../Skins/Favicons/favicon-96x96.png" />
+        <link rel="icon" sizes="32x32" href="../../../Skins/Favicons/favicon-32x32.png" />
+        <link rel="icon" sizes="16x16" href="../../../Skins/Favicons/favicon-16x16.png" />
+        <script src="../../../Resources/Scripts/jquery.min.js" type="text/javascript">
+        </script>
+        <script src="../../../Resources/Scripts/purify.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/require.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/require.config.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/foundation.6.2.3_custom.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/plugins.min.js" type="text/javascript" defer="defer">
+        </script>
+        <script src="../../../Resources/Scripts/MadCapAll.js" type="text/javascript" defer="defer">
+        </script>
+        <script>/* <![CDATA[ */
+			(function () {
+			var theme = localStorage.getItem('theme') || 'light';
+			document.documentElement.dataset.theme = theme;
+
+			// Prevent white flash on first paint when in dark mode
+			if (theme === 'dark') {
+			var s = document.createElement('style');
+			s.id = 'early-dark-paint';
+			s.textContent =
+			"html,body{background:#0e1319;color:#e8e8e8}" +           // minimal dark bg + readable text
+			"html[data-theme='dark']{color-scheme:dark}";              // hints UA (form controls, scrollbars)
+			document.head.appendChild(s);
+			}
+			})();
+		/* ]]> */</script>
+        <script src="../../../Resources/Scripts/custom.js">
+        </script>
+        <script src="../../../Resources/Scripts/bootstrap.js">
+        </script>
+        <script src="../../../Resources/Scripts/lightbox.js">
+        </script>
+        <script src="../../../Resources/Scripts/lity.js">
+        </script>
+        <script src="../../../Resources/Scripts/addLityAttribute.js">
+        </script>
+        <script src="../../../Resources/Scripts/Dark-Mode.js">
+        </script>
+        <script src="../../../Resources/Scripts/glanceCobrowse.js">
+        </script>
+        <script src="../../../Resources/Scripts/microContentTopics.js">
+        </script>
+        <script src="../../../Resources/Scripts/mobileResponseTableDisplay.js">
+        </script>
+        <script type="text/javascript" src="../../../Skins/Default/Scripts/Topic-ToolBar.js">
+        </script>
+    </head><a name="top"></a>
+    <body>
+        <div class="foundation-wrap off-canvas-wrapper">
+            <div class="off-canvas-wrapper-inner" data-off-canvas-wrapper="">
+                <aside class="off-canvas position-right" role="complementary" id="offCanvas" data-off-canvas="" data-position="right" data-mc-ignore="true">
+                    <ul class="off-canvas-drilldown vertical menu off-canvas-list" data-drilldown="" data-mc-back-link="Back" data-mc-css-tree-node-expanded="is-drilldown-submenu-parent" data-mc-css-tree-node-collapsed="is-drilldown-submenu-parent" data-mc-css-sub-menu="vertical menu slide-in-right is-drilldown-submenu" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="True" data-mc-include-back="True" data-mc-defer-expand-event="True" data-mc-expanded-event="open.zf.drilldown closed.zf.drilldown" data-mc-expand-event="click.zf.drilldown" data-mc-toc="True">
+                    </ul>
+                </aside>
+                <div class="off-canvas-content inner-wrap" data-off-canvas-content="">
+                    <div>
+                        <nav class="title-bar tab-bar" aria-label="Main navigation and search" data-mc-ignore="true"><a class="skip-to-content fluid-skip showOnFocus" href="#">Skip To Main Content</a>
+                            <div class="middle title-bar-section outer-row clearfix">
+                                <div class="menu-icon-container relative clearfix">
+                                    <div class="central-account-wrapper">
+                                        <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                            <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                                <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button class="menu-icon" aria-label="Show Navigation Panel" data-toggle="offCanvas"><span></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="title-bar-layout outer-row">
+                                <div class="logo-wrapper"><a class="logo" href="../Home.htm" alt="Logo"></a>
+                                </div>
+                                <div class="navigation-wrapper nocontent">
+                                    <ul class="navigation clearfix" data-mc-css-tree-node-has-children="has-children" data-mc-css-sub-menu="sub-menu" data-mc-expand-event="mouseenter" data-mc-top-nav-menu="True" data-mc-max-depth="2" data-mc-include-icon="False" data-mc-include-indicator="False" data-mc-include-children="True" data-mc-include-siblings="True" data-mc-include-parent="True" data-mc-toc="True">
+                                        <li class="placeholder" style="visibility:hidden"><a>placeholder</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="central-account-wrapper">
+                                    <div class="central-dropdown"><a class="central-account-drop"><span class="central-account-image"></span><span class="central-account-text">Account</span></a>
+                                        <div class="central-dropdown-content"><a class="MCCentralLink central-dropdown-content-settings">Settings</a>
+                                            <hr class="central-separator" /><a class="MCCentralLink central-dropdown-content-logout">Logout</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="nav-search-wrapper">
+                                    <div class="nav-search row">
+                                        <form class="search" action="#">
+                                            <div class="search-bar search-bar-container needs-pie">
+                                                <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search our help and documentation" />
+                                                <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                    <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                    </div>
+                                                    <div class="search-filter-content" id="sf-content">
+                                                        <ul>
+                                                            <li>
+                                                                <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                </button>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="search-submit-wrapper" dir="ltr">
+                                                    <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <div class="main-section">
+                        <div class="row outer-row sidenav-layout">
+                            <nav class="sidenav-wrapper">
+                                <div class="sidenav-container">
+                                    <ul class="off-canvas-accordion vertical menu sidenav" data-accordion-menu="" data-mc-css-tree-node-expanded="is-accordion-submenu-parent" data-mc-css-tree-node-collapsed="is-accordion-submenu-parent" data-mc-css-sub-menu="vertical menu accordion-menu is-accordion-submenu nested" data-mc-include-indicator="False" data-mc-include-icon="False" data-mc-include-parent-link="False" data-mc-include-back="False" data-mc-defer-expand-event="True" data-mc-expanded-event="down.zf.accordionMenu up.zf.accordionMenu" data-mc-expand-event="click.zf.accordionMenu" data-mc-toc="True" data-mc-side-nav-menu="True">
+                                    </ul>
+                                </div>
+                            </nav>
+                            <div class="body-container">
+                                <div data-mc-content-body="True">
+                                    <div class="topic-background">
+                                        <div class="search">
+                                            <form class="search" action="#">
+                                                <div class="search-bar search-bar-container needs-pie _Skins_Search mc-component">
+                                                    <input class="search-field needs-pie" type="search" aria-label="Search Field" placeholder="Search..." />
+                                                    <div class="search-filter-wrapper"><span class="invisible-label" id="search-filters-label">Filter: </span>
+                                                        <div class="search-filter" aria-haspopup="true" aria-controls="sf-content" aria-expanded="false" aria-label="Search Filter" title="All Files" role="button" tabindex="0">
+                                                        </div>
+                                                        <div class="search-filter-content" id="sf-content">
+                                                            <ul>
+                                                                <li>
+                                                                    <button class="mc-dropdown-item" aria-labelledby="search-filters-label filterSelectorLabel-00001"><span id="filterSelectorLabel-00001">All Files</span>
+                                                                    </button>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                    <div class="search-submit-wrapper" dir="ltr">
+                                                        <div class="search-submit" title="Search" role="button" tabindex="0"><span class="invisible-label">Submit Search</span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                        <div class="row collapse">
+                                            <div class="topic-layout">
+                                                <div>
+                                                    <div data-sticky-container="" id="BLgtaLWJvEKbvzJHgfVgRQ">
+                                                        <div class="sticky sticky-menu" style="width:100%" data-sticky="" data-top-anchor="BLgtaLWJvEKbvzJHgfVgRQ:top" data-bottom-anchor="contentBody:bottom" data-sticky-on="only screen and (min-width: 1280px)" data-scroll-container-on="small">
+                                                            <ul data-magellan="" data-animation-duration="250" data-active-class="selected" data-scroll-container-on="small" class="nocontent menu _Skins_Topic_Headers_Menu mc-component">
+                                                                <li class="tree-node"><a href="#SiteManager">Site Manager</a>
+                                                                    <ul>
+                                                                        <li class="tree-node"><a href="#MySiteAdmin">My Site Admin</a>
+                                                                        </li>
+                                                                        <li class="tree-node"><a href="#PageContent">Page Content</a>
+                                                                        </li>
+                                                                        <li class="tree-node"><a href="#SiteSettings">Site Settings</a>
+                                                                        </li>
+                                                                    </ul>
+                                                                </li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div>
+                                                    <div class="buttons popup-container clearfix topicToolbarProxy _Skins_Topic_ToolBar mc-component nocontent" style="mc-topic-toolbar-items: ;">
+                                                        <div class="button-group-container-left">
+                                                            <button class="button needs-pie remove-highlight-button" title="Remove Search Highlights">
+                                                                <div>
+                                                                    <div role="img" class="button-icon-wrapper" aria-label="Remove Highlights">
+                                                                        <div class="button-icon"> </div>
+                                                                    </div><span class="button-text">Remove Highlights</span>
+                                                                </div>
+                                                            </button>
+                                                        </div>
+                                                    </div>
+                                                    <div role="main" id="mc-main-content">
+                                                        <h1 id="SiteManager" data-magellan-target="SiteManager"><a name="aanchor1311"></a>
+                                                            <MadCap:concept term="Informational" /><a name="kanchor1307"></a><a name="H1"></a>Site Manager</h1>
+                                                        <p>The <span class="mc-variable Products.WTS variable">Web Template Suite</span> makes it easy to develop websites with little to no experience in web development. <span class="mc-variable Products.SM-WTS variable">Site Manager</span> is the admin tool used to control the appearance and usability of your website including the available feature integrations.</p>
+                                                        <div class="info">
+                                                            <p class="label1">More Information</p>
+                                                            <p>For more information on how to grant users access and log into <span class="mc-variable Products.SM-WTS variable">Site Manager</span>, refer to <a href="Web-Template-Suite-Set-Up.htm" class="MCXref xref">Set Up Web Template Suite</a>.</p>
+                                                        </div>
+                                                        <p>You can configure your unit availability and <span class="mc-variable Products.ApplyNow variable">Apply Now</span> settings to determine how prospects search for available units and fill out and submit applications electronically from your website. This information is transmitted to your <span class="mc-variable Products.RM variable">Rent Manager</span> database.</p>
+                                                        <p>If you have purchased <span class="mc-variable Products.TWA2 variable">Tenant Web Access (TWA)</span> and <span class="mc-variable Products.OWA2 variable">Owner Web Access (OWA)</span>, there are also options within <span class="mc-variable Products.SM-WTS variable">Site Manager</span> to link your website to the web portals. TWA allows tenants to access their account information, make online payments, submit service issues, etc. OWA lets your owners access their account information, make online contributions, generate financial reports, etc.</p>
+                                                        <div class="info">
+                                                            <p class="label1">More Information</p>
+                                                            <p>This feature is licensed and must be purchased separately. For more information, contact your sales representative at <span class="mc-variable LCS.Sales-Email variable">sales@rentmanager.com</span>.</p>
+                                                        </div>
+                                                        <p>The <span class="mc-variable Products.WTS variable">Web Template Suite</span> <span class="mc-variable Products.SM-WTS variable">Site Manager</span> makes it easy to manage the content of your website, change your template, and examine statistics related to your website.</p>
+                                                        <h2 id="MySiteAdmin" data-magellan-target="MySiteAdmin"><a name="H2_1"></a>My Site Admin</h2>
+                                                        <p>When you log into <span class="mc-variable Products.SM-WTS variable">Site Manager</span>, the dashboard is the default page that displays. You can access the dashboard at any time from the navigation sidebar in the <span class="Section">My Site Admin</span> section.</p>
+                                                        <p>Your dashboard displays in three information sections:</p>
+                                                        <table style="width: 100%;mc-table-style: url('../../../Resources/Tablestyles/Standard.css');" class="TableStyle-Standard" cellspacing="0">
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <thead>
+                                                                <tr class="TableStyle-Standard-Head-Header1">
+                                                                    <th class="TableStyle-Standard-HeadE-Column1-Header1">Section</th>
+                                                                    <th class="TableStyle-Standard-HeadD-Column1-Header1">Description</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Site Stats</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>Provides general information about the pages of your website and how many <span class="mc-variable Products.RM variable">Rent Manager</span> users have access to <span class="mc-variable Products.SM-WTS variable">Site Manager</span>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Site Usage</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>Tracks user traffic on your website. You can determine how many visitors have viewed your site, how many pages they typically view, and which web browser is most commonly used to view your website.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyB-Column1-Body1">
+                                                                        <p>Site Update Stats</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyA-Column1-Body1">
+                                                                        <p>Audits the last five web pages that were edited using <span class="mc-variable Products.SM-WTS variable">Site Manager</span> and the date and time that change occurred.</p>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <h2 id="PageContent" data-magellan-target="PageContent"><a name="H2_2"></a>Page Content</h2>
+                                                        <p>This section of the navigation sidebar displays the web pages associated with your website, providing you quick access to each of your web pages. These settings allow you to make individual pages active/inactive as needed, add/remove from the navigation bar of your website, edit the page contents, or delete the page.</p>
+                                                        <p>You can click <span class="BigButtons">Edit Page</span> to modify the content of existing pages as needed, such as the text, images, alignment, and so on. The areas you can make direct changes to are indicated by dotted lines that surround the editable blocks of content. Place your cursor in one of the editable blocks to access the edit menu. When your changes are made, click <span class="BigButtons">Save All</span>.</p>
+                                                        <div class="info">
+                                                            <p class="label1">More Information</p>
+                                                            <p>There may be web pages that you did not create that display in the list of pages. These web pages are linked to core products and used only in specific scenarios. The <span class="Window">Unit Availability Listing Results</span> page, for example, displays the unit availability search results. You cannot delete or make these pages inactive, nor can you add these pages to your navigation menu.</p>
+                                                        </div>
+                                                        <h2 id="SiteSettings" data-magellan-target="SiteSettings"><a name="H2_3"></a>Site Settings</h2>
+                                                        <p>This section of the navigation sidebar displays various settings you can configure for your website, such as company name and logo, analytics, the unit availability profile to use, and so on. Each settings page is described in the headings below.</p>
+                                                        <h3><a name="H3_1"></a>General</h3>
+                                                        <p>In the navigation sidebar, click <span class="Navigation">General</span> to view and edit important attributes of your website, such as logo, domain, and which features to enable. Edit the settings as desired, then click <span class="BigButtons">Save</span>.</p>
+                                                        <p>The following options are available on this page:</p>
+                                                        <table style="width: 100%;mc-table-style: url('../../../Resources/Tablestyles/Standard.css');" class="TableStyle-Standard" cellspacing="0">
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <thead>
+                                                                <tr class="TableStyle-Standard-Head-Header1">
+                                                                    <th class="TableStyle-Standard-HeadE-Column1-Header1">Option</th>
+                                                                    <th class="TableStyle-Standard-HeadD-Column1-Header1">Description</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Company Name and Logo</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>In the top text box, enter the name of your company as it should display at the top of each page on your website. Optionally, you can opt to attach a company logo by clicking <span class="BigButtons">Browse</span> and uploading an image file.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Google Analytics</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>To monitor your website traffic via Google Analytics, check the <span class="Field">Enable Google Analytics</span> box, then enter your tracking ID for your Google Analytics account in the <span class="Field">Tracking ID</span> field.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Contact Email</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>The main contact email address for your business. This is the email address that receives messages sent by visitors through your <span class="Window">Contact</span> page (provided that you designated a contact page within <span class="mc-variable Products.SM-WTS variable">Site Manager</span>).</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Main Picture</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>The main image that displays on your <span class="Window">Home</span> page. Every web template has a placeholder for this image. To select an image file to use, click <span class="BigButtons">Browse</span>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Domain Setup</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>The default domain includes your assigned <span class="mc-variable Products.RM variable">Rent Manager</span> <span class="Field">Company Code</span> used by <span class="mc-variable LCS.LCS variable">LCS</span> to identify your business and determines which special features are enabled for your account.</p>
+                                                                        <p>The <span class="mc-variable LCS.LCS variable">LCS</span>&#160;default domain is not an editable field. To enter other web domains that you have acquired and have pointed to the <span class="mc-variable LCS.LCS variable">LCS</span> web server (IP address: 74.115.43.145), enter the URL&#160;in the field below and click <span class="Field">Add New</span>. When visitors go to these other domains, they see the website you created on the <span class="mc-variable LCS.LCS variable">LCS</span>&#160;default domain.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Go Live?</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>If checked, the website is live and can be accessed by visitors. If unchecked, the site is not active. It is recommended you uncheck this setting when making edits to your site.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Page Title</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>Determines the format to use for the website title that displays on the browser tab.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><span class="mc-variable Products.WTS variable">Web Template Suite</span> Login Link</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>To display a small <span class="BigButtons">Login</span> button on your website to access the <span class="mc-variable Products.WTS variable">Web Template Suite</span> login page, check <span class="Field">Show Login link</span>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><span class="mc-variable Products.TWA variable">Tenant Web Access</span>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>To display a button that links visitors directly to the <span class="mc-variable Products.TWA variable">Tenant Web Access</span> portal, check <span class="Field">Show TWA link</span>. In the <span class="Field"><span class="mc-variable Products.TWA variable">Tenant Web Access</span> Link&#160;Text</span> field, enter the text to display on the button.</p>
+                                                                        <p>For more information, refer to <a href="TWA/TWA.htm" class="MCXref xref">Tenant Web Access</a>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><span class="mc-variable Products.OWA variable">Owner Web Access</span>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>To display a button that links visitors directly to the <span class="mc-variable Products.OWA variable">Owner Web Access</span> portal, check <span class="Field">Show OWA link</span>. In the <span class="Field"><span class="mc-variable Products.OWA variable">Owner Web Access</span> Link&#160;Text</span> field, enter the text to display on the button.</p>
+                                                                        <p>For more information, refer to <a href="OWA/OWA.htm" class="MCXref xref">Owner Web Access</a>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><span class="mc-variable Products.ApplyNow variable">Apply Now</span>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>To enable visitors to use the <span class="mc-variable Products.ApplyNow variable">Apply Now</span> feature with your website, check <span class="Field">Turn on '<span class="mc-variable Products.ApplyNow variable">Apply Now</span>' for your site</span>.</p>
+                                                                        <p>To display a button that links visitors directly to the <span class="mc-variable Products.ApplyNow variable">Apply Now</span> portal, check <span class="Field">Show <span class="mc-variable Products.ApplyNow variable">Apply Now</span> link</span>. In the <span class="Field"><span class="mc-variable Products.ApplyNow variable">Apply Now</span> Link&#160;Text</span> field, enter the text to display on the button.</p>
+                                                                        <p>For more information, refer to <a href="Apply-Now/Applications.htm" class="MCXref xref">Apply Now Applications</a>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Unit Availability</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>To pull live rental listings from your <span class="mc-variable Products.RM variable">Rent Manager</span> database for visitors to search through based on search criteria, check <span class="Field">Turn on Unit Availability Search</span>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Web Chat</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>To enable your visitors to chat via the web chat feature, check <span class="Field">Turn on Web Chat</span>. Then in the <span class="Field">Select a queue</span> field, choose the queue to assign visitors from the website to. The queue determines which of your agents answers the chat.</p>
+                                                                        <p>For more information, refer to <a href="../Communication/Web-Chat/Web-Chat-Set-Up.htm" class="MCXref xref">Set Up Web Chat</a>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyB-Column1-Body1">
+                                                                        <p>Template Selection</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyA-Column1-Body1">
+                                                                        <p>To change the visual style of your entire website, click <span class="BigButtons">Change Template</span> and select a new website style from the available options. You can choose the color theme to use, then click <span class="BigButtons">Activate</span> to enable it.</p>
+                                                                        <div class="info">
+                                                                            <p class="label1">More Information</p>
+                                                                            <p>Keep in mind that different templates format content in different ways, so you should always review your individual web pages after changing your template to ensure your existing content lines up with the new format. You may need to make minor updates to accommodate the change. You can view and edit your individual web pages by selecting the page name in your navigation sidebar and clicking <span class="BigButtons">Edit Page</span>.</p>
+                                                                        </div>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <h3><a name="H3_2"></a>Files</h3>
+                                                        <p>In the navigation sidebar, click <span class="Navigation">Files</span> to access the file manager for your website. This allows you to upload images and other files to use throughout your website. Image files display on the <span class="Tab">Images</span> tab, while other files (such as PDFs) display on the <span class="Tab">Files</span> tab.</p>
+                                                        <p>To add a file to the list, click <span class="BigButtons">Browse</span> and select a file from your network or computer. Then click <span class="BigButtons">Upload File</span>. Add, rename, or delete files as desired, then click <span class="BigButtons">Save</span>.</p>
+                                                        <h3><a name="H3_3"></a>Pages</h3>
+                                                        <p>In the navigation sidebar, click <span class="Navigation">Pages</span> to add, remove, and configure the pages available on your website. The list determines the order in which the pages display in the website's navigation menu and can be reordered as needed. To add a new page to your website, click <img src="../../../Resources/Images/ICONS/Non-Icons/add-green.png" alt="" class="inline" /> <span class="ActionItems">Add Page</span>. Make any updates to the pages as needed, then click <span class="BigButtons">Save</span>.</p>
+                                                        <p>The following options are also available in the following columns:</p>
+                                                        <table style="width: 100%;mc-table-style: url('../../../Resources/Tablestyles/Standard.css');" class="TableStyle-Standard" cellspacing="0">
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <thead>
+                                                                <tr class="TableStyle-Standard-Head-Header1">
+                                                                    <th class="TableStyle-Standard-HeadE-Column1-Header1">Column</th>
+                                                                    <th class="TableStyle-Standard-HeadD-Column1-Header1">Description</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Page Display&#160;Name</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>Enter the name of the page to indicate its purpose.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Online</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>If checked, this page is live and available for visitors to view and access. If unchecked, the page cannot be viewed by visitors.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>On Menu</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>If checked, the page is available in the navigation bar of your website. If unchecked, the page is live and can be accessed via URL, but cannot be clicked on directly from the navigation bar.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Contact Us</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>If checked, the web page displays a basic submission form that requests the visitor's name, email address, a brief subject summary, and a detailed message for their inquiry. When the visitor clicks <span class="BigButtons">Send</span>, the email is sent to the email address established in the <span class="Field">Contact Email</span> field of <span class="mc-variable Products.SM-WTS variable">Site Manager</span>'s general settings.</p>
+                                                                        <p>This option can be selected for only <span class="Stress">one</span> web page at a time.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyB-Column1-Body1">
+                                                                        <p>Delete</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyA-Column1-Body1">
+                                                                        <p>Deletes the web page from <span class="mc-variable Products.SM-WTS variable">Site Manager</span>. The page is no longer accessible to visitors and is no longer available in the <span class="Section">Page Content</span> section of the navigation sidebar.</p>
+                                                                        <div class="warning">
+                                                                            <p class="label1">Warning</p>
+                                                                            <p>This action is permanent and cannot be undone. If you want to make the page unavailable to visitors without deleting it, you should instead deactivate the page. In the navigation sidebar's <span class="Section">Page Content</span> section, click on the page's name and uncheck the <span class="Field">Online</span> option. Then click <span class="BigButtons">Save Changes</span>. When you are ready to make the page active again, recheck the <span class="Field">Online</span> option and save.</p>
+                                                                        </div>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <h3><a name="H3_4"></a>Unit Availability</h3>
+                                                        <p>In the navigation sidebar, click <span class="Navigation">Unit Availability</span> to determine the availability profile to use for displaying available units on your website. If enabled, these settings determine which units in <span class="mc-variable Products.RM variable">Rent Manager</span> are considered available to rent when a visitor conducts a unit availability search on your website. You can also customize the information that displays about the unit when it is returned as a search result.</p>
+                                                        <p>To use unit availability profiles with <span class="mc-variable Products.WTS variable">Web Template Suite</span>, do the following:</p>
+                                                        <ol>
+                                                            <li value="1">
+                                                                <p>In the <span class="Section">Step 1: Enable Unit Availability</span> section, check <span class="Field">Turn On Unit Availability Search box on your home page</span>.</p>
+                                                            </li>
+                                                            <li value="2">
+                                                                <p>In the <span class="Section">Step 2: Set Up Your Template for the "List" and "Detail" Results Page</span> section, do one of the following based on whether you are creating a new availability profile or using one already created in <span class="mc-variable Products.RM variable">Rent Manager</span>'s system web preferences:</p>
+                                                                <table style="width: 100%;mc-table-style: url('../../../Resources/Tablestyles/Standard.css');" class="TableStyle-Standard" cellspacing="0">
+                                                                    <col class="TableStyle-Standard-Column-Column1" />
+                                                                    <col class="TableStyle-Standard-Column-Column1" />
+                                                                    <thead>
+                                                                        <tr class="TableStyle-Standard-Head-Header1">
+                                                                            <th class="TableStyle-Standard-HeadE-Column1-Header1">Action</th>
+                                                                            <th class="TableStyle-Standard-HeadD-Column1-Header1">Description</th>
+                                                                        </tr>
+                                                                    </thead>
+                                                                    <tbody>
+                                                                        <tr class="TableStyle-Standard-Body-Body1">
+                                                                            <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                                <p>Use an existing availability profile</p>
+                                                                            </td>
+                                                                            <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                                <p>In the <span class="Field">Premade Unit Availability Template</span> field, select one of the unit availability profiles already established in system web preferences.</p>
+                                                                                <p>The options in the <span class="Section">Step 3: Determine Unit Availability</span> section update to reflect the settings configured in your selected availability profile.</p>
+                                                                            </td>
+                                                                        </tr>
+                                                                        <tr class="TableStyle-Standard-Body-Body1">
+                                                                            <td class="TableStyle-Standard-BodyB-Column1-Body1">
+                                                                                <p>Create a new unit availability profile to use with <span class="mc-variable Products.WTS variable">Web Template Suite</span></p>
+                                                                            </td>
+                                                                            <td class="TableStyle-Standard-BodyA-Column1-Body1">
+                                                                                <p>In the <span class="Column">Name</span> field, enter a unique name for the availability profile. Then in the <span class="Section">Step 3: Determine Unit Availability</span> section, configure the settings to meet your needs for determining which units show as available on your website and which guest cards to use.</p>
+                                                                                <p>To configure how the units display on the website, click <span class="BigButtons">Edit List Template</span> and <span class="BigButtons">Edit Detail Template</span>, and enter information in the available fields.</p>
+                                                                                <p>For more information, refer to <a href="../System/System-Web-Preferences/Availability-Profile.htm" class="MCXref xref">Availability Profile (System Web Preferences)</a>.</p>
+                                                                            </td>
+                                                                        </tr>
+                                                                    </tbody>
+                                                                </table>
+                                                            </li>
+                                                            <li value="3">
+                                                                <p>Click <span class="Field">Save</span>.<br />The unit availability profile is updated for <span class="mc-variable Products.WTS variable">Web Template Suite</span>.</p>
+                                                            </li>
+                                                        </ol>
+                                                    </div>
+                                                </div>
+                                                <div>
+                                                    <div class="links">
+                                                        <div class="MCRelationshipsProxy_0">
+                                                            <p class="taskHeading_task_0">Related Tasks</p>
+                                                            <p class="taskItem_task_0"><a href="Web-Template-Suite-Set-Up.htm">Set Up Web Template Suite</a>
+                                                            </p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="topic-background">
+                                        <script type="text/javascript" src="../../../Resources/Scripts/Back-to-Top-Button.js">
+                                        </script>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div><a data-close="true"></a>
+                </div>
+            </div>
+        </div>
+    </body>
+    <div class="footer center">
+        <div class="master-page-footer">
+            <div>
+                <p class="footer-header">Product Support</p>
+                <p>Monday-Friday</p>
+                <p>8:00 a.m.-7:00 p.m. (EST)</p>
+                <p><span class="mc-variable LCS.Phone variable">513-583-1482</span>
+                </p>
+                <p><span class="mc-variable LCS.Support-Email variable">support@rentmanager.com</span>
+                </p>
+            </div>
+            <div>
+                <p class="footer-header">Resources</p>
+                <p><a href="https://www.rentmanager.com/training/#Training_Calendar" target="_blank">Training Calendar</a>
+                </p>
+                <p><a href="https://www.rentmanager.com/virtual-classroom-enrollment-form/">Virtual Classroom Enrollment</a>
+                </p>
+                <p><a href="https://www.rentmanager.com/podcast/">Beyond Rent Podcast</a>
+                </p>
+                <p><a href="https://www.rentmanager.com/submit-a-feature-request/">Submit a Feature Request</a>
+                </p>
+            </div>
+        </div>
+        <p style="margin-left: 25px;text-align: center;">Build <span class="mc-variable Build.RMX-Version variable">12.261100</span>.<span class="mc-variable Build.Build-Number variable">1.0</span> generated on <span class="mc-variable Dates.mmmm_d,_yyyy variable">November 17, 2026</span>.</p>
+    </div>
+</html>

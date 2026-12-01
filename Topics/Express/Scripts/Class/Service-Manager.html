@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service Manager Class (Script)</title>
+  <style>
+    body { color: #202428; font-family: Arial, Helvetica, sans-serif; line-height: 1.5; margin: 0; background: #f7f8fa; }
+    main { box-sizing: border-box; max-width: 980px; margin: 0 auto; padding: 32px 24px 56px; background: #fff; min-height: 100vh; }
+    .source { color: #5d6873; font-size: 13px; margin: 0 0 24px; overflow-wrap: anywhere; }
+    h1, h2, h3, h4 { color: #13314c; line-height: 1.2; }
+    img { max-width: 100%; height: auto; }
+    table { border-collapse: collapse; max-width: 100%; overflow-x: auto; }
+    th, td { border: 1px solid #d7dde3; padding: 6px 8px; vertical-align: top; }
+    th { background: #eef3f7; }
+    code, pre { background: #f1f3f5; border-radius: 4px; }
+    pre { overflow-x: auto; padding: 12px; }
+    a { color: #006da8; }
+  </style>
+</head>
+<body>
+<main>
+  <p class="source">Source: <a href="https://rmxhelp.rentmanager.com/Topics/Express/Scripts/Class/Service-Manager.htm">https://rmxhelp.rentmanager.com/Topics/Express/Scripts/Class/Service-Manager.htm</a></p>
+
+                                                        <h1 id="ServiceManagerClassScript" data-magellan-target="ServiceManagerClassScript"><a name="aanchor2140"></a>
+                                                            <a name="kanchor2133"></a><a name="H1"></a>Service Manager Class (Script)</h1>
+                                                        <p>This class examines service issues and can be followed by either a <span class="mc-variable Products.SM variable">Service Manager</span> scripting function or another class associated with issues. Functions in this class typically evaluate fields on the service issue.</p>
+                                                        <div class="info">
+                                                            <p class="label1">More Information</p>
+                                                            <p>If you wish to examine service issue information for a prospect, you need to use the following syntax in prospect-type letters and reports:</p>
+                                                            <p class="Formula">[Tenant().ServiceManager().Function]</p>
+                                                        </div>
+                                                        <table style="mc-table-style: url('../../../../Resources/Tablestyles/Script.css');width: 100%;" class="TableStyle-Script" cellspacing="0">
+                                                            <col class="TableStyle-Script-Column-Header" />
+                                                            <col class="TableStyle-Script-Column-Column2" />
+                                                            <tbody>
+                                                                <tr class="TableStyle-Script-Body-Body1">
+                                                                    <td class="TableStyle-Script-BodyE-Header-Body1" role="rowheader">Example</td>
+                                                                    <td class="TableStyle-Script-BodyD-Column2-Body1">
+                                                                        <p class="Formula">[ServiceManager().TotalHours()]</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Script-Body-Body1">
+                                                                    <td class="TableStyle-Script-BodyB-Header-Body1" role="rowheader">Result</td>
+                                                                    <td class="TableStyle-Script-BodyA-Column2-Body1">
+                                                                        <p>Displays the number of hours spent on the selected issue on the <span class="Section">Details</span> tile, as calculated by time entered through <span class="mc-variable Products.AppPro variable">rmAppSuite Pro</span> check-ins or manually on the issue.</p>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <table style="width: 100%;mc-table-style: url('../../../../Resources/Tablestyles/Script.css');" class="TableStyle-Script" cellspacing="0">
+                                                            <col class="TableStyle-Script-Column-Header" />
+                                                            <col class="TableStyle-Script-Column-Column2" />
+                                                            <tbody>
+                                                                <tr class="TableStyle-Script-Body-Body1">
+                                                                    <td class="TableStyle-Script-BodyE-Header-Body1" role="rowheader">Example</td>
+                                                                    <td class="TableStyle-Script-BodyD-Column2-Body1">
+                                                                        <p class="Formula">[Tenant().ServiceManager().Count()]</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Script-Body-Body1">
+                                                                    <td class="TableStyle-Script-BodyB-Header-Body1" role="rowheader">Result</td>
+                                                                    <td class="TableStyle-Script-BodyA-Column2-Body1">
+                                                                        <p>Displays the number of service issues linked to the tenant.</p>
+                                                                        <p>Service issues linked to a tenant are found by searching for a specific tenant on the <span class="Window">Issues</span>page or searching for the issue(s) on the tenant's <span class="Window">History/Notes</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <h2 id="ClassParameters" data-magellan-target="ClassParameters"><a name="H2_1"></a>Class Parameters</h2>
+                                                        <p>A single, optional parameter may be specified for this class: an index.</p>
+                                                        <h3><a name="H3_1"></a>Index</h3>
+                                                        <p>An index allows you to return information about a specific service issue on an account by using a number to identify each issue listed. For example, if there are three service issues listed on a tenant’s account, they are referenced by indexes 0, 1, and 2. You can specify which issue you want <span class="mc-variable Products.RM variable">Rent Manager</span> to return information about by referencing an index in your script. If no index is specified, <span class="mc-variable Products.RM variable">Rent Manager</span> defaults to an index of 0, which represents the first issue in the list.</p>
+                                                        <div class="info">
+                                                            <p class="label1">More Information</p>
+                                                            <p>The Service Manager class can be indexed only when it is a child class.</p>
+                                                        </div>
+                                                        <p>Issues are pulled from different locations for each unique parent class. The following table provides the location from which phone number information for each parent class is found.</p>
+                                                        <table style="width: 100%;mc-table-style: url('../../../../Resources/Tablestyles/Standard.css');" class="TableStyle-Standard" cellspacing="0">
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <thead>
+                                                                <tr class="TableStyle-Standard-Head-Header1">
+                                                                    <th class="TableStyle-Standard-HeadE-Column1-Header1">Class</th>
+                                                                    <th class="TableStyle-Standard-HeadD-Column1-Header1">Location</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Tenant</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>The tenant's <span class="Window">History/Notes</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Property</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p>The property's <span class="Window">History/Notes</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1">
+                                                                    <td class="TableStyle-Standard-BodyB-Column1-Body1">
+                                                                        <p>Unit</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyA-Column1-Body1">
+                                                                        <p>The unit's <span class="Window">History/Notes</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <p colspan="2" class="Example">Tenant().ServiceManager(1).Category()]</p>
+                                                        <p>Displays the <span class="Field">Category</span> selected on the second oldest (the oldest service issue has a base index of <span class="Input">0</span>) issue linked to the tenant.</p>
+                                                        <h2 id="RecommendedClasses" data-magellan-target="RecommendedClasses"><a name="H2_2"></a>Recommended Classes</h2>
+                                                        <p data-mc-conditions="Scripting.Exclude-Content">This class is often followed by one of these recommended classes. Adding an additional class lets you use a function in the additional class.</p>
+                                                        <p><span class="Required"><span class="Formula">Function</span></span> represents a scripting function that must be inserted into the script. For a complete list of functions, refer to <a href="../Functions.html">Script Functions</a>.</p>
+                                                        <table style="width: 100%;mc-table-style: url('../../../../Resources/Tablestyles/Standard.css');" class="TableStyle-Standard" cellspacing="0">
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <thead>
+                                                                <tr class="TableStyle-Standard-Head-Header1">
+                                                                    <th class="TableStyle-Standard-HeadE-Column1-Header1">Class</th>
+                                                                    <th class="TableStyle-Standard-HeadD-Column1-Header1">Description</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Tenant,Scripting.Asset,Scripting.Lease,Scripting.Ownership,Scripting.Service-Manager,Scripting.Unit,Scripting.Owner-Prospect">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="Property.html">Property</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().Property().<span class="Required">Function</span>]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">This class retrieves data about the property linked to the service issue.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Tenant,Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="Prospect.html">Prospect</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().Prospect().<span class="Required">Function</span>]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">This class retrieves data about the prospect linked to the service issue.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Property,Scripting.Service-Manager,Scripting.Unit">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="Tenant.html">Tenant</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().Tenant().<span class="Required">Function</span>]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">This class retrieves data about the tenant linked to the service issue.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Asset,Scripting.Lease,Scripting.Property,Scripting.Prospect,Scripting.Service-Manager,Scripting.Tenant">
+                                                                    <td class="TableStyle-Standard-BodyB-Column1-Body1">
+                                                                        <p><a href="Unit.html">Unit</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyA-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().Unit().<span class="Required">Function</span>]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">This class retrieves data about the unit linked to the service issue.</p>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                        <h2 id="AvailableFunctions" data-magellan-target="AvailableFunctions"><a name="H2_3"></a>Available Functions</h2>
+                                                        <p data-mc-conditions="Scripting.Exclude-Content">This class can be followed by any of these scripting functions. Functions with parameters are hyperlinked in the table below.</p>
+                                                        <p data-mc-conditions="Scripting.Address,Scripting.Contact,Scripting.Contact-By-Type,Scripting.Financial-Property,Scripting.Home,Scripting.Management-Company,Scripting.Marketing,Scripting.Pet,Scripting.Phone-Number,Scripting.Screening,Scripting.Service-Manager,Scripting.Ownership,Scripting.Primary-Owner,Scripting.Reservation"><span class="Required"><span class="Formula">Class().</span></span> represents a required parent class. If the parent class is not defined at the beginning of your script, <span class="mc-variable Products.RM variable">Rent Manager</span> defaults to the most appropriate class based on the location of the script.</p>
+                                                        <div data-mc-conditions="Scripting.Exclude-Content">
+                                                            <div class="info" data-mc-conditions="Scripting.Service-Manager">
+                                                                <p class="label1">More Information</p>
+                                                                <p>Functions in the Service Manager class accept an ID parameter, which allows you to specify a service issue to examine. This ID is the <span class="Field">Issue #</span> of an issue.</p>
+                                                                <p colspan="2" class="Formula">[ServiceManager.ClosedBy("53")]</p>
+                                                                <p>Displays the username of the <span class="mc-variable Products.RM variable">Rent Manager</span> user who marked Issue number 53 as <span class="Field">Closed</span>.</p>
+                                                            </div>
+                                                        </div>
+                                                        <table style="width: 100%;mc-table-style: url('../../../../Resources/Tablestyles/Standard.css');" class="TableStyle-Standard" cellspacing="0">
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                            <thead>
+                                                                <tr class="TableStyle-Standard-Head-Header1">
+                                                                    <th class="TableStyle-Standard-HeadE-Column1-Header1">Function</th>
+                                                                    <th class="TableStyle-Standard-HeadD-Column1-Header1">Description</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Allowed-to-Enter.html">Allowed To Enter</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().AllowedToEnter()]</p>
+                                                                        <p>Displays whether the service issue has the <span class="Field">Allowed to Enter</span> field checked. The function displays <span class="Input">True</span> if the field is checked and <span class="Input">False</span> if the field is not checked.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Assigned-Closed-Date.html">Assigned Closed Date</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().AssignedClosedDate()]</p>
+                                                                        <p>Displays either the <span class="Field">Closed</span> date of the service issue that was either most recently entered by a user or the original <span class="Field">Closed</span> date (if the user has not changed it).</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Assigned-Open-Date.html">Assigned Open Date</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().AssignedOpenDate()]</p>
+                                                                        <p>Displays either the <span class="Field">Opened</span> date of the service issue that was either most recently entered by a user or the original <span class="Field">Opened</span> date (if the user has not changed it).</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Assignee.html">Assignee</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().Assignee()]</p>
+                                                                        <p>Displays the user selected in the <span class="Field">Assigned To User</span> field on the <span class="Window">Issue</span> details page.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Category.html">Category</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().Category()]</p>
+                                                                        <p>Displays the <span class="Field">Category</span> selected on the <span class="Section">Details</span> tile of the service issue.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Checklist.html">Checklist</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().Checklist()]</p>
+                                                                        <p>Displays the <span class="Section">Check List Items</span> tile of the service issue. The output is formatted as displayed below:</p>
+                                                                        <p>
+                                                                            <img src="../../../../assets/Resources/Images/PNGs/script-function-checklist-output-format.png" alt="" />
+                                                                        </p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Checklist-Count.html">Checklist Count</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().ChecklistCount()]</p>
+                                                                        <p>Displays the number of items on the <span class="Section">Check List Items</span> tile for the issue.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager,Scripting.Violation">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Close-Date.html">Close Date</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().CloseDate()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays the date on which the <span class="Field">Close Date</span> box was initially checked on the service issue in the <span class="Window">Issue</span> details page.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Closed-By.html">Closed By</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().ClosedBy()]</p>
+                                                                        <p>Displays the user who initially checked <span class="Field">Close Date</span> on the service issue in the <span class="Window">Issue</span> details page.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager,Scripting.CAM-Expense-Adjustment">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Count.html">Count</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[<span class="Required">Class()</span>.ServiceManager().Count()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays the number of service issues (both open and closed, by default) linked to an entity within a specified date range.</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">To return a value, this function must be used with the Property, Tenant, Prospect, or Unit class preceding the ServiceManager class as represented by <span class="Required">.Class</span> in the syntax.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Tenant,Scripting.Service-Manager,Scripting.Vendor,Scripting.Violation">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Create-Date.html">Create Date</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().CreateDate()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays the date and time on which the issue was created and first saved.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Unit-Type,Scripting.Service-Manager,Scripting.Violation,Scripting.Pet,Scripting.Job">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Description.html">Description</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().Description()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays the text entered in the <span class="Field">Description</span> field on the issue's <span class="Section">Description</span> tile.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager,Scripting.Stage">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Due-Date.html">Due Date</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().DueDate()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays the <span class="Field">Due Date</span> on the <span class="Window">Issue</span> details page.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Has-Pets.html">Has Pets</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().HasPets()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays whether a service issue linked to a property, tenant, prospect, or unit has the <span class="Field">Pets</span> field checked. The function displays <span class="Input">True</span> if the field is checked; otherwise displays <span class="Input">False</span>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Home,Scripting.Tenant,Scripting.Asset,Scripting.Owner-Prospect,Scripting.Property,Scripting.Service-Manager,Scripting.Unit,Scripting.Violation,Scripting.Owner,Scripting.Vendor,Scripting.Job,Scripting.History,Scripting.Eviction">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/History-Count.html">History Count</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().HistoryCount()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays the total number of history/notes on the service issue's <span class="Window">History/Notes</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Asset,Scripting.Contact,Scripting.Current-User,Scripting.Eviction,Scripting.Home,Scripting.Job,Scripting.Loan,Scripting.Owner,Scripting.Owner-Prospect,Scripting.Primary-Owner,Scripting.Property,Scripting.Prospect,Scripting.Service-Manager,Scripting.System,Scripting.Tenant,Scripting.Unit,Scripting.Vendor">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Image-User-Defined-Field.html">Image User Defined Field</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().ImageUserDefinedField()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays the image in the specified image UDF for the issue.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Individual-Hours.html">Individual Hours</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().IndividualHours()]</p>
+                                                                        <p>Displays information regarding service tech hours entered on the issue's <span class="Window">History/Notes</span> pop-up, including the user who performed the work and the number of hours entered, per line item. The output is formatted as displayed below:</p>
+                                                                        <p>
+                                                                            <img src="../../../../assets/Resources/Images/PNGs/script-function-individual-hours-output.png" alt="" />
+                                                                        </p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Individual-Hours-Count.html">Individual Hours Count</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().IndividualHoursCount()]</p>
+                                                                        <p>Displays the number of service tech hours line items listed on the issue's <span class="Window">History/Notes</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager,Scripting.Violation">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Is-Closed.html">Is Closed</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().IsClosed()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays <span class="Input">True</span> if the service issue of the selected property, tenant, prospect, or unit is closed. Otherwise, <span class="Input">False</span> displays.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p>Is Confirmed</p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().IsConfirmed]</p>
+                                                                        <p>Displays whether the issue's scheduled date and time block is confirmed on the <span class="Window">Maintenance Schedule</span> page in <span class="mc-variable Products.RMX variable">Rent Manager Express</span>. The function displays <span class="Input">True</span> if the issue is confirmed and <span class="Input">False</span> if the issue is not confirmed.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Is-Read.html">Is Read</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().IsRead()]</p>
+                                                                        <p>Displays whether the service issue has been viewed. The function displays <span class="Input">True</span> if the issue has been read and <span class="Input">False</span> if it has not been read.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Issue-History.html">Issue History</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().IssueHistory()]</p>
+                                                                        <p>Displays entries from the service issue's <span class="Window">Issue History</span> pop-up, which lists other issues associated with any linked entities.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Links.html">Links</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().Links()]</p>
+                                                                        <p>Displays any tenant, prospect, unit, and/or property to which the issue is linked.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/List.html">List</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[<span class="Required">Class().</span>ServiceManager().List()]</p>
+                                                                        <p>Displays a list of service issues linked to the property, tenant, prospect, or unit within a specified date range. The output is formatted as displayed below:</p>
+                                                                        <p>
+                                                                            <img src="../../../../assets/Resources/Images/PNGs/script-function-list-output.png" alt="" />
+                                                                        </p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager,Scripting.Unit,Scripting.Asset,Scripting.Property,Scripting.Tenant,Scripting.Violation,Scripting.Owner-Prospect,Scripting.Owner,Scripting.Job,Scripting.Vendor,Scripting.History,Scripting.Home,Scripting.Eviction">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Note.html">Note</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().History().Note()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays information about the most recent note (including service tech hours) on the issue's <span class="Section">History/Notes</span> tile.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager,Scripting.Phone-Number">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Number.html">Number</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().Number()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays the <span class="Column">Issue ID</span> assigned to the service issue.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Priority.html">Priority</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().Priority()]</p>
+                                                                        <p>Displays the <span class="Field">Priority</span> selected on the service issue's <span class="Section">Details</span> tile.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Project.html">Project</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().Project()]</p>
+                                                                        <p>Displays the <span class="Field">Project</span> selected on the service issue's <span class="Section">Details</span> tile.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Requested-Time-Block.html">Requested Time Block</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().RequestedTimeBlock()]</p>
+                                                                        <p>Displays the date and time of the time block that a tenant requested for maintenance scheduling.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Resolution.html">Resolution</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().Resolution()]</p>
+                                                                        <p>Displays the <span class="Field">Resolution</span> as entered on the service issue's <span class="Section">Description</span> tile.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Scheduled-Date.html">Scheduled Date</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().ScheduledDate()]</p>
+                                                                        <p>Displays the date entered in the <span class="Field">Scheduled</span> field of the issue. If the issue was added via the <span class="Window">Maintenance Schedule</span> page in <span class="mc-variable Products.RMX variable">Rent Manager Express</span>, the scheduled date and time block displays.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Tenant,Scripting.Asset,Scripting.Home,Scripting.Owner-Prospect,Scripting.Service-Manager,Scripting.Unit,Scripting.Violation,Scripting.Property,Scripting.Owner,Scripting.Vendor,Scripting.Job,Scripting.History,Scripting.Eviction">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Set-History-Filter.html">Set History Filter</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().SetHistoryFilter()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">This function is designed to filter the total collection of service issue history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Signature-on-File.html">Signature On File</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().SignatureOnFile()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays whether a service issue linked to a property, tenant, prospect, or unit has the <span class="Field">Signature on file</span> field checked. The function displays <span class="Input">True</span> if the field is checked; otherwise displays <span class="Input">False</span>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Status.html">Status</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1" style="padding: 0px;padding-left: 6px;padding-right: 6px;padding-top: 0px;padding-bottom: 0px;border-bottom-style: solid;border-bottom-width: 1px;border-bottom-color: #cedbe7;">
+                                                                        <div>
+                                                                            <p class="Formula">[ServiceManager().Status()]</p>
+                                                                            <p>Displays the <span class="Field">Status</span> selected on the service issue's <span class="Section">Details</span> tile.</p>
+                                                                        </div>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Title.html">Title</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1" style="padding: 0px;">
+                                                                        <table style="width: 100%;mc-table-style: url('../../../../Resources/Tablestyles/Standard.css');" class="TableStyle-Standard" cellspacing="0">
+                                                                            <col class="TableStyle-Standard-Column-Column1" />
+                                                                            <tbody>
+                                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                                    <td class="TableStyle-Standard-BodyA-Column1-Body1">
+                                                                                        <p class="Formula">[ServiceManager().Title()]</p>
+                                                                                        <p>Displays the <span class="Field">Title</span> as entered on the <span class="Window">Issue</span> details page.</p>
+                                                                                    </td>
+                                                                                </tr>
+                                                                            </tbody>
+                                                                        </table>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Total-Hours.html">Total Hours</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().TotalHours()]</p>
+                                                                        <p>Displays the total hours spent on the service issue as displayed on the <span class="Section">Details</span> tile. This number is calculated by adding the amount of time any <span class="mc-variable Products.AppPro variable">rmAppSuite Pro</span> user has checked in, any time entered manually, and any time that added in the issue's <span class="Window">History/Notes</span> pop-up.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Tenant,Scripting.Service-Manager,Scripting.Violation,Scripting.Vendor">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Update-Date.html">Update Date</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().UpdateDate()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays the most recent date and time that the service issue was updated and saved.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Contact,Scripting.Tenant,Scripting.System,Scripting.Loan,Scripting.Asset,Scripting.Current-User,Scripting.Home,Scripting.Owner,Scripting.Owner-Prospect,Scripting.Prospect,Scripting.Primary-Owner,Scripting.Renewals,Scripting.Service-Manager,Scripting.Unit,Scripting.Vendor,Scripting.Property,Scripting.Lease,Scripting.Job,Scripting.Eviction">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/User-Defined-Field.html">User Defined Field</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula" data-mc-conditions="Scripting.Service-Manager">[ServiceManager().UserDefinedField()]</p>
+                                                                        <p data-mc-conditions="Scripting.Service-Manager">Displays the value of the issue-type user defined field (UDF). The <span class="Field">Name</span> of the desired UDF must be specified as a parameter. An example is shown below.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Vendor.html">Vendor</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().Vendor()]</p>
+                                                                        <p>Display the <span class="Field">Vendor</span> selected on the service issue's <span class="Section">Details</span>.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyE-Column1-Body1">
+                                                                        <p><a href="../Functions/Work-Order.html">Work Order</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyD-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().WorkOrder()]</p>
+                                                                        <p>Displays information from a line item on the service issue's <span class="Section">Work Orders Table</span> tile.</p>
+                                                                    </td>
+                                                                </tr>
+                                                                <tr class="TableStyle-Standard-Body-Body1" data-mc-conditions="Scripting.Service-Manager">
+                                                                    <td class="TableStyle-Standard-BodyB-Column1-Body1">
+                                                                        <p><a href="../Functions/Work-Order-Count.html">Work Order Count</a>
+                                                                        </p>
+                                                                    </td>
+                                                                    <td class="TableStyle-Standard-BodyA-Column1-Body1">
+                                                                        <p class="Formula">[ServiceManager().WorkOrderCount()]</p>
+                                                                        <p>Displays the number of line items on the service issue's <span class="Section">Work Orders Table</span> tile.</p>
+                                                                    </td>
+                                                                </tr>
+                                                            </tbody>
+                                                        </table>
+                                                    
+</main>
+</body>
+</html>

@@ -12,8 +12,10 @@ After tenants move out of units, it takes time, effort and money to make those u
  Privilege
  Column
 
- Properties/Units
+ Properties / Units
+
  Make ready board
+
  View
 
  For more information, refer to Control User Access .
@@ -100,7 +102,9 @@ If the make-ready action is an inspection, it displays as green when the Status 
  Column
 
  Service Manager
+
  Issues
+
  View
 
  For more information, refer to Control User Access .
@@ -116,7 +120,9 @@ If the make-ready action is an inspection, it displays as green when the Status 
  Column
 
  Inspections
+
  Inspections
+
  View
 
  For more information, refer to Control User Access .
@@ -210,8 +216,10 @@ If the make-ready action is an inspection, it displays as green when the Status 
  Privilege
  Column
 
- Properties/Units
+ Properties / Units
+
  Make ready process
+
  View, Edit
 
  For more information, refer to Control User Access .
@@ -233,8 +241,10 @@ If the make-ready action is an inspection, it displays as green when the Status 
  Privilege
  Column
 
- Properties/Units
+ Properties / Units
+
  Make ready process
+
  View, Delete
 
  For more information, refer to Control User Access .
@@ -272,8 +282,10 @@ If the make-ready action is an inspection, it displays as green when the Status 
  Column
 
  Service Manager
+
  Issues
- Add, View
+
+ Add, View
 
  For more information, refer to Control User Access .
 

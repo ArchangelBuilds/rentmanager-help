@@ -26,7 +26,7 @@
         <p><span class="mc-variable Products.RM variable">Rent Manager</span> allows you to scan and record multiple checks or money orders in a batch and apply them to tenant or prospect accounts efficiently from one page. If you have <span class="mc-variable Integrations.PP-Zego variable">Zego ePay</span> enabled, then the payments you scan and record in <span class="mc-variable Products.RM variable">Rent Manager</span> can be processed using <span class="mc-variable Integrations.Product-ePay variable">ePay</span>.</p>
         <div class="info">
             <p class="label1">More Information</p>
-            <p>Before scanning checks, you must first set up your Epson check scanner with Scan Manager. For more information, refer to <a href="../../../../Topics/Express/KB/Checks-Scan-Set-Up.html" class="MCXref xref">Set Up Epson Check Scanner</a>. <span class="mc-variable LCS.LCS variable">LCS</span> offers Epson single-feed and multi-feed check scanners to meet your check scanning needs. If you are already using a TellerScan TS 240 or Panini Vision X50 scanner for your check scanning, these models are also supported and compatible with <span class="mc-variable Products.RM variable">Rent Manager</span> check scanning.</p>
+            <p>Before scanning checks, you must first set up your Epson check scanner with Scan Manager. For more information, refer to <a href="../../../../Topics/Express/Financial/Checks/Checks-Scan-Set-Up.html" class="MCXref xref">Set Up Epson Check Scanner</a>. <span class="mc-variable LCS.LCS variable">LCS</span> offers Epson single-feed and multi-feed check scanners to meet your check scanning needs. If you are already using a TellerScan TS 240 or Panini Vision X50 scanner for your check scanning, these models are also supported and compatible with <span class="mc-variable Products.RM variable">Rent Manager</span> check scanning.</p>
             <p>Additionally, the Optical Character Recognition (OCR) feature for check scanning — which converts the image text of your checks into machine-readable text — is part of the licensed feature for Smart Bills and Smart Receipts. For more information, contact your sales representative at <span class="mc-variable LCS.Sales-Email variable">sales@rentmanager.com</span>.</p>
         </div>
         <div class="privs">
@@ -55,7 +55,7 @@
                     </tr>
                 </tbody>
             </table>
-            <p>For more information, refer to <a href="../../../../Topics/Express/Other/Users-Control-Access.html" class="MCXref xref">Control User Access</a>.</p>
+            <p>For more information, refer to <a href="../../../../Topics/Express/System/Users/Users-Control-Access.html" class="MCXref xref">Control User Access</a>.</p>
         </div>
         <h2><a name="H2_1"></a>Step 1:&#160;Scan Check Batch</h2>
         <p>To start scanning a batch of checks using your Epson check scanner, do the following:</p>
@@ -107,7 +107,7 @@
                                 <p>The Epson check scanner you are using to scan checks for this batch.</p>
                                 <div class="prefs">
                                     <p class="label1">Related Preferences</p>
-                                    <p>By default, the check scanner set as your default scanner in personal preferences is selected.&#160;For more information, refer to <a href="../../../../Topics/Express/Other/Personal-Preferences/Check-Scanning.html" class="MCXref xref">Check Scanning (Personal Preferences)</a>.</p>
+                                    <p>By default, the check scanner set as your default scanner in personal preferences is selected.&#160;For more information, refer to <a href="../../../../Topics/Express/System/Personal-Preferences/Check-Scanning.html" class="MCXref xref">Check Scanning (Personal Preferences)</a>.</p>
                                 </div>
                             </td>
                         </tr>
@@ -192,7 +192,7 @@
                             <p class="label1">Related Preferences</p>
                             <p>If you have purchased a license for OCR for check scanning,  the amount read by the scanner is automatically entered in the <span class="Field">Amount</span> field. If the option <span class="Field">Auto fill tenant balance when check scanner does not read amount</span> is enabled in system preferences and the scanner fails to read the amount from the check, the tenant’s current balance populates instead.</p>
                             <p>If you have not purchased the license for OCR, and the option <span class="Field">Auto fill tenant balance when scanning checks</span> is checked in system preferences, this field automatically populates with the tenant or prospect's current outstanding balance, as shown in the <span class="Field">Current Balance</span> column. If unchecked, the amount $0.00 populates.</p>
-                            <p>For more information, refer to <a href="../../../../Topics/Express/Other/System-Preferences/Check-Scanning.html" class="MCXref xref">Check Scanning (System Preferences)</a>.</p>
+                            <p>For more information, refer to <a href="../../../../Topics/Express/System/System-Preferences/Check-Scanning.html" class="MCXref xref">Check Scanning (System Preferences)</a>.</p>
                         </div>
                     </td>
                 </tr>
@@ -220,7 +220,7 @@
                         <p>If there were any issues with scanning the check, an error displays. Errors may occur if the scanner fails to detect the routing number, account number, or payment amount. Errors can also occur if the payment was not matched to a tenant or prospect account.</p>
                         <div class="info">
                             <p class="label1">More Information</p>
-                            <p>An error may also display if a tenant has payments, partial payments, or check payments blocked for their account. For more information, refer to <a href="../../../../Topics/Express/KB/Tenant-Payment-Options-Limit.html" class="MCXref xref">Limit Payment Options for Tenants</a>.</p>
+                            <p>An error may also display if a tenant has payments, partial payments, or check payments blocked for their account. For more information, refer to <a href="../../../../Topics/Express/Tenants-Prospects/Tenants-Payment-Options-Limit.html" class="MCXref xref">Limit Payment Options for Tenants</a>.</p>
                         </div>
                     </td>
                 </tr>
@@ -461,14 +461,15 @@
                                         </thead>
                                         <tbody>
                                             <tr class="TableStyle-Privileges-Body-Body1">
-                                                <td class="TableStyle-Privileges-BodyB-Column1-Body1"><span class="mc-variable Integrations.Product-ePay variable">ePay</span>
+                                                <td class="TableStyle-Privileges-BodyB-Column1-Body1"><span class="mc-variable Privileges._GROUP-ePay variable">ePay</span>
                                                 </td>
-                                                <td class="TableStyle-Privileges-BodyB-Column1-Body1">Perform <span class="mc-variable Integrations.Product-ePay variable">ePay</span> batch processing</td>
+                                                <td class="TableStyle-Privileges-BodyB-Column1-Body1"><span class="mc-variable Privileges.Perform_ePay_batch_processing variable">Perform ePay batch processing</span>
+                                                </td>
                                                 <td class="TableStyle-Privileges-BodyA-Column1-Body1">Enabled</td>
                                             </tr>
                                         </tbody>
                                     </table>
-                                    <p>For more information, refer to <a href="../../../../Topics/Express/Other/Users-Control-Access.html" class="MCXref xref">Control User Access</a>.</p>
+                                    <p>For more information, refer to <a href="../../../../Topics/Express/System/Users/Users-Control-Access.html" class="MCXref xref">Control User Access</a>.</p>
                                 </div>
                                 <p>Post check or money order payments to the selected accounts and process each payment electronically via <span class="mc-variable Integrations.Product-ePay variable">ePay</span>.</p>
                                 <div class="warning">
@@ -477,7 +478,7 @@
                                 </div>
                                 <div class="prefs">
                                     <p class="label1">Related Preferences</p>
-                                    <p>This option is available only if <span class="Field">Enable <span class="mc-variable Integrations.Product-ePay variable">ePay</span></span> is checked in system preferences. For more information, refer to <a href="../../../../Topics/Express/Other/System-Preferences/ePay-General.html" class="MCXref xref">General ePay (System Preferences)</a>.</p>
+                                    <p>This option is available only if <span class="Field">Enable <span class="mc-variable Integrations.Product-ePay variable">ePay</span></span> is checked in system preferences. For more information, refer to <a href="../../../../Topics/Express/System/System-Preferences/ePay-General.html" class="MCXref xref">General ePay (System Preferences)</a>.</p>
                                 </div>
                             </td>
                         </tr>
@@ -490,7 +491,7 @@
                                 <p>If <span class="mc-variable Integrations.Product-ePay variable">ePay</span> is enabled for your database, you can access this option by clicking the drop-down arrow next to <span class="BigButtons">Post as <span class="mc-variable Integrations.Product-ePay variable">ePay</span></span> and select <span class="ActionItems">Post Batch</span>.</p>
                                 <div class="info">
                                     <p class="label1">More Information</p>
-                                    <p>If needed, batches posted this way can be rolled back. However, any late fees charged to the tenant or prospect as part of the batch are <span class="Stress">not</span> removed. For more information, refer to <a href="../../../../Topics/Express/Other/Posting-Rollback.html" class="MCXref xref">Roll Back a Posting</a>.</p>
+                                    <p>If needed, batches posted this way can be rolled back. However, any late fees charged to the tenant or prospect as part of the batch are <span class="Stress">not</span> removed. For more information, refer to <a href="../../../../Topics/Express/Financial/Posting-Rollback.html" class="MCXref xref">Roll Back a Posting</a>.</p>
                                 </div>
                             </td>
                         </tr>
@@ -502,7 +503,7 @@
                 <p>Review the batch information summary, then click <span class="BigButtons">Post</span>.</p>
                 <div class="prefs">
                     <p class="label1">Related Preferences</p>
-                    <p>If the option <span class="Field">Require confirmation of batch total amount when posting</span> is enabled in system preferences, then a <span class="Field">Total Amount</span> field displays on the pop-up. You must enter the total amount of all checks and money orders in the batch to confirm its accuracy before you can click <span class="BigButtons">Post</span>. For more information, refer to <a href="../../../../Topics/Express/Other/System-Preferences/Check-Scanning.html" class="MCXref xref">Check Scanning (System Preferences)</a>.</p>
+                    <p>If the option <span class="Field">Require confirmation of batch total amount when posting</span> is enabled in system preferences, then a <span class="Field">Total Amount</span> field displays on the pop-up. You must enter the total amount of all checks and money orders in the batch to confirm its accuracy before you can click <span class="BigButtons">Post</span>. For more information, refer to <a href="../../../../Topics/Express/System/System-Preferences/Check-Scanning.html" class="MCXref xref">Check Scanning (System Preferences)</a>.</p>
                 </div>
                 <p>The batch is processed and all check and money order payments in the batch are posted to the tenant and prospect accounts for the specified <span class="Field">Transaction&#160;Date</span>.</p>
             </li>

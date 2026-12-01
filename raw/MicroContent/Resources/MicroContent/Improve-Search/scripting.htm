@@ -29,9 +29,10 @@
         <meta name="source-type" value="micro-content" />
         <meta name="truncated" value="false" />
         <meta name="linked" value="True" />
-        <meta name="linkto" value="../../../../Topics/Express/KB/Script-Scripting.htm" />
+        <meta name="linkto" value="../../../../Topics/Express/Scripts/Scripting.htm" />
         <meta name="scopes" value="Files-32770313" />
-        <meta name="Dependencies" content="RMUC Handouts,Training RMU" />
+        <meta name="Archival Considerations" content="RMUC Handouts" />
+        <meta name="Dependencies" content="Training RMU" />
         <meta name="Include Video" content="Scripting,Scripting-Class-Assumed,Scripting-Function-Parameters,Scripting-Syntax" />
         <script src="../../../../Resources/Scripts/jquery.min.js" type="text/javascript">
         </script>
@@ -93,9 +94,9 @@
         <p class="Formula">[<span class="Class">Tenant</span>.<span class="Function">Balance</span>]</p>
         <p class="Formula">[<span class="Class">Vendor</span>.<span class="Function">Balance</span>]</p>
         <p><span class="Class">Classes</span> determine which account type in the database to examine with the function. The first example identifies Tenant as the class, which means the Balance function displays a tenant's transaction ledger balance. The second example identifies Vendor as the class, which means the Balance function displays a vendor's ending account balance.</p>
-        <p>For a complete list of classes, refer to <a href="../../../../Topics/Express/KB/Script-Classes.htm">Script Classes</a>.</p>
+        <p>For a complete list of classes, refer to <a href="../../../../Topics/Express/Scripts/Classes.htm">Script Classes</a>.</p>
         <p><span class="Function">Functions</span> determine what the script examines in the database and typically what should display. In these two examples, the function is Balance and it displays the balance of a specific account.</p>
-        <p>For a complete list of functions, refer to <a href="../../../../Topics/Express/KB/Script-Functions.htm">Script Functions</a>.</p>
+        <p>For a complete list of functions, refer to <a href="../../../../Topics/Express/Scripts/Functions.htm">Script Functions</a>.</p>
         <div class="info">
             <p class="label1">More Information</p>
             <p>Functions and classes are not case-specific. Capitalizing these scripting elements do not impact the script.</p>
@@ -236,10 +237,16 @@
         <p>This time, the parameters were not hard-code literal dates. Instead, the parameters were two functions: FirstDayOfMonth and LastDayOfMonth. As you can imagine, FirstDayOfMonth displays the first day of the current  month and LastDayOfMonth displays the last day of the month. No matter when this script is run, it always displays the total RC charges across that entire month.</p>
         <p>Neither function was placed in double quotes, so <span class="mc-variable Products.RM variable">Rent Manager</span> interprets these two parameters as functions that produce the dates needed. If you put those functions in double quotes, <span class="mc-variable Products.RM variable">Rent Manager</span> would try to read FirstdayOfMonth as a literal date value which would produce unexpected results.</p>
         <p>Both FirstDayOfMonth and LastDayOfMonth have one optional parameter each for determining the date that you want to examine. If no value is set, today's date is assumed.</p>
-        <p class="Example">[TotalCharged("RC",FirstDayOfMonth(DateAdd("m",-1)),LastDayOfMonth(DateAdd("m",-1))]</p>
+        <p class="Formula">[TotalCharged("RC",FirstDayOfMonth(DateAdd("m",-1)),</p>
+        <p class="Formula" style="text-indent: 1.5in;">LastDayOfMonth(DateAdd("m",-1))]</p>
         <p>In this script, an optional parameter was specified for the FirstDayOfMonth and LastDayOfMonth functions. In both cases, the DateAdd was used, which has its own collection of parameters. The purpose of DateAdd is to add or subtract a certain period time from a date. In this script, the DateAdd function subtracts one month from the current date, and then the FirstDayOfMonth function takes the resulting day and changes it to be the first day of that month. This new script displays the total amount of rent charges posted to a specific tenant last month.</p>
         <h2><a name="H2_4"></a>Variables</h2>
         <p>Variables store data and can be used throughout a script when you need that value either displayed or used in a calculation. Variables always begin with a dollar sign. You must set an initial value for any variable you create. It's possible to have scripts later in a template that change the value of the stored variable.</p>
+        <p>Comparison operators are used in condition parameters, such as the parameters in If and While, to establish how <span class="mc-variable Products.RM variable">Rent Manager</span> evaluates the parameter values and if TruePart or FalsePart should be returned.</p>
+        <div class="info">
+            <p class="label1">More Information</p>
+            <p>When using variables with conditional parameters, such as the parameters in If and While, you can establish how <span class="mc-variable Products.RM variable">Rent Manager</span> evaluates the parameter values and determines the result that should be returned. For example, you can enter <span class="Input">++</span> to add one to the variable's value, or enter <span class="Input">--</span> to subtract one from its value. For more information, refer to <a href="../../../../Topics/Express/Scripts/Functions/If.htm" class="MCXref xref">If Function (Script)</a> and <a href="../../../../Topics/Express/Scripts/Functions/While.htm" class="MCXref xref">While Function (Script)</a>.</p>
+        </div>
         <p class="Formula">[$counter=0]</p>
         <p>This simple script declares a variable called $counter. Whenever $counter is used in other scripts in the template, its value is <span class="Input">0</span>.</p>
         <div class="info">
@@ -252,11 +259,11 @@
         <p>This script uses the $chargetype variable as the first parameter of the TotalCharged function. When run, <span class="mc-variable Products.RM variable">Rent Manager</span> replaces the variable with the RC charge type. The script therefore displays the total amount of rent posted to a tenant in <span class="mc-variable Dates.Year4 variable">2026</span>. If the original script is changed to <span class="Formula">[$chargetype="LC"]</span>, then the subsequent TotalCharged function would display late charges posted in the <span class="mc-variable Dates.Year4 variable">2026</span> year.</p>
         <div class="info">
             <p class="label1">More Information</p>
-            <p>Notice that the variables in these examples are not in double quotes. If $chargetype is placed within double quotes, <span class="mc-variable Products.RM variable">Rent Manager</span> looks for a charge type literally named $chargetype, which doesn't exist.</p>
+            <p>Notice that the variables in these examples are not in double quotes. If $chargetype is placed within double quotes, <span class="mc-variable Products.RM variable">Rent Manager</span> looks for a charge type literally named $chargetype, which does not exist.</p>
         </div>
         <h3><a name="H3_5"></a>System Variables</h3>
         <p>System variables work the same as user variables, but these variables are already created by <span class="mc-variable Products.RM variable">Rent Manager</span> and cannot be changed by you. Certain functions have reserved system variables that can be used as special parameters in the function, and other tools, like <span class="mc-variable Products.RW variable">Report Writer</span>, have system variables that can be used in custom reports.</p>
-        <p>System variables always begin with a dollar sign followed by an underscore:  <span class="Formula">$_</span>. For example, <span class="Formula">$_asof</span> is a system variable in <span class="mc-variable Products.RW variable">Report Writer</span> that always contains the date selected by the user in the report options of a report.</p>
+        <p>System variables always begin with a dollar sign followed by an underscore: <span class="Formula">$_</span>. For example, <span class="Formula">$_asof</span> is a system variable in <span class="mc-variable Products.RW variable">Report Writer</span> that always contains the date selected by the user in the report options of a report. For more information, refer to <a href="../../../../Topics/Express/Scripts/System-Variables.htm" class="MCXref xref">Scripting System Variables</a>.</p>
         <p class="Example">[Tenant.Balance($_asof)]</p>
         <p>This script displays the balance of a tenant account as of the report date selected in the report options of the report. The system variable is the input for the first optional parameter of the Balance function. Again, notice that the variable is not in double quotes because the input is not a literal date; it is a variable that stores the date value that should be used by the script.</p>
     </body>

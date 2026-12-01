@@ -78,7 +78,7 @@ The global search tool allows you to search your entire Rent Manager database fo
 
  Vendors
 
- Includes vendor accounts and vendor contacts in the results, and displays columns associated with fields from the vendor's details page and their associated contacts. For more information, refer to Vendor Details (Page) and Vendor Contacts (Pop-Up) .
+ Includes vendor accounts and vendor contacts in the results, and displays columns associated with fields from the vendor's details page and their associated contacts. For more information, refer to Vendor Detail (Page) and Vendor Contacts (Pop-Up) .
 
  Places & Assets
 
@@ -124,7 +124,7 @@ The global search tool allows you to search your entire Rent Manager database fo
 
  Credit Card Transactions
 
- Includes relevant credit card transactions in the results, and displays columns associated with fields from the credit card transaction's details page. For more information, refer to Credit Card Transaction Details (Page) .
+ Includes relevant credit card transactions in the results, and displays columns associated with fields from the credit card transaction's details page. For more information, refer to .
 
  Deposits
 
@@ -198,7 +198,7 @@ The global search tool allows you to search your entire Rent Manager database fo
 
  Eviction
 
- Includes the UDF names and values entered for any tenant evictions, and displays columns associated with fields from the Evictions pop-up. For more information, refer to Evictions (Page) .
+ Includes the UDF names and values entered for any tenant evictions, and displays columns associated with fields from the Evictions pop-up. For more information, refer to Evictions (Pop-Up) .
 
  More Information
 

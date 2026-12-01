@@ -36,8 +36,10 @@ You can use Rent Manager properties to track data for any financial entity that 
  Privilege
  Column
 
- Properties/Units
+ Properties / Units
+
  Properties
+
  View, Edit
 
  For more information, refer to Control User Access .
@@ -144,8 +146,10 @@ You can use Rent Manager properties to track data for any financial entity that 
  Privilege
  Column
 
- Properties/Units
+ Properties / Units
+
  Property Bank Settings
+
  View, Edit
 
  For more information, refer to Control User Access .
@@ -177,7 +181,9 @@ You can use Rent Manager properties to track data for any financial entity that 
  Column
 
  Accounting
+
  General ledger accounts
+
  Add, View
 
  For more information, refer to Control User Access .
@@ -391,8 +397,10 @@ You can use Rent Manager properties to track data for any financial entity that 
  Privilege
  Column
 
- Tenants/Prospects
+ Tenants / Prospects
+
  Lease Terms
+
  View
 
  For more information, refer to Control User Access .
@@ -434,8 +442,10 @@ You can use Rent Manager properties to track data for any financial entity that 
  Privilege
  Column
 
- Asset Management
+ Asset Management
+
  Manage Assets
+
  View
 
  For more information, refer to Control User Access .
@@ -501,11 +511,13 @@ You can use Rent Manager properties to track data for any financial entity that 
  Column
 
  Service Manager
+
  Workflow Projects
+
  View
 
  For more information, refer to Control User Access .
 
  If the property is linked to an active workflow, this tile displays each stage of that workflow process and the number of steps that are completed for each stage. Additionally, you can view each step and its assigned user by clicking to display the Workflow Project Overview .
 
- This tile displays only if the associated workflow project was created from a template with the Show workflow projects on property details option enabled. For more information, refer to Workflow Template Details (Pop-Up) .
+ This tile displays only if the associated workflow project was created from a template with the Show workflow projects on property details option enabled. For more information, refer to Workflow Template Details (Page) .

@@ -21,6 +21,10 @@ Rent Manager is designed to help property management companies succeed. By using
 
  Allows the automatic transfer of money either from ePay payments you made or that you receive from others in the real world and deposits them into the actual bank account(s). For more information, refer to Set Up Zego ePay .
 
+ Flexible Rent
+
+ Through Zego 's partner Flex, this allows you to provide tenants with access to a credit line that lets them split their rent into two payments, while ensuring properties are paid in full when rent is due. For more information, refer to Flexible Rent .
+
  Lockbox
 
  Allows tenants to make physical payments that are mailed to a P.O. box managed by Zego . For more information, refer to Set Up Zego Pay Lockbox .
@@ -37,6 +41,6 @@ Rent Manager is designed to help property management companies succeed. By using
 
  Allows you to offload the property-level utility billing, invoicing, and vendor payment process to Zego and Rent Manager . For more information, refer to Zego Utility Expense Management .
 
- Zego Resident Payout
+ Resident Payout
 
  Allows you to refund security deposits directly to tenants' bank accounts via ePay , eliminating the need to issue paper checks. For more information, refer to Zego Resident Payout .

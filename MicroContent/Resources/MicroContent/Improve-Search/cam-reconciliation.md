@@ -13,7 +13,9 @@ Common area maintenance (CAM) reconciliation is a process that allows you to com
  Column
 
  Commercial Recoverable Expenses (CRE)
+
  Reconcile CAM
+
  Enabled
 
  For more information, refer to Control User Access .
@@ -122,7 +124,7 @@ Common area maintenance (CAM) reconciliation is a process that allows you to com
 
  More Information
 
- If the option Subtract Base Amount is selected, the tenant's base amount is first subtracted from the expense. The result is then multiplied by the by the tenant's pro rata share percentage for the corresponding CRE expense.
+ If the option Subtract Base Amount is selected, the tenant's base amount is first subtracted from the expense. The result is then multiplied by the tenant's pro rata share percentage for the corresponding CRE expense.
 
  Admin Fees
 
@@ -170,8 +172,10 @@ Common area maintenance (CAM) reconciliation is a process that allows you to com
  Privilege
  Column
 
- Sales/Invoicing
+ Sales / Invoicing
+
  Invoices
+
  Add, View
 
  For more information, refer to Control User Access .

@@ -19,17 +19,35 @@ Rent Manager 's Orion AI powers a variety of features to help streamline and exp
 
  For more information, refer to Audit Trail Analysis Powered by Orion AI .
 
+ Bank Register Analysis
+
+ The Bank Register Analysis is a feature that provides an overview of key details about your bank account transactions, including an analysis of the account's overall balance changes, deposits, and payments. You can also use the Bank Register Analysis feature to find unusual transactions and duplicate charges, review memo inconsistencies, and identify cash flow trends.
+
+ For more information, refer to Bank Register Analysis .
+
  Call Summaries
 
  The Orion Call Summary feature generates concise summaries of call recordings created using the rmVoIP phone service. You can use this feature to quickly scan call records, review the important points of each conversation, effectively triage issues, and be well-informed in your responses. Whether you receive a high or low call volume, this feature helps improve your team's efficiency in managing each phone call you receive.
 
  For more information, refer to Call Summaries Powered by Orion AI .
 
+ Express Help
+
+ The Orion AI chat assistant leverages the Express help website to provide useful resources for the pages and processes you may have questions about, all without leaving Express . When you ask a question, the chat assistant uses key words to retrieve data from related help articles, succinctly summarizes the information, provides links to full articles, and gives you the option to contact support for additional assistance.
+
+ For more information, refer to Orion Express Help .
+
  Report Analysis
 
  The Orion Report Analysis is a feature that helps you analyze the data in your Rent Manager reports by summarizing their results in clear overviews that highlight key information. You can review and refine the analysis, and also copy, download, or attach the analysis directly to the report when you export it to save time, improve clarity, and make your reports easier to understand.
 
  For more information, refer to Report Analysis Powered by Orion AI .
+
+ Script Assistant
+
+ The Orion Script Assistant feature, integrated with the existing Script Builder test environment, allows you to explain the data you want to retrieve using Rent Manager 's scripting and generates a structured, testable script that can be used for letters, custom reports, and more. The Script Assistant saves you time by letting you focus on the information you need without having extensive knowledge of the various script classes and functions available in Rent Manager .
+
+ For more information, refer to Orion Script Assistant .
 
  Smart Suite
 

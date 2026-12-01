@@ -2,7 +2,7 @@
 
 Source: https://rmxhelp.rentmanager.com/MicroContent/Resources/MicroContent/Improve-Search/tenant.htm
 
-In Rent Manager , tenant accounts correspond with leases. You can create tenant accounts for any individual or company who rents with you, such as businesses that lease commercial spaces, individuals and families who lease residential spaces, or members who belong to a home owner's association (HOA).
+In Rent Manager , tenant accounts correspond with leases. You can create tenant accounts for any individual or company who rents with you, such as businesses that lease commercial spaces, individuals and families who lease residential spaces, or members who belong to a homeowners association (HOA).
 
  A tenant's details page stores information about who is leasing at your property, such as their name, contact information, lease renewal information, pets, violations, Tenant Web Access (TWA) account details, and notes about your interactions with them.
 
@@ -16,8 +16,10 @@ In Rent Manager , tenant accounts correspond with leases. You can create tenant 
  Privilege
  Column
 
- Tenants/Prospects
+ Tenants / Prospects
+
  Tenants
+
  View, Edit
 
  For more information, refer to Control User Access .
@@ -31,6 +33,8 @@ In Rent Manager , tenant accounts correspond with leases. You can create tenant 
  More Information
 
  Some Rent Manager integrations may display additional banners of information below the scoreboard regarding the feature.
+
+ To access the quick action tenant list, click to the left of the scoreboard. This allows you to easily switch between tenant accounts from within a tenant record so that you can complete tasks without leaving the page. The tenant list also features right-click and bulk select actions to complete tasks faster without unnecessary navigation and filtering options so you can reprioritize your work without losing your place. Additionally, you can customize the order in which tenants display in the list (e.g., account number, address, name, unit, property, etc.). For more information on filters and bulk actions, refer to Tenant Register (Page) .
 
  Addresses
 
@@ -77,36 +81,42 @@ In Rent Manager , tenant accounts correspond with leases. You can create tenant 
 
  Evictions
 
- When a tenant is currently in an open eviction process, the Evictions tile displays at the top of the details page and includes information about the current stage of the assigned eviction workflow. This tile is customizable and displays different information depending on your setup and the assigned workflow. For more information on how to customize the Eviction tile, refer to Eviction Workflows (Page) . For more details about the information that can display in the Eviction tile, refer to Evictions (Page) .
+ When a tenant is currently in an open eviction process, the Evictions tile displays at the top of the details page and includes information about the current stage of the assigned eviction workflow. If there are multiple active evictions for the tenant, they display with the oldest at the top and the newest at the bottom.
+
+ This tile is customizable and displays different information depending on your setup and the assigned workflow. For more information on how to customize the Eviction tile, refer to Eviction Workflows (Page) . For more details about the information that can display in the Eviction tile, refer to Evictions (Pop-Up) .
+
+ More Information
+
+ If the eviction is in a stage where the tenant is not considering legally in eviction, this tile displays only the Notice Date and Date Sent To Attorney editable fields and the tile header is yellow. If the eviction is advanced to put the tenant legally in eviction, the tile updates to display the additional fields shown above and the tile header becomes red.
 
  After an eviction is closed, if the process ends in an eviction, the Eviction tile at the top displays at-a-glance information about the most recent eviction case. If the process does not end in eviction, the Eviction tile no longer displays.
 
  All Evictions
 
- On the details pages for all tenant accounts with a closed eviction, the All Evictions tile displays at the bottom of the page and includes the following information:
+ On the details pages for tenant accounts with a closed eviction, the All Evictions tile displays at the bottom of the page and includes the following information:
 
  Field
  Description
-
- Outcome Type
-
- If the tenant was evicted or not as a result of this eviction case.
 
  Close Date
 
  The date on which the eviction was closed in Rent Manager .
 
- Outcome
+ Eviction Reason
 
- The end result of the eviction case against this tenant. For more information, refer to Eviction Outcomes (Page) .
+ The cause for which the eviction case was opened. For more information, refer to Eviction Reasons (Page) .
 
  Eviction Started
 
  The date on which the eviction case against the tenant was opened in Rent Manager .
 
- Eviction Reason
+ Outcome
 
- The cause for which the eviction case was opened. For more information, refer to Eviction Reasons (Page) .
+ The end result of the eviction case against this tenant. For more information, refer to Eviction Outcomes (Page) .
+
+ Outcome Type
+
+ If the tenant was evicted or not as a result of this eviction case.
 
  General
 
@@ -152,7 +162,7 @@ In Rent Manager , tenant accounts correspond with leases. You can create tenant 
 
  Date
 
- The date the note was created.
+ The date the history/note item was created.
 
  Type
 
@@ -479,11 +489,13 @@ In Rent Manager , tenant accounts correspond with leases. You can create tenant 
  Column
 
  Service Manager
+
  Workflow Projects
+
  View
 
  For more information, refer to Control User Access .
 
  If the tenant is linked to an active workflow, this tile displays each stage of that workflow process and the number of steps that are completed for each stage. Additionally, you can view each step and its assigned user by clicking to display the Workflow Project Overview .
 
- This tile displays only if the associated workflow project was created from a template with the Show workflow projects on tenant details option enabled. For more information, refer to Workflow Template Details (Pop-Up) .
+ This tile displays only if the associated workflow project was created from a template with the Show workflow projects on tenant details option enabled. For more information, refer to Workflow Template Details (Page) .

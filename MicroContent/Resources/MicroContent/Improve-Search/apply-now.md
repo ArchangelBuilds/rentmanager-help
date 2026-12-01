@@ -10,9 +10,9 @@ Apply Now allows prospective tenants to submit an online application and automat
 
  You can design your applications in Rent Manager to suit the needs of each of your properties, and assign those applications to their associated properties. Applications can be used and customized for many types of applicants, such as tenants applying to lease an apartment or home, short-term rental guests applying to rent a campsite, or students applying to live in student housing.
 
- Related Preferences
+ More Information
 
- Before you can start using Apply Now applications, you must first check the Enable Apply Now option in system web preferences. For more information, refer to Tenant Web Access Apply Now General (System Web Preferences) .
+ Before you can start using Apply Now applications, you must first check the Enable Apply Now option in system web preferences. For more information, refer to Default Application Settings (Pop-Up) .
 
  Types of Applications
 

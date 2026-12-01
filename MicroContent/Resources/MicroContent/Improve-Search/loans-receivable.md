@@ -20,6 +20,29 @@ Rent Manager provides a loans receivable management feature to help users create
 
  To view and manage your loans receivables, go to   arrow_forward Receivables arrow_forward Loans Receivable arrow_forward Loans Receivable .
 
+ Filter Options
+
+ The following filter options are available on this page.
+
+ Option
+ Description
+
+ Property
+
+ Select the properties whose loans should display.
+
+ Saved Filters
+
+ Select a previously-saved filter from the list. Alternatively, click to set up a new advanced filter. To save the advanced filter for future use, click Save And Apply .
+
+ Search
+
+ Enter the desired search criteria to display results that include the criteria.
+
+ Show Open Loans Only
+
+ Check to hide loans that have been closed.
+
  Column Descriptions
 
  The following columns are available on this page. By default, some columns display only if added via .
@@ -31,17 +54,13 @@ Rent Manager provides a loans receivable management feature to help users create
 
  The date when the loan begins calculating interest.
 
- Tenant
+ Principal Balance
 
- The name of the tenant responsible for the loan.
+ The loan's principal remaining balance.
 
  Property
 
  The property associated with the loan.
-
- Unit
-
- The unit associated with the tenant responsible for the loan.
 
  Reference
 
@@ -53,13 +72,17 @@ Rent Manager provides a loans receivable management feature to help users create
 
  Sale Amount = Original principal + Down Payment
 
- Principal Balance
-
- The loan's principal remaining balance.
-
  Status
 
  If a loan has an open balance , Open displays. If a loan was paid off or defaulted, Closed displays. Closed loans only display in the list if Show Open Loans Only is unchecked.
+
+ Tenant
+
+ The name of the tenant responsible for the loan.
+
+ Unit
+
+ The unit associated with the tenant responsible for the loan.
 
  Available Columns
  Description

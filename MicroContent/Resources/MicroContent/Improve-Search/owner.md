@@ -13,7 +13,9 @@ In Rent Manager , owners are the people or organizations that own the properties
  Column
 
  Owners
+
  Owners
+
  View, Edit
 
  For more information, refer to Control User Access .
@@ -236,11 +238,13 @@ If this option is unchecked, Rent Manager simply pays out the remaining balance 
  Column
 
  Service Manager
+
  Workflow Projects
+
  View
 
  For more information, refer to Control User Access .
 
  If the owner is linked to an active workflow, this tile displays each stage of that workflow process and the number of steps that are completed for each stage. Additionally, you can view each step and its assigned user by clicking to display the Workflow Project Overview .
 
- This tile displays only if the associated workflow project was created from a template with the Show workflow projects on owner details option enabled. For more information, refer to Workflow Template Details (Pop-Up) .
+ This tile displays only if the associated workflow project was created from a template with the Show workflow projects on owner details option enabled. For more information, refer to Workflow Template Details (Page) .

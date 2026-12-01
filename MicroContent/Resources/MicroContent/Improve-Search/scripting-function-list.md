@@ -35,7 +35,7 @@ Functions determine what the script examines in the database and, typically, wha
 
  [Vendor().AccountNumber]
 
- Displays the account number entered on the Bill Settings tile for the vendor.
+ Displays the Account Number entered on the Bill Settings tile for the vendor.
 
  Action
 
@@ -70,6 +70,12 @@ Functions determine what the script examines in the database and, typically, wha
  [Tenant().Lease().Insurance().AdditionalInsured]
 
  Displays a comma separated list containing the names entered as the Additional Insured on the insurance policy.
+
+ Additional Recurring
+
+ [Prospect.RentQuotes().AdditionalRecurring()]
+
+ Displays the total of all selected recurring charges in the rent quote and any included other rentable items (ORIs), excluding the Rent amount.
 
  Address Count
 
@@ -113,13 +119,13 @@ Functions determine what the script examines in the database and, typically, wha
 
  [Tenant().Loan(Tenant.TenantLoanCount()-1).AdjustedPrincipal]
 
- Displays—for the most recent preexisting loan that was established prior to being tracked and managed in Rent Manager —the outstanding remaining principal as it displays in the Adjusted Principal field in the loan’s scoreboard and when the loan is printed.
+ Displays—for the most recent preexisting loan that was established prior to being tracked and managed in Rent Manager 12 —the outstanding remaining principal as it displays in the Adjusted Principal field in the loan’s scoreboard and when the loan is printed.
 
  Adjusted Start Date
 
  [Tenant().Loan(Tenant.TenantLoanCount()-1).AdjustedStartDate]
 
- Displays—for the most recent preexisting loan that was established prior to being tracked and managed in Rent Manager —the projected date of the first payment to be collected as it displays in the Adjusted Start Date field in the loan’s scoreboard and when the loan is printed.
+ Displays—for the most recent preexisting loan that was established prior to being tracked and managed in Rent Manager 12 —the projected date of the first payment to be collected as it displays in the Adjusted Start Date field in the loan’s scoreboard and when the loan is printed.
 
  Adjustment Amount
 
@@ -167,13 +173,13 @@ Functions determine what the script examines in the database and, typically, wha
 
  Agent First Name
 
- [ Class() .Marketing.FirstName]
+ [ Class() .Marketing.AgentFirstName]
 
  Displays the leasing agent's First Name as entered in the Marketing Setup pop-up's Advanced Settings .
 
  Agent Last Name
 
- [ Class() .Marketing.LastName]
+ [ Class() .Marketing.AgentLastName]
 
  Displays the leasing agent's Last Name as entered in the Marketing Setup pop-up's Advanced Settings .
 
@@ -229,53 +235,7 @@ Functions determine what the script examines in the database and, typically, wha
 
  Displays whether the service issue has the Allowed to Enter field checked. The function displays True if the field is checked and False if the field is not checked.
 
- Amenities Count
-
- [Property().AmenitiesCount]
-
- Displays the total number of checked amenities available at the property.
-
- [Prospect.AmenitiesCount]
-
- Displays the number of amenities entered on the prospect's Preferences tile.
-
- [Unit().AmenitiesCount]
-
- Displays the number of amenities checked on the unit's Amenities tile.
-
- Amenities List
-
- [Property().AmenitiesList]
-
- Displays a list of amenities (separated by commas) available at the property.
-
- [Prospect.AmenitiesList]
-
- Displays a list of preferred amenities (separated by commas) as entered on the prospect's Preferences tile.
-
- [Unit().AmenitiesList]
-
- Displays a list of amenities (separated by commas) as entered on the unit's Amenities tile.
-
- Amenity
-
- [Prospect.Amenity()]
-
- Displays name, comment, or price information associated with a preferred amenity specified on the prospect's Preferences tile.
-
- [Unit().Amenity()]
-
- Displays the name of a checked amenity as listed on the unit's Amenities tile.
-
- [Property().Amenity()]
-
- Displays the name of the first checked amenity available at the property.
-
  Amount
-
- [Prospect.RentQuotes().Amount]
-
- Displays the dollar amount of the rent quote.
 
  [Violation().Stage().Amount]
 
@@ -300,16 +260,6 @@ Functions determine what the script examines in the database and, typically, wha
  [Property().AmountPaid()]
 
  Displays the total amount paid by tenants at property for a specified date.
-
- Amps
-
- [Prospect.Amps]
-
- Displays the number of amperes (amps) the outlet is rated for, which is entered in the STR prospect's Preferences tile.
-
- [Unit().Amps]
-
- Displays the number of amperes (amps) the outlet is rated for, which is entered on the unit's RV / Campground Information tile.
 
  Annual Income
 
@@ -341,23 +291,9 @@ Functions determine what the script examines in the database and, typically, wha
 
  Displays the Application Date entered into the Lead Information tile for the owner prospect.
 
- [Prospect.ApplicationDate()]
+ [Prospect.ApplicationDate]
 
  Displays Application Date entered into the Lead Information tile for the prospect.
-
- Apply Now URL
-
- [ Class(). FinancialProperty.ApplyNowURL]
-
- Displays the Apply Now URL at which an application can be submitted for the asset's financial property.
-
- [Property().ApplyNowURL]
-
- Displays the Apply Now URL at which an application can be submitted for the property.
-
- [Unit().ApplyNowURL]
-
- Displays the Apply Now URL at which an application can be submitted for the unit.
 
  Arrival Date
 
@@ -390,6 +326,12 @@ Functions determine what the script examines in the database and, typically, wha
  [Asset().AssetID]
 
  Displays the system-generated identification number for the asset. This number does not otherwise display in Rent Manager .
+
+ Asset Image
+
+ [ Class(). Asset().AssetImage()]
+
+ Displays an image uploaded to the asset's Images tile.
 
  Asset List
 
@@ -483,6 +425,8 @@ Functions determine what the script examines in the database and, typically, wha
 
  Displays the vendor's account balance as of a specified date.
 
+ Balance
+
  [ Class(). Reservation(ReservationCount - 1).Balance]
 
  Displays the total of any remaining open charges for the most recent reservation.
@@ -508,42 +452,6 @@ Functions determine what the script examines in the database and, typically, wha
  [ Class(). PrimaryOwner.BankBalance()]
 
  Displays the total balance of the primary owner's bank account(s) as displayed in the Balance field on the primary owner's scoreboard.
-
- Bathrooms
-
- [Asset().Bathrooms]
-
- Displays the number of bathrooms as entered on the asset's General tile, if the asset is a home-type asset.
-
- [ Class(). Home().Bathrooms]
-
- Displays the number of bathrooms as entered the home-type asset's General tile.
-
- [Unit().Bathrooms]
-
- Displays the number of bathrooms as entered on the unit's Miscellaneous tile.
-
- [Unit().UnitType.Bathrooms]
-
- Displays the number of bathrooms as entered on the unit type's General tile.
-
- Bedrooms
-
- [Asset().Bedrooms]
-
- Displays the number of bedrooms as entered on the asset's General tile, if the asset is a home-type asset.
-
- [ Class(). Home().Bedrooms]
-
- Displays the number of bedrooms as entered the home-type asset's General tile.
-
- [Unit().Bedrooms]
-
- Displays the number of bedrooms as entered on the unit's Miscellaneous tile.
-
- [Unit().UnitType.Bedrooms]
-
- Displays the number of bedrooms as entered on the unit type's General tile.
 
  Billing Name 1
 
@@ -707,13 +615,15 @@ Bruce Shultz
 
  Category
 
- [ServiceManager().Category()]
-
- Displays the Category selected on the Details tile of the service issue.
-
  [Vendor().Category]
 
  Displays the text entered in the Category field on the vendor's details page.
+
+ Category
+
+ [ServiceManager().Category()]
+
+ Displays the Category selected on the Details tile of the service issue.
 
  Category Description
 
@@ -739,6 +649,12 @@ Bruce Shultz
 
  Displays the reference for the violation that precedes the text of the associated code as entered in the CC&R Reference field on the Violation details page.
 
+ Charge List
+
+ [ Class(). Reservation(ReservationCount - 1).ChargeList()]
+
+ Displays a list of charges found on the most recent reservation's Transaction tab.
+
  Charge Type
 
  [Violation().Stage().ChargeType]
@@ -762,14 +678,6 @@ Bruce Shultz
  [Tenant().ChargesList()]
 
  Displays each charge linked to the selected tenant within a specified date range.
-
- [ Class(). Reservation(ReservationCount - 1).ChargeList()]
-
- Displays a list of charges for the most recently made reservation, as listed on the View Transactions page for the reservation.
-
- More Information
-
- This function is the same as other ChargesList functions, but when used with the Reservation class, the syntax in the script is written as singular ChargeList.
 
  Chart Value
 
@@ -815,7 +723,7 @@ Bruce Shultz
 
  Displays the date and time when Save was clicked upon completing the Check In Registration wizard on the most recent reservation. The output is formatted as displayed below:
 
- 8/27/2026 11:48:26 AM
+ 11/17/2026 11:48:26 AM
 
  Checklist
 
@@ -871,6 +779,10 @@ Bruce Shultz
 
  Close Date
 
+ [Tenant().Eviction().CloseDate]
+
+ Displays the date that the tenant's eviction case was resolved.
+
  [ServiceManager().CloseDate()]
 
  Displays the date on which the Close Date box was initially checked on the service issue in the Issue details page.
@@ -879,9 +791,9 @@ Bruce Shultz
 
  Displays the date on which the selected violation was closed as entered in the Closed field on the Violation details page.
 
- Closed Date
+ Close Date
 
- [Tenant().Eviction().ClosedDate]
+ [Tenant().Eviction().CloseDate]
 
  Displays the date that the tenant's eviction case was resolved.
 
@@ -921,59 +833,19 @@ Bruce Shultz
 
  Allows columns in Report Writer to reference the results of another, previously-calculated column. This function works only in Report Writer (RW) .
 
- Comment
+ Commercial User Defined Field
 
- [Asset().Comment]
+ [Tenant.Lease.CommercialUserDefinedField()]
 
- Displays the text entered in the Comment tile of the Asset details page.
+ Displays the information in the specified UDF for the tenant's commercial lease.
 
- [ Class(). FinancialProperty.Comment]
+ [Tenant.Lease.Renewal(Tenant.Lease.LeaseRenewalCount() - 1).CommercialUserDefinedField()]
 
- Displays the text entered in the Comments field of the asset's financial property Other Information tile.
+ Displays the information in the specified UDF found on the tenant's most recent commercial lease.
 
- [ Class(). Home().Comment]
+ More Information
 
- Displays the text entered in the Comment tile of the Asset details page for the home-type asset.
-
- [Owner().Comment]
-
- Displays the text entered in the Comment tile of the Owner details page.
-
- [OwnerProspect().Comment]
-
- Displays the text entered in the Comment tile of the Owner prospect details page.
-
- [Property().Comment]
-
- Displays the text entered in the Comments field of the property Other Information tile.
-
- [ Class(). PrimaryOwner.Comment]
-
- Displays the text entered in the Comment tile of the Owner details page for the primary owner.
-
- [Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).Comment]
-
- Displays the Comment entered by the tenant in Tenant Web Access upon declining their most recent lease renewal offer.
-
- [Tenant().Comment]
-
- Displays the text entered in the Comment tile of the Tenant details page.
-
- [ Class(). Reservation(ReservationCount - 1).Comment]
-
- Displays the Request listed on the most recent reservation.
-
- [Unit().Comment]
-
- Displays the text entered in the Comment field of the Unit's General tile.
-
- [Vendor().Comment]
-
- Displays the text entered in the Comment tile of the Vendor details page.
-
- [ Class(). Contact().Comment()]
-
- Displays the text entered in the Comment section of the vendor's contact.
+ If you insert a function from the Insertable Fields list in a letter template, the index automatically populates with a scripted formula: (Lease.LeaseRenewalCount() - 1) . This allows you to return data for the most recent lease renewal created for the tenant.
 
  Committee Member List
 
@@ -1273,9 +1145,9 @@ Jocelyn Jones
 
  CRE Escalation Amount PSF
 
- [Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CRENextEscalationAmountPSF()]
+ [Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationAmountPSF()]
 
- Displays information found on the Charge Escalations tab of the commercial tenant's most recent commercial lease.
+ Displays information found on the Charge Escalations tab of the commercial tenant's most recent lease.
 
  More Information
 
@@ -1303,7 +1175,7 @@ Jocelyn Jones
 
  [Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).CREEscalationListCount()]
 
- Displays the total number of escalations on the Charge Escalations tab of the commercial tenant's most recent commercial lease renewal in Rent Manager .
+ Displays the total number of escalations on the Charge Escalations tab of the commercial tenant's most recent commercial lease renewal in Rent Manager 12 .
 
  CRE Next Escalation Amount
 
@@ -1389,21 +1261,21 @@ Jocelyn Jones
 
  Current Location Property
 
- [Asset().CurrentLocationProperty]
+ [Asset().CurrentLocationProperty()]
 
  Displays the property to which the asset is currently linked.
 
- [ Class(). Home().CurrentLocationProperty]
+ [ Class(). Home().CurrentLocationProperty()]
 
  Displays the property to which the home-type asset is currently linked.
 
  Current Location Unit
 
- [Asset().CurrentLocationUnit]
+ [Asset().CurrentLocationUnit()]
 
  Displays the unit to which the asset is currently linked.
 
- [ Class(). Home().CurrentLocationUnit]
+ [ Class(). Home().CurrentLocationUnit()]
 
  Displays the unit to which the home-type asset is currently linked.
 
@@ -1447,11 +1319,11 @@ Jocelyn Jones
 
  Current Status
 
- [Asset().CurrentStatus]
+ [Asset().CurrentStatus()]
 
  Displays the status currently assigned to the asset in the Asset Status History tile.
 
- [ Class(). Home().CurrentStatus]
+ [ Class(). Home().CurrentStatus()]
 
  Displays the status currently assigned to the home-type asset in the Asset Status History tile.
 
@@ -1535,24 +1407,6 @@ Jocelyn Jones
 
  Displays the number of days in a year used to calculate the daily interest of the tenant's loan. This value ( 360 or 365 ) is defined when the daily interest loan is created. If the loan is not a daily interest loan, the function outputs 0 .
 
- Days Vacant
-
- [Unit().DaysVacant()]
-
- Displays the number of days the unit has been vacant. If the unit it currently occupied or has never been occupied, nothing displays.
-
- Decision Code
-
- [ Class(). Contact().Screening.DecisionCode]
-
- Displays the decision code in the associated screening for the specified contact and class. Possible values include: No Decision , Approved , Declined , Warning , Conditional Approval , or Pending .
-
- Decision Text
-
- [ Class(). Contact().Screening.DecisionText]
-
- Displays the decision text explaining the decision code in the associated screening for the specified contact and class.
-
  Default Account
 
  [Vendor().DefaultAccount]
@@ -1563,7 +1417,7 @@ Jocelyn Jones
 
  [ Class(). FinancialProperty.DefaultBankName]
 
- Displays the Default Bank selected on the asset's financial property Other Information tile .
+ Displays the Default Bank selected on the asset's financial property Other Information tile.
 
  [Property().DefaultBankName]
 
@@ -1639,10 +1493,6 @@ Jocelyn Jones
 
  Displays selected details in the associated screening for the specified contact and class. Each block of screening details is shown in a line as a string of one or more specified screening fields. If no fields are specified in the Format parameter, the results display by default the Agency, Score, Date, Min, Max, and Factors separated by spaces. Additional variables are available to display in each line. An example is shown below.
 
- [Tenant.Contact.Screening.Details("$_Name \t$_Score \t$_Agency \t$_Date \n")]
-
- Displays a new line with a customized list of the name, score, agency, and date for the primary contact of the current tenant account.
-
  Dimensions
 
  [Asset().Dimensions]
@@ -1652,72 +1502,6 @@ Jocelyn Jones
  [ Class(). Home().Dimensions]
 
  Displays the size of the home.
-
- Display Color
-
- [ Class(). FinancialProperty.DisplayColor]
-
- Displays the name of the color selected in the Display Color field of the financial property's General tile.
-
- [OwnerProspect().DisplayColor]
-
- Displays the name of the color selected in the Display Color field of the owner prospect's Miscellaneous tile.
-
- [Property().DisplayColor]
-
- Displays the name of the color selected in the Display Color field of the property's General tile.
-
- [Prospect.DisplayColor]
-
- Displays the name of the color selected in the Prospect Color field of the prospect's General tile.
-
- [Tenant().DisplayColor]
-
- Displays the name of the color selected in the Display Color field of the tenant's Miscellaneous tile.
-
- [Unit().DisplayColor]
-
- Displays the name of the color selected in the Display Color field of the unit's General tile.
-
- Display Color Code
-
- [ Class(). FinancialProperty.DisplayColorCode]
-
- Displays the hexadecimal code of the color selected in the Display Color field of the financial property's General tile.
-
- [Property().DisplayColorCode]
-
- Displays the hexadecimal code of the color selected in the Display Color field of the property's General tile.
-
- [Prospect.DisplayColorCode]
-
- Displays the hexadecimal code of the color selected in the Prospect Color field of the prospect's General tile.
-
- [Tenant().DisplayColorCode]
-
- Displays the hexadecimal code of the color selected in the Display Color field of the tenant's Miscellaneous tile.
-
- [Unit().DisplayColorCode]
-
- Displays the hexadecimal code of the color selected in the Display Color field of the unit's General tile.
-
- Display Color ID
-
- [ Class(). FinancialProperty.DisplayColorID]
-
- Displays the internal Rent Manager color ID of the color selected in the Display Color field of the financial property's General tile.
-
- [Property().DisplayColorID]
-
- Displays the internal Rent Manager color ID of the color selected in the Display Color field of the property's General tile.
-
- [Tenant().DisplayColorID]
-
- Displays the internal Rent Manager color ID of the color selected in the Display Color field of the tenant's Miscellaneous tile.
-
- [Unit().DisplayColorID]
-
- Displays the internal Rent Manager color ID of the color selected in the Display Color field of the unit's General tile.
 
  Display Name
 
@@ -2171,16 +1955,6 @@ Jocelyn Jones
 
  Displays the Monthly Flat Fee as entered on the property Fees Setup pop-up.
 
- Floor
-
- [Prospect.Floor]
-
- Displays the names of the Preferred Floors as entered on the prospect's Preferences tile.
-
- [Unit().Floor]
-
- Displays the Floor as entered on the unit's General tile.
-
  Floor Count
 
  [Prospect.FloorCount]
@@ -2199,11 +1973,11 @@ Jocelyn Jones
 
  Adjusts the formatting of a date, time, or numeric value.
 
- Formatted Decision Text
+ Formatted Workflow Solution Text
 
- [ Class(). Contact().Screening.FormattedDecisionText]
+ [ Class(). Contact().Screening.FormattedWorkflowSolutionText]
 
- Display the formatted decision text describing the decision code in the associated screening for the specified contact and class. Up to two lines are returned, split with a new line.
+ Display the formatted workflow solution text describing the workflow solution code in the associated screening for the specified contact and class. Up to two lines are returned, split with a new line.
 
  Full Address
 
@@ -2224,6 +1998,8 @@ Norwood, OH 45212
  [ Class(). ContactByType().FullName()]
 
  Displays information from the specified contact type's View Contacts pop-up.
+
+ Full Name
 
  [ Class(). Contact().Screening.FullName]
 
@@ -2311,61 +2087,35 @@ Norwood, OH 45212
 
  Displays whether a service issue linked to a property, tenant, prospect, or unit has the Pets field checked. The function displays True if the field is checked; otherwise displays False .
 
- History Count
-
- [Asset().HistoryCount()]
-
- Displays the total number of history/notes on the asset's History/Notes pop-up.
-
- [Job().HistoryCount()]
-
- Displays the total number of history/notes on the job's History/Notes pop-up.
-
- [ Class(). Home().HistoryCount()]
-
- Displays the total number of history/notes on the home-type asset's History/Notes pop-up.
-
- [OwnerProspect().HistoryCount()]
-
- Displays the total number of history/notes on the prospect's History/Notes pop-up.
-
- [Property().HistoryCount()]
-
- Displays the total number of history/notes on the property's History/Notes pop-up.
-
- [Owner().HistoryCount()]
-
- Displays the total number of history/notes on the owner's History/Notes pop-up.
-
- [ServiceManager().HistoryCount()]
-
- Displays the total number of history/notes on the service issue's History/Notes pop-up.
-
- [Tenant().HistoryCount()]
-
- Displays the total number of history/notes on the tenant's History/Notes pop-up.
-
- [Tenant().Eviction().HistoryCount()]
-
- Displays the number of history/note items for the tenant's eviction process based on the parameters selected.
-
- [Unit().HistoryCount()]
-
- Displays the total number of history/notes on the unit's History/Notes pop-up.
-
- [Vendor().HistoryCount()]
-
- Displays the total number of history/notes on the vendor's History/Notes pop-up.
-
- [Violation().HistoryCount()]
-
- Displays the total number of history/notes on the violation's History/Notes pop-up.
-
  Home ID
 
  [ Class(). Home().HomeID]
 
  Displays the system-generated ID of the home-type asset.
+
+ Home Image
+
+ [ Class(). Home().HomeImage()]
+
+ Displays a selected image uploaded to the home-type asset's details page.
+
+ Homeowner Status
+
+ [ Class(). Home().HomeownerStatus()]
+
+ Displays the current homeowner status of a home-type asset.
+
+ Homeowner Status Count
+
+ [ Class(). Home().HomeownerStatusCount()]
+
+ Displays the total number of homeowner statuses that were assigned to the home-type asset.
+
+ Homeowner Status List
+
+ [ Class(). Home().HomeownerStatusList()]
+
+ Displays a list of all homeowner statuses for the home-type asset.
 
  If
 
@@ -2374,17 +2124,16 @@ Norwood, OH 45212
  Tests a "Condition" parameter and then executes one of two specified statements. If the "Condition" is true, the code defined for "TruePart" is executed. Otherwise, the code defined for "FalsePart" is executed.
 
  Image
- (Logo)
 
- [ Class(). FinancialProperty.Image(Property.LogoPath())]
+ [ Class(). FinancialProperty.Image(Property.LogoPath)]
 
  Displays the image uploaded to the asset's financial property Property Logo tile.
 
- [ Class(). Contact.Image(Contact.ImagePath())]
+ [ Class(). Contact().Image(Contact.ImagePath)]
 
  Displays the image uploaded to the contact's View Contacts pop-up.
 
- [Property.Image(Property.LogoPath())]
+ [Property.Image(Property.LogoPath)]
 
  Displays the image uploaded to the property's Property Logo tile.
 
@@ -2400,24 +2149,6 @@ Norwood, OH 45212
 
  Displays the image uploaded to the violation's Violation Image tile.
 
- Image Count
-
- [ Class(). FinancialProperty.ImageCount()]
-
- Displays the total number of images uploaded to the asset's financial property details page.
-
- [ Class(). Marketing.ImageCount()]
-
- Displays the number of images assigned to the Images section. Only images associated with the image type(s) specified on the Marketing Setup pop-up in the Unit Images or Property Images drop-down list.
-
- [Property().ImageCount()]
-
- Displays the total number of images uploaded to the property details page.
-
- [Unit().ImageCount()]
-
- Displays the total number of images uploaded to the unit details page.
-
  Image Path
 
  [ Class(). Contact().ImagePath]
@@ -2428,23 +2159,75 @@ Norwood, OH 45212
 
  Displays the file path of the image uploaded to the specified contact type's View Contacts pop-up.
 
- Image URL
+ Image User Defined Field
 
- [ Class(). FinancialProperty.ImageURL()]
+ [Asset().ImageUserDefinedField()]
 
- Displays the URL address for a selected image uploaded to the asset's financial property details page.
+ Displays the image in the specified image UDF for the asset.
 
- [ Class(). Marketing.ImageURL()]
+ [ Class(). Contact().ImageUserDefinedField()]
 
- Displays the file path to the source file of the selected image on the Images section. Only images associated with the type(s) specified on the Marketing Setup pop-up in the Unit Images or Property Images drop-down list.
+ Displays the image in the specified image UDF for the contact.
 
- [Property().ImageURL()]
+ [CurrentUser.ImageUserDefinedField()]
 
- Displays the URL address for a selected image uploaded to the property details page.
+ Displays the image in the specified image UDF for the current user.
 
- [Unit().ImageURL()]
+ [Eviction.ImageUserDefinedField()]
 
- Displays the URL address for a selected image uploaded to the unit details page.
+ Displays the image in the specified UDF for the eviction.
+
+ [ Class(). Home().ImageUserDefinedField()]
+
+ Displays the image in the specified image UDF for the home-type asset.
+
+ [Job().ImageUserDefinedField()]
+
+ Displays the image in the specified image UDF for the current job.
+
+ [Tenant().Loan(Tenant.TenantLoanCount()-1).ImageUserDefinedField()]
+
+ Displays the image in the specified image UDF for the tenant's loan.
+
+ More Information
+
+ If you insert a function from the Insertable Fields list in a letter template, the index automatically populates with a scripted formula: (Tenant.TenantLoanCount()-1) . This allows you to return data for the most recent loan created for the tenant.
+
+ [Owner().ImageUserDefinedField()]
+
+ Displays the image in the specified image UDF for the owner.
+
+ [OwnerProspect().ImageUserDefinedField()]
+
+ Displays the image in the specified image UDF for the owner prospect.
+
+ [Property().PrimaryOwner.ImageUserDefinedField()]
+
+ Displays the image in the specified image UDF for the property's primary owner.
+
+ [Prospect.ImageUserDefinedField()]
+
+ Displays the image in the specified image UDF for the prospect.
+
+ [ServiceManager().ImageUserDefinedField()]
+
+ Displays the image in the specified image UDF for the issue.
+
+ [System.ImageUserDefinedField()]
+
+ Displays the image in the specified system-level image UDF.
+
+ [Tenant().ImageUserDefinedField()]
+
+ Displays the image in the specified image UDF for the tenant.
+
+ [Unit().ImageUserDefinedField()]
+
+ Displays the image in the specified image UDF for the unit.
+
+ [Vendor().ImageUserDefinedField()]
+
+ Displays the image in the specified image UDF for the vendor.
 
  Images
 
@@ -2520,13 +2303,13 @@ Norwood, OH 45212
 
  [Tenant().Loan(Tenant.TenantLoanCount()-1).InterestPaid()]
 
- Displays the interest paid during a specified date range for the tenant's loan. Any interest paid prior to the loan being tracked in Rent Manager is not included in this total.
+ Displays the interest paid during a specified date range for the tenant's loan. Any interest paid prior to the loan being tracked in Rent Manager 12 is not included in this total.
 
  Interest Rate
 
  [Tenant().Loan(Tenant.TenantLoanCount()-1).InterestRate()]
 
- Displays the Interest Rate on the loan's scoreboard.
+ Displays the Current Interest Rate (%) on the loan's scoreboard in Rent Manager 12 .
 
  Interested Units
 
@@ -2580,17 +2363,11 @@ Norwood, OH 45212
 
  Displays True if the home-type asset has Allow asset to be rented checked on the General tile. Otherwise, it displays False .
 
- Is Asset
-
- [Unit().IsAsset]
-
- Displays True if the unit is an asset; otherwise, False displays.
-
  Is Board Member
 
  [ Class(). Contact().IsBoardMember()]
 
- Displays whether or not the contact is an active association board member in Rent Manager .
+ Displays whether or not the contact is an active association board member in Rent Manager 12 .
 
  Is Closed
 
@@ -2616,7 +2393,7 @@ Norwood, OH 45212
 
  [ Class(). Contact().IsCommitteeMember]
 
- Displays whether or not the contact is an association committee member in Rent Manager .
+ Displays whether or not the contact is an association committee member in Rent Manager 12 .
 
  Is Company
 
@@ -2626,7 +2403,7 @@ Norwood, OH 45212
 
  Is Confirmed
 
- [ServiceManager().IsConfirmed()]
+ [ServiceManager().IsConfirmed]
 
  Displays whether the issue's scheduled date and time block is confirmed on the Maintenance Schedule page in Rent Manager Express . The function displays True if the issue is confirmed and False if the issue is not confirmed.
 
@@ -2716,7 +2493,7 @@ Norwood, OH 45212
 
  Is Property Level Online Listings
 
- [ Class(). FinancialProperty.IsPropertyLevelOnlineListing]
+ [ Class(). FinancialProperty.IsPropertyLevelOnlineListings]
 
  Displays True if the Property Level Online Listings option on the asset's financial property Other Information tile is checked; otherwise, False displays.
 
@@ -2833,12 +2610,6 @@ Norwood, OH 45212
  [System.LastMonth]
 
  Displays the date range of the previous month (for example, 04/01/ 2026 - 04/30/ 2026 if today's month is May).
-
- Last Move Out
-
- [Unit().LastMoveOut()]
-
- Displays the most recent Move Out Date as specified on the unit's Occupancy tile.
 
  Last Name
 
@@ -3088,12 +2859,6 @@ Norwood, OH 45212
 
  Length
 
- [Prospect.Length]
-
- Displays the length entered in the STR prospect's Preferences tile. The output is formatted as displayed below:
-
- 28
-
  [System.Length()]
 
  Returns the number of characters in a text string.
@@ -3128,6 +2893,12 @@ Norwood, OH 45212
 
  Displays the License as entered on the specified contact type's View Contacts pop-up.
 
+ Lienholder
+
+ [Asset().Lienholder]
+
+ Displays the name of the financial institution that retains legal claim to the asset until the associated loan is paid off, as set on the asset's Purchase & Loan Information tile.
+
  Line Feed
 
  [System.LineFeed]
@@ -3154,7 +2925,7 @@ Norwood, OH 45212
 
  List
 
- [ServiceManager().List()]
+ [ Class(). ServiceManager().List()]
 
  Displays a list of service issues linked to the property, tenant, prospect, or unit within a specified date range. The output is formatted as displayed below:
 
@@ -3183,6 +2954,12 @@ Norwood, OH 45212
  [Tenant().LoanList]
 
  Displays the Reference number of all owner-financed loans associated with the tenant's account. Both open and closed loans are included. The reference numbers are listed in order by origination date, with the oldest first.
+
+ Loan Number
+
+ [Asset().LoanNumber]
+
+ Displays the issuer-assigned number that identifies the asset's associated loan, as set on the asset's Purchase & Loan Information tile.
 
  Location History
 
@@ -3250,7 +3027,7 @@ Norwood, OH 45212
 
  Lost Reason
 
- [Prospect.LostReason]
+ [Prospect.LostReason()]
 
  Displays the reason the selected prospect was lost as entered in the prospect's Status summary card.
 
@@ -3396,29 +3173,15 @@ Chandler, AZ 85226
 
  Displays the postal code as entered in the Address section of the Asset Manufacturer Details page.
 
- Market Rent
-
- [ Class(). FinancialProperty.MarketRent()]
-
- Displays the total amount of Market Rent for all units at the asset's financial property, as entered on each unit's View Market Rent pop-up.
-
- [Property().MarketRent()]
-
- Displays the total amount of Market Rent for all units at the property, as entered on each unit's View Market Rent pop-up.
-
- [Unit().MarketRent()]
-
- Displays the total amount of Market Rent for the unit, as entered on the View Market Rent pop-up.
-
  Marketing Description
 
- [ Class() .Marketing.MarketingDescription]
+ [ Class(). Marketing.MarketingDescription]
 
  Displays the text or value as entered on the Marketing Setup pop-up in the Marketing Description section.
 
  Marketing Name
 
- [ Class(). .Marketing.MarketingName()]
+ [ Class(). Marketing.MarketingName()]
 
  Displays the Marketing Name as entered in the Marketing Setup pop-up's Advanced Settings .
 
@@ -3427,12 +3190,6 @@ Chandler, AZ 85226
  [Tenant().Loan(Tenant.TenantLoanCount()-1).MaturityDate]
 
  Displays the Maturity Date as listed on the loan receivable's details page on the scoreboard.
-
- Max Occupancy
-
- [Unit().MaxOccupancy]
-
- Displays the Max Occupancy of the unit as entered on the unit's Miscellaneous tile.
 
  Maximum
 
@@ -3514,12 +3271,6 @@ Chandler, AZ 85226
 
  Displays the monthly rent in the associated screening for the specified contact and class.
 
- Move In Count
-
- [Unit().MoveInCount()]
-
- Displays the number of move ins as listed on the unit's Occupancy tile.
-
  Move In Date
 
  [Tenant().Lease().MoveInDate]
@@ -3530,11 +3281,9 @@ Chandler, AZ 85226
 
  Displays the Move In date as entered in the prospect's Preferences tile. If the prospect is a guest with a short term rental reservation, the date entered in the Arrival field as entered in the STR prospect's Preferences tile displays.
 
- Move Out Count
+ [Prospect.RentQuotes().MoveInDate]
 
- [Unit().MoveOutCount()]
-
- Displays the number of move outs as listed on the unit's Occupancy tile.
+ Displays the Move In date for the rent quote.
 
  Move Out Date
 
@@ -3545,68 +3294,6 @@ Chandler, AZ 85226
  [Prospect.MoveOutDate]
 
  Displays the Move Out date as entered in the prospect's Preferences tile. If the prospect is a guest with a short term rental reservation, the date entered in the Departure field as entered in the STR prospect's Preferences tile displays.
-
- Name
-
- [Asset().Name]
-
- Displays the Name as entered on the asset General tile.
-
- [ Class(). FinancialProperty.Name]
-
- Displays the Full Name as entered on the asset's financial property General tile.
-
- [ Class(). Home().Name]
-
- Displays the Name as entered on the home-type asset General tile.
-
- [Job().Name]
-
- Displays the Name as entered on the job General tile.
-
- [Owner().Name]
-
- Displays the Name as entered on the owner General tile.
-
- [OwnerProspect().Name]
-
- Displays the Name as entered on the owner prospect Account tile.
-
- [Tenant().Pet().Name]
-
- Displays the Name entered on the tenant or prospect's details page on the Pets tile.
-
- [Property().Name]
-
- Displays the Full Name as entered on the property General tile.
-
- More Information
-
- If preceded by the OwnerProspect class ( OwnerProspect.Property.Name ) in an owner prospect-type letter template or report, this function may also be used retrieve property data associated with a potential owner.
-
- [ Class(). PrimaryOwner.Name]
-
- Displays the Name as entered on the primary owner's General tile.
-
- [Violation().Stage().Name]
-
- Displays the Current Stage name as listed on the violation's Stage Information tile.
-
- [Unit().Name]
-
- Displays the Name as entered on the unit General tile.
-
- [Unit().UnitType.Name]
-
- Displays the Unit Type name as entered on the unit type General tile.
-
- [Vendor().Name]
-
- Displays the Name as entered on the vendor General tile.
-
- [ Class(). Contact().Name]
-
- Displays the Name as entered on the contact.
 
  Named Insured
 
@@ -3669,56 +3356,6 @@ Chandler, AZ 85226
  [ Class(). Reservation(ReservationCount - 1).Nights]
 
  Displays the # of Nights based on the difference between on the Arrival date and Departure listed on the most recent reservation.
-
- Note
-
- [Asset().Note()]
-
- Displays information about the most recent note on the asset's History/Notes tile.
-
- [ Class(). Home().Note]
-
- Displays information about the most recent note on the home-type asset's History/Notes tile.
-
- [Job().Note()]
-
- Displays information about the most recent note on the job's History/Notes tile.
-
- [OwnerProspect().Note()]
-
- Displays information about the most recent note on the owner prospect's History/Notes tile.
-
- [Owner().Note()]
-
- Displays information about the most recent note on the owner's History/Notes tile.
-
- [Property().Note()]
-
- Displays information about the most recent note on the property's History/Notes tile.
-
- [ServiceManager().Note()]
-
- Displays information about the most recent note (including service tech hours) on the issue's History/Notes tile.
-
- [Tenant().Note()]
-
- Displays information about the most recent note on the tenant's History/Notes tile.
-
- [Tenant().Eviction().Note()]
-
- Displays information about the most recent history/note item on the eviction's Eviction Notes tile.
-
- [Unit().Note()]
-
- Displays information about the most recent note on the unit's History/Notes tile.
-
- Violation().Note()]
-
- Displays information about the most recent note on the violation's History/Notes tile.
-
- Vendor().Note()]
-
- Displays information about the most recent note on the vendor's History/Notes tile.
 
  Notice Date
 
@@ -3802,6 +3439,24 @@ Chandler, AZ 85226
 
  Displays True if One Month Only is checked in the Per Day Options section on the property Late Fees pop-up. Otherwise, displays False .
 
+ One-Time Charge Amount
+
+ [Prospect.RentQuotes().OneTimeChargeAmount()]
+
+ Displays the total amount of all one-time charges in the rent quote.
+
+ One-Time Charge Count
+
+ [Prospect.RentQuotes().OneTimeChargeCount]
+
+ Displays the number of one-time charges in the rent quote.
+
+ One-Time Charges List
+
+ [Prospect.RentQuotes().OneTimeChargesList()]
+
+ Displays a list with the charge type and amount of all one-time charges in the rent quote.
+
  Open Charges
 
  [ Class(). FinancialProperty.OpenCharges()]
@@ -3848,13 +3503,17 @@ Chandler, AZ 85226
 
  Displays a list of each of open charge on the tenant's View Transactions pop-up.
 
+ [Prospect().OpenChargesList()]
+
+ Displays information found on the prospect's View Transactions pop-up.
+
  Open Credits
 
  [ Class(). FinancialProperty.OpenCredits()]
 
  Displays the total value of all open credits at the asset's financial property.
 
- Property().OpenCredits()]
+ [Property().OpenCredits()]
 
  Displays the total value of all open credits at the property.
 
@@ -3863,6 +3522,18 @@ Chandler, AZ 85226
  [System.OpeningSquareBracket]
 
  Inserts a new opening square bracket [ in the results at the location of the statement. This is necessary when combining text with script since a normal opening square bracket is interpreted as starting a script statement.
+
+ ORI Property
+
+ [Prospect.RentQuotes().ORIProperty()]
+
+ Displays the name of the property associated with the other rentable item (ORI) unit on the rent quote.
+
+ ORI Unit
+
+ [Prospect.RentQuotes().ORIUnit()]
+
+ Displays the unit name of the other rentable item (ORI) associated with the rent quote.
 
  Origination Date
 
@@ -3908,7 +3579,7 @@ Chandler, AZ 85226
 
  More Information
 
- If you insert a function from the Insertable Fields list in a letter template, the index automatically populates with a scripted formula: (Tenant.TenantLoanCount() - 1) . This allows you to return data for the most recent loan created for the tenant.
+ If you insert a function from the Insertable Fields list in a letter template, the index automatically populates with a scripted formula: (Tenant.TenantLoanCount()-1) . This allows you to return data for the most recent loan created for the tenant.
 
  Outcome
 
@@ -4188,7 +3859,7 @@ Chandler, AZ 85226
 
  Displays the # of Pets listed on the most recent reservation
 
- [ Class() .Marketing.Pets]
+ [ Class(). Marketing.Pets]
 
  Displays the selection(s), separated by commas, checked in the Pets drop-down list on the Marketing Setup pop-up in the Features section.
 
@@ -4204,11 +3875,11 @@ Chandler, AZ 85226
 
  Phone Number Count
 
- [ Class() .Contact().PhoneNumberCount]
+ [ Class(). Contact().PhoneNumberCount]
 
  Displays the total count of phone numbers as entered on contact's View Contacts pop-up.
 
- [Owner Prospect().PhoneNumberCount]
+ [OwnerProspect().PhoneNumberCount]
 
  Displays the total count of phone numbers as entered on the owner prospect's Phone Numbers tile.
 
@@ -4274,18 +3945,6 @@ Chandler, AZ 85226
 
  Displays Price as entered on the Marketing Setup pop-up in the Listing Details section.
 
- Pricing
-
- [Unit().Pricing()]
-
- Displays Rainmaker LRO pricing information.
-
- Pricing List
-
- [Unit().PricingList()]
-
- Displays a list of the pricing information for Rainmaker LRO .
-
  Principal
 
  [Tenant().Loan(Tenant.TenantLoanCount()-1).Principal]
@@ -4306,7 +3965,7 @@ Chandler, AZ 85226
 
  Prohibited Equipment
 
- [Unit().ProhibitedRVs()]
+ [Unit().ProhibitedRVs]
 
  Displays a list of prohibited RV types and other prohibited equipment as defined on the unit's RV/Campground Information tile.
 
@@ -4322,7 +3981,7 @@ Chandler, AZ 85226
 
  Displays the total value of all recurring charges in effect for the current tenants of the asset's financial property.
 
- [Property().PropertyAllRecurring Charges()]
+ [Property().PropertyAllRecurringCharges()]
 
  Displays the total value of all recurring charges in effect for the current tenants of the property.
 
@@ -4364,7 +4023,7 @@ Chandler, AZ 85226
 
  Displays the total value of property-level recurring charges, as specified on the asset's financial property View Recurring Charges pop-up.
 
- Property().PropertyRecurringCharges()]
+ [Property().PropertyRecurringCharges()]
 
  Displays the total value of property-level recurring charges, as specified on the property View Recurring Charges pop-up.
 
@@ -4391,16 +4050,6 @@ Chandler, AZ 85226
  [Prospect.ProspectStage()]
 
  Displays the current Stage as entered on the prospect's Lead Information tile.
-
- Pull Through
-
- [Prospect.PullThrough]
-
- Displays Yes if Pull-Through is checked in the STR prospect's Preferences tile; otherwise, displays No .
-
- [Unit().PullThrough]
-
- Displays Yes if Pull-Through is checked on the unit's RV / Campground Information tile; otherwise, displays No .
 
  Purchase Date
 
@@ -4433,6 +4082,12 @@ Chandler, AZ 85226
  [Prospect.QuoteList()]
 
  Displays a list of rent quotes associated with the prospect.
+
+ Recurring Charge Count
+
+ [Prospect.RentQuotes().RecurringChargeCount]
+
+ Displays the number of selected recurring charges in the rent quote.
 
  Recurring Charge List
 
@@ -4470,15 +4125,21 @@ Chandler, AZ 85226
 
  Recurring Charges List
 
- [Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount - 1).RecurringChargesList()]
+ [Tenant().Lease().RenewalOffer(Lease.LeaseRenewalOfferCount() - 1).RecurringChargesList()]
 
  Displays recurring charges and the dates those new charges become active as specified on the tenant's most recent lease renewal offer.
+
+ [Prospect().RentQuotes().RecurringChargesList()]
+
+ Displays information found on the prospect's Rent Quotes tile.
 
  Reference
 
  [Tenant().Loan(Tenant.TenantLoanCount()-1).Reference]
 
  Displays the unique Reference value as entered on the loan receivable's details page on the General tile. This value defaults to the Loan ID but may be edited.
+
+ Reference
 
  [Tenant().Lease().CAMExpenseAdjustment().Reference()]
 
@@ -4508,15 +4169,10 @@ Chandler, AZ 85226
 
  Displays a list of prices for renewals associated with Rainmaker LRO .
 
- Rent Amount
+ Rent
 
- [Asset().RentAmount]
-
- Displays the Rent Amount as entered on the asset's General tile.
-
- [ Class(). Home().RentAmount]
-
- Displays the Rent Amount as entered on the home-type asset's General tile.
+ [Prospect.RentQuotes().Rent]
+Displays the dollar amount of the rent quote.
 
  Rent Charge Type
 
@@ -4594,13 +4250,13 @@ Chandler, AZ 85226
 
  Rental Classification
 
- [ Class(). .Marketing.RentalClassification]
+ [ Class(). Marketing.RentalClassification]
 
  Displays the Rental Classification as entered in the Marketing Setup pop-up's Advanced Settings .
 
  Rental Type
 
- [ Class() .Marketing.RentalType]
+ [ Class(). Marketing.RentalType]
 
  Displays the Rental Type as entered in the Marketing Setup pop-up's Advanced Settings .
 
@@ -4614,9 +4270,15 @@ Chandler, AZ 85226
 
  Displays the total Square Footage as entered on the unit Miscellaneous tile for of all rented units at the property.
 
+ Requested Time Block
+
+ [ServiceManager().RequestedTimeBlock()]
+
+ Displays the date and time of the time block that a tenant requested for maintenance scheduling.
+
  Reservation Count
 
- [ Class(). ReservationCount()]
+ [ Class(). ReservationCount]
 
  Displays the number of recent reservations on the guest's account.
 
@@ -4655,6 +4317,24 @@ Chandler, AZ 85226
  [Prospect.ReservedMoveOutDate]
 
  Displays the Reserved Move Out date as entered in the prospect's Reservation/Expected Lease Information tile. If the prospect is a guest with a short term rental reservation, the Departure date as entered in the prospect's Preferences tile displays.
+
+ Reserved Quote Additional Recurring
+
+ [Prospect.ReservedQuoteAdditionalRecurring()]
+
+ Displays the total of all selected recurring charges in the rent quote with the Reserved status, excluding the Rent amount.
+
+ Reserved Quote One-Time Charge
+
+ [Prospect.ReservedQuoteOneTimeCharge()]
+
+ Displays the total amount of all one-time charges in the rent quote with the Reserved status.
+
+ Reserved Quote Rent
+
+ [Prospect.ReservedQuoteRent()]
+
+ Displays the Rent amount entered in the rent quote with the Reserved status.
 
  Resolution
 
@@ -4772,118 +4452,6 @@ Chandler, AZ 85226
 
  Displays the number of screening reports on the contact’s History/Notes pop-up.
 
- Security Deposit Charged
-
- [ Class(). FinancialProperty.SecurityDepositCharged()]
-
- Displays the total amount of all security deposits posted for all tenants associated with the asset's financial property.
-
- [Owner().SecurityDepositCharged()]
-
- Displays the total amount of all security deposits posted for all tenants across all the owner's properties.
-
- [Owner().Partner().SecurityDepositCharged()]
-
- Displays the total amount of all security deposits posted for all tenants across all the properties of the partner who shares ownership with the selected owner.
-
- [Property().SecurityDepositCharged()]
-
- Displays the total amount of all security deposits posted for all tenants associated with the property.
-
- [ Class(). PrimaryOwner.SecurityDepositCharged()]
-
- Displays the total amount of all security deposits posted for all tenants across all the primary owner's properties.
-
- [Unit().SecurityDepositCharged()]
-
- Displays the total amount of all security deposits posted for all tenants associated with the unit.
-
- Security Deposit Held
-
- [ Class(). FinancialProperty.SecurityDepositHeld()]
-
- Displays the total amount of all security deposits currently held for all tenants associated with the asset's financial property.
-
- [Tenant().Lease().SecurityDepositHeld()]
-
- Displays the total amount of all security deposits currently held for the tenant's selected lease.
-
- [Owner().SecurityDepositHeld()]
-
- Displays the total amount of all security deposits currently held for all tenants across all the owner's properties.
-
- [Owner().Partner().SecurityDepositHeld()]
-
- Displays the total amount of all security deposits currently held for all tenants across all the properties of the partner who shares ownership with the selected owner.
-
- [Property().SecurityDepositHeld()]
-
- Displays the total amount of all security deposits currently held for all tenants associated with the property.
-
- [ Class(). PrimaryOwner.SecurityDepositHeld()]
-
- Displays the total amount of all security deposits currently held for all tenants across all the primary owner's properties.
-
- [Tenant().SecurityDepositHeld()]
-
- Displays the total amount of all security deposits currently held for the tenant.
-
- [Unit().SecurityDepositHeld()]
-
- Displays the total amount of all security deposits currently held for all tenants associated with the unit.
-
- Security Deposit Received
-
- [ Class(). FinancialProperty.SecurityDepositReceived()]
-
- Displays the total amount of security deposits paid by all tenants associated with the asset's financial property.
-
- [Owner().SecurityDepositReceived()]
-
- Displays the total amount of all security deposits paid by all tenants across all the owner's properties.
-
- [Owner().Partner().SecurityDepositReceived()]
-
- Displays the total amount of all security deposits paid by all tenants across all the properties of the partner who shares ownership with the selected owner.
-
- [Property().SecurityDepositReceived()]
-
- Displays the total amount of security deposits paid by all tenants associated with the property.
-
- [ Class(). PrimaryOwner.SecurityDepositReceived()]
-
- Displays the total amount of all security deposits paid by all tenants across all the primary owner's properties.
-
- [Unit().SecurityDepositReceived()]
-
- Displays the total amount of security deposits paid by all tenants associated with the unit.
-
- Security Deposit Refunded
-
- [ Class(). FinancialProperty.SecurityDepositRefunded()]
-
- Displays the total amount of security deposits refunded to tenants associated with the asset's financial property.
-
- [Owner().SecurityDepositRefunded()]
-
- Displays the total amount of all security deposits refunded to all tenants across all the owner's properties.
-
- [Owner().Partner().SecurityDepositRefunded()]
-
- Displays the total amount of all security deposits refunded to all tenants across all the properties of the partner who shares ownership with the selected owner.
-
- [Property().SecurityDepositRefunded()]
-
- Displays the total amount of security deposits refunded to tenants associated with the property.
-
- [ Class(). PrimaryOwner.SecurityDepositRefunded()]
-
- Displays the total amount of all security deposits refunded to all tenants across all the primary owner's properties.
-
- [Unit().SecurityDepositRefunded()]
-
- Displays the total amount of security deposits refunded to tenants associated with the unit.
-
  Serial Number
 
  [Asset().SerialNumber]
@@ -4942,63 +4510,13 @@ Chandler, AZ 85226
 
  Set Contact Type Filter
 
- [Tenant().SetContactTypeFilter()]
+ [Tenant().SetContactTypeFilter]
 
  This function is designed to filter the total collection of contacts associated with the tenant based on the assigned parameter values.
 
- [Vendor().SetContactTypeFilter()]
+ [Vendor().SetContactTypeFilter]
 
  This function is designed to filter the total collection of contacts associated with the vendor based on the assigned parameter values.
-
- Set History Filter
-
- [Asset().SetHistoryFilter()]
-
- This function is designed to filter the total collection of asset history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
-
- [ Class(). Home().SetHistoryFilter()]
-
- This function is designed to filter the total collection of home-type asset history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
-
- [Job().SetHistoryFilter()]
-
- This function is designed to filter the total collection of job history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
-
- [OwnerProspect().SetHistoryFilter()]
-
- This function is designed to filter the total collection of owner prospect history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
-
- [Owner().SetHistoryFilter()]
-
- This function is designed to filter the total collection of owner history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
-
- [Property().SetHistoryFilter()]
-
- This function is designed to filter the total collection of property history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
-
- [ServiceManager().SetHistoryFilter()]
-
- This function is designed to filter the total collection of service issue history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
-
- [Tenant().SetHistoryFilter()]
-
- This function is designed to filter the total collection of tenant history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
-
- [Tenant().Eviction().SetHistoryFilter()]
-
- This function is designed to filter the total collection of eviction history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
-
- [Unit().SetHistoryFilter()]
-
- This function is designed to filter the total collection of unit history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
-
- [Vendor().SetHistoryFilter()]
-
- This function is designed to filter the total collection of vendor history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
-
- [Violation().SetHistoryFilter()]
-
- This function is designed to filter the total collection of violation history/note items based on the assigned parameter values. This filtered collection becomes the data set used by the Note and HistoryCount functions that are run after it is applied. It remains in effect until it is run again with different parameters.
 
  Set Script Invalid
 
@@ -5052,6 +4570,24 @@ Chandler, AZ 85226
 
  Displays whether a service issue linked to a property, tenant, prospect, or unit has the Signature on file field checked. The function displays True if the field is checked; otherwise displays False .
 
+ Site Classification
+
+ [ Class() .Unit().SiteClassification()]
+
+ Displays the site classification assigned to the unit, as shown on the unit's details page.
+
+ Site Classification Count
+
+ [ Class(). Unit().SiteClassificationCount()]
+
+ Displays the number of site classifications associated with the home-type asset located at the unit.
+
+ Site Classification List
+
+ [ Class() .Unit().SiteClassificationList()]
+
+ Displays the list of site classifications assigned to the unit, as shown on the unit's details page.
+
  Size
 
  [Tenant().Pet().Size]
@@ -5060,7 +4596,7 @@ Chandler, AZ 85226
 
  Slide Outs
 
- [Unit().SlideOuts()]
+ [Unit().SlideOuts]
 
  Displays the value of the RV slide outs allowed at the unit as listed on the unit's RV/Campground Information tile.
 
@@ -5069,28 +4605,6 @@ Chandler, AZ 85226
  [ Class(). Reservation(ReservationCount - 1).Source]
 
  Displays the source from which the most recent reservation was made. Reservations can be made from Rent Manager or the STR Online Booking Portal.
-
- Square Footage
-
- [Asset().SquareFootage]
-
- Displays the Square Footage as entered on the asset's Details tile, if the asset is a home-type asset.
-
- [ Class(). FinancialProperty.SquareFootage]
-
- Displays the Total Sq Ft as entered on the asset's financial property Other Information tile.
-
- [ Class(). Home().SquareFootage]
-
- Displays the Square Footage as entered on the home-type asset's Details tile.
-
- [Property().SquareFootage]
-
- Displays the Total Sq Ft as entered on the property Other Information tile.
-
- [Unit().SquareFootage]
-
- Displays the Square Footage as entered on the unit's Miscellaneous tile.
 
  Stage Count
 
@@ -5132,6 +4646,12 @@ Chandler, AZ 85226
 
  Displays the Lease Start date of the tenant's most recent lease renewal offer.
 
+ [Tenant().Eviction().StartDate]
+
+ Displays the date on which the eviction process began for this tenant.
+
+ Start Date
+
  [Tenant().Lease().CAMExpenseAdjustment().StartDate()]
 
  Examines the lease's first-listed adjustment on the CAM Expense Adjustments page.
@@ -5139,10 +4659,6 @@ Chandler, AZ 85226
  For one-time adjustments, displays the date in the Adj. Date field on the One-time Adjustment Details pop-up.
 
  For amortized adjustments, displays the date in the Start Date field on the Amortization Details pop-up.
-
- [Tenant().Eviction().StartDate]
-
- Displays the date on which the eviction process began for this tenant.
 
  Starting Payment Number
 
@@ -5171,6 +4687,8 @@ Chandler, AZ 85226
  [ServiceManager().Status()]
 
  Displays the Status selected on the service issue's Details tile.
+
+ Status
 
  [ Class() .Marketing.Status]
 
@@ -5218,7 +4736,7 @@ Chandler, AZ 85226
 
  STR Marketing Description
 
- [Unit().STRMarketingDescription()]
+ [Unit().STRMarketingDescription]
 
  Displays the unit's Marketing Description as entered on the unit's details page in the Miscellaneous section.
 
@@ -5296,6 +4814,10 @@ Chandler, AZ 85226
 
  Displays the number of tenants associated with the unit.
 
+ [Tenant().Unit().TenantCount()]
+
+ Displays information found on the Occupancy tile of the unit associated with the selected tenant.
+
  Tenant List
 
  [ Class(). FinancialProperty.TenantList]
@@ -5360,34 +4882,6 @@ Chandler, AZ 85226
 
  Displays the number of current and past title statuses as entered on the home-type asset's Details tile.
 
- Total Accounts
-
- [Unit().TotalAccounts()]
-
- Displays the number of current occupants for the unit as entered on the unit's Occupancy tile.
-
- Total Allocations
-
- [ Class(). FinancialProperty.TotalAllocations()]
-
- Displays the total value of paid allocations for all tenants associated with the asset's financial property.
-
- [Tenant().Lease().TotalAllocations()]
-
- Displays the total value of paid allocations associated with a tenant's specified lease.
-
- [Property().TotalAllocations()]
-
- Displays the total value of paid allocations for all tenants associated with property.
-
- Tenant().TotalAllocations()]
-
- Displays the total value of paid allocations associated with the tenant.
-
- [Unit().TotalAllocations()]
-
- Displays the total value of paid allocations for all tenants associated with the unit.
-
  Total Amount
 
  [Tenant().Lease().CAMExpenseAdjustment().TotalAmount()]
@@ -5415,6 +4909,8 @@ Chandler, AZ 85226
  [ Class(). Reservation(ReservationCount - 1).TotalCharged]
 
  Displays the total amount of charges, including taxes and fees, due for the most recent reservation.
+
+ Total Charged
 
  [Owner().TotalCharged()]
 
@@ -5480,12 +4976,6 @@ Chandler, AZ 85226
 
  Displays the total hours spent on the service issue as displayed on the Details tile. This number is calculated by adding the amount of time any rmAppSuite Pro user has checked in, any time entered manually, and any time that added in the issue's History/Notes pop-up.
 
- Total Occupants
-
- [Unit().TotalOccupants()]
-
- Displays the total number of contacts associated with the unit, as listed on the tenant's View Contacts pop-up.
-
  Total Other Charges
 
  [Tenant().Loan(Tenant.TenantLoanCount()-1).TotalOtherCharges()]
@@ -5506,11 +4996,11 @@ Chandler, AZ 85226
 
  Total Payments
 
- [Owner().Payments()]
+ [Owner().TotalPayments()]
 
  Displays the total amount of payments posted to the owner's Management Company pop-up.
 
- [ Class(). PrimaryOwner.Payments()]
+ [ Class(). PrimaryOwner.TotalPayments()]
 
  Displays the total amount of payments posted to the primary owner's Management Company pop-up.
 
@@ -5522,28 +5012,6 @@ Chandler, AZ 85226
 
  Displays the total amount of the tenant's payments received on selected charge types within a specified date range.
 
- Total Prepay Allocations
-
- [ Class(). FinancialProperty.TotalPrepayAllocations()]
-
- Displays the total value of prepayments and/or credits that are unapplied to charges at the asset's financial property.
-
- [Tenant().Lease().TotalPrepayAllocations()]
-
- Displays the total value of prepayments and/or credits that are unapplied to charges at the specified tenant lease.
-
- [Property().TotalPrepayAllocations()]
-
- Displays the total value of prepayments and/or credits that are unapplied to charges at the property.
-
- [Tenant().TotalPrepayAllocations()]
-
- Displays the total value of prepayments and/or credits that are unapplied to charges at the specified tenant.
-
- [Unit().TotalPrepayAllocations()]
-
- Displays the total value of prepayments and/or credits that are unapplied to charges associated with the specified unit.
-
  Total Reserve
 
  [Owner().TotalReserve()]
@@ -5553,12 +5021,6 @@ Chandler, AZ 85226
  [ Class(). PrimaryOwner.TotalReserve()]
 
  Displays the total Reserve amount as entered on the primary owner's Ownerships pop-up.
-
- Total Unit Default Security Deposit
-
- [Unit().TotalUnitDefaultSecurityDeposit()]
-
- Displays the total value of all unit-level security deposits as listed in the unit's Default Security Deposits tile.
 
  Total Visit
 
@@ -5662,15 +5124,11 @@ Chandler, AZ 85226
 
  Displays the phone number's type for the specified class.
 
+ Type
+
  [Tenant().Lease().CAMExpenseAdjustment().Type()]
 
  Displays the type of adjustment ( Amortization or One-time ) in the Type column of the lease's first-listed adjustment on the CAM Expense Adjustments page.
-
- Unit Availability
-
- [Unit().UnitAvailability()]
-
- Displays Occupied or Vacant according to the unit's status.
 
  Unit Count
 
@@ -5693,18 +5151,6 @@ Chandler, AZ 85226
  [Tenant().UnitCount]
 
  Displays the total number of units leased by the tenant.
-
- Unit ID
-
- [Unit().UnitID]
-
- Displays the system-generated ID of the selected unit.
-
- Unit Image
-
- [Unit().UnitImage(ImageType)]
-
- Displays a selected image uploaded to the unit details page.
 
  Unit Length
 
@@ -5730,35 +5176,9 @@ Chandler, AZ 85226
 
  Unit Number
 
- [ Class(). .Marketing.UnitNumber]
+ [ Class(). Marketing.UnitNumber]
 
  Displays the Unit Number as entered on the Marketing Setup pop-up in the Listing Details section.
-
- Unit Recurring Charges
-
- [FinancialUnit.UnitRecurringCharges()]
-
- [Unit().UnitRecurringCharges()]
-
- Displays the total amount of unit-level recurring charges, as specified on the unit View Recurring Charges pop-up.
-
- Unit Rent Recurring Charges
-
- [Unit().UnitRentRecurringCharges()]
-
- Displays the total amount of unit-level rent recurring charges, as specified on the unit View Recurring Charges pop-up. Charge types that are designated as rent charges are specified for each property in the Rent Charge Type field on the property Other Information tile.
-
- Unit Status
-
- [Unit().UnitStatus()]
-
- Displays the name of the current status of the unit as listed in the Unit Status tile.
-
- Unit Status Information
-
- [Unit().UnitStatusInformation()]
-
- Displays status information of the unit as listed in the Unit Status tile.
 
  Unit Type Count
 
@@ -5852,157 +5272,77 @@ Chandler, AZ 85226
 
  Displays the value of the asset-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
 
- [Asset().UserDefinedField("Wall Color")]
-
- Displays the value for the Wall Color user defined field.
-
  [ Class(). Contact().UserDefinedField()]
 
  Displays the value of a contact-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
-
- [Tenant().Contact().UserDefinedField("Is Minor")]
-
- Displays the value for the Is Minor user defined field.
 
  [System.CurrentUser.UserDefinedField()]
 
  Displays the value of the user defined field (UDF) for the user currently logged in to Rent Manager . The Name of the desired UDF must be specified as a parameter. An example is shown below.
 
- [System.CurrentUser.UserDefinedField("Status")]
-
- Displays the value for the Status user defined field for the user currently logged in to Rent Manager
-
  [ Class(). Home().UserDefinedField()]
 
  Displays the value of the asset-type user defined field (UDF) for the home-type asset. The Name of the desired UDF must be specified as a parameter. An example is shown below.
-
- [Tenant().Home().UserDefinedField("Wall Color")]
-
- Displays the value for the Wall Color user defined field.
 
  [Job().UserDefinedField()]
 
  Displays the value of the user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
 
- [Job().UserDefinedField("Status")]
-
- Displays the value for Status user defined field.
-
  [Tenant().Loan(Tenant.TenantLoanCount()-1).UserDefinedField()]
 
  Displays the value of the loan-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
-
- [Tenant().Loan(Tenant.TenantLoanCount()-1).UserDefinedField("Originator")]
-
- Displays the value for the Originator user defined field of the most recent loan.
 
  [Owner().UserDefinedField()]
 
  Displays the value of the owner-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
 
- [Owner().UserDefinedField("Preferred Contact Method")]
-
- Displays the value for the Preferred Contact Method user defined field.
-
  [OwnerProspect().UserDefinedField()]
 
  Displays the value of the owner prospect-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
-
- [OwnerProspect.UserDefinedField("Contract")]
-
- Displays the value for the Contract user defined field.
 
  [Property().UserDefinedField()]
 
  Displays the value of the property-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
 
- [Property().UserDefinedField("Status")]
-
- Displays the value for the Status user defined field.
-
  [Prospect.UserDefinedField()]
 
  Displays the value defined for the specified user defined field as shown on the prospect's User Defined Fields pop-up. An example is shown below.
-
- [Prospect.UserDefinedField("Preferred Contact Method")]
-
- Displays the value for the Preferred Contact Method user defined field.
 
  [ Class(). PrimaryOwner.UserDefinedField()]
 
  Displays the value of the specified owner-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
 
- [Property().PrimaryOwner.UserDefinedField("Preferred Contact Method")]
-
- Displays the value for the Preferred Contact Method user defined field.
-
  [Tenant().Lease().Renewal(Lease.LeaseRenewalCount() - 1).UserDefinedField()]
 
  Displays the value of the lease-type user defined field (UDF) for the most recent lease renewal. The Name of the desired UDF must be specified as a parameter. Some examples are shown below.
-
- [Tenant().Lease.Renewal(Lease.LeaseRenewalCount() - 1).UserDefinedField("Lawncare Included")]
-
- Displays the value for the Lawncare Included noncommercial user defined field of the tenant's most recent lease renewal.
-
- [Lease.Renewal(Lease.LeaseRenewalCount() - 1).CommercialUserDefinedField("Sunday Closure")]
-
- Displays the value for the Sunday Closure commercial user defined field of the tenant's most recent lease renewal.
 
  [ServiceManager().UserDefinedField()]
 
  Displays the value of the issue-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
 
- [ServiceManager.UserDefinedField("Status")]
-
- Displays the value of the Status user defined field.
-
  [System.UserDefinedField()]
 
  Displays the value system-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
-
- [System.UserDefinedField("Accounting Basis")]
-
- Displays the value for the Accounting Basis user defined field.
 
  [Tenant().UserDefinedField()]
 
  Displays the value of the tenant-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
 
- [Tenant.UserDefinedField("Renter's Insurance Expiration Date")]
-
- Displays the value for the Renter's Insurance Expiration Date user defined field.
-
  [Tenant().Eviction().UserDefinedField()]
 
  Displays the value of the eviction-type user defined field (UDF). The name of the desired UDF must be specified as a parameter. An example is shown below.
-
- [Tenant().Eviction().UserDefinedField("Priority")]
-
- Displays the value entered for the Priority UDF.
 
  [Unit().UserDefinedField()]
 
  Displays the value of the unit-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
 
- [Unit().UserDefinedField("Smoking")]
-
- Displays the value for the Smoking user defined field.
-
  [Vendor().UserDefinedField()]
 
  Displays the value of the vendor-type user defined field (UDF). The Name of the desired UDF must be specified as a parameter. An example is shown below.
 
- [Vendor().UserDefinedField("Recommended By")]
-
- Displays the value for the Recommended By user defined field.
-
  [Tenant().Lease().UserDefinedField()]
 
  Displays the value of the lease-type user defined field (UDF) defined. The Name of the desired UDF must be specified as a parameter. An example is shown below.
-
- [Tenant().Lease().UserDefinedField("Lease Document")]
-
- Displays the value for the Lease Document user defined field.
 
  User Full Name
 
@@ -6038,7 +5378,7 @@ Chandler, AZ 85226
 
  Displays the total number of vacant units associated with the asset's financial property.
 
- Property().VacantUnitCount()]
+ [Property().VacantUnitCount()]
 
  Displays the total number of vacant units associated with the property.
 
@@ -6136,14 +5476,6 @@ Chandler, AZ 85226
 
  Tests a specified condition and executes a script statement repeatedly in a loop while the condition evaluates as true (or <>0). As soon as the specified condition evaluates as 0 or false, the statement is no longer executed.
 
- Width
-
- [Prospect.Width]
-
- Displays the width listed in the STR prospect's Preferences section. The output is formatted as displayed below:
-
- 9
-
  Work Order
 
  [ServiceManager().WorkOrder()]
@@ -6161,6 +5493,18 @@ Chandler, AZ 85226
  [Vendor().WorkersCompExpirationDate]
 
  Displays the Workers Comp Expiration Date as listed on the vendor Miscellaneous tile.
+
+ Workflow Solution Code
+
+ [ Class(). Contact().Screening.WorkflowSolutionCode]
+
+ Displays the workflow solution code in the associated screening for the specified contact and class. Possible values include: No Workflow Solution , Approved , Declined , Warning , Conditional Approval , or Pending .
+
+ Workflow Solution Text
+
+ [ Class(). Contact().Screening.WorkflowSolutionText]
+
+ Displays the workflow solution text explaining the workflow solution code in the associated screening for the specified contact and class.
 
  Writ Date
 

@@ -11,7 +11,9 @@ The Owner Prospects details page lets you view and manage general account and co
  Column
 
  Owners
+
  Owner Prospects
+
  View, Edit
 
  For more information, refer to Control User Access .

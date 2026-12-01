@@ -262,6 +262,7 @@ Rent Manager allows you to scan and record multiple checks or money orders in a 
  ePay
 
  Perform ePay batch processing
+
  Enabled
 
  For more information, refer to Control User Access .

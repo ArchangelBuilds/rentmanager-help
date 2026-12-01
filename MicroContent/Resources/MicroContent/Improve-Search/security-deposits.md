@@ -9,3 +9,7 @@ Security deposit management is an important part of your daily business processe
  When your tenants' time at your properties come to an end, one way to ensure a positive move-out experience is by returning their security deposits in a timely and efficient way. Rent Manager makes this process seamless with the security deposit refund tool. This tool allows you to refund their security deposit or apply the deposit (partially or completely) to new or existing charges. You can also use this tool while they are still occupying the property to apply part of a held security deposit toward an open charge.
 
  Keeping an eye on your security deposits can be a lot of work especially when you have to manage the move-in and move-out activity for tenants across multiple properties. To help you maintain this information, Rent Manager has several dashboard tiles and reports that enable you to keep track of the security deposit activity happening at your properties.
+
+ Related Preferences
+
+ You can control the default options for handling the interest earned by tenants on their security deposits in system preferences. For more information, refer to Security Deposit Interest Options (System Preferences) .

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Check Scan Powered by Orion AI</title>
+  <style>
+    body { color: #202428; font-family: Arial, Helvetica, sans-serif; line-height: 1.5; margin: 0; background: #f7f8fa; }
+    main { box-sizing: border-box; max-width: 980px; margin: 0 auto; padding: 32px 24px 56px; background: #fff; min-height: 100vh; }
+    .source { color: #5d6873; font-size: 13px; margin: 0 0 24px; overflow-wrap: anywhere; }
+    h1, h2, h3, h4 { color: #13314c; line-height: 1.2; }
+    img { max-width: 100%; height: auto; }
+    table { border-collapse: collapse; max-width: 100%; overflow-x: auto; }
+    th, td { border: 1px solid #d7dde3; padding: 6px 8px; vertical-align: top; }
+    th { background: #eef3f7; }
+    code, pre { background: #f1f3f5; border-radius: 4px; }
+    pre { overflow-x: auto; padding: 12px; }
+    a { color: #006da8; }
+  </style>
+</head>
+<body>
+<main>
+  <p class="source">Source: <a href="https://rmxhelp.rentmanager.com/Topics/Express/Financial/Checks/Orion-Smart-Check-Scan.htm">https://rmxhelp.rentmanager.com/Topics/Express/Financial/Checks/Orion-Smart-Check-Scan.htm</a></p>
+
+                                                        <h1 id="SmartCheckScanPoweredbyOrionAI" data-magellan-target="SmartCheckScanPoweredbyOrionAI"><a name="aanchor1583"></a>
+                                                            <a name="kanchor1578"></a><a name="H1"></a>Smart Check Scan Powered by <span class="mc-variable Products.Orion variable">Orion AI</span></h1>
+                                                        <p>The Smart Check&#160;Scan—powered by <span class="mc-variable Products.Orion variable">Orion AI</span>—is a powerful tool that reads and validates check data before it reaches the ledger. This feature reads written and numeric amounts, flags discrepancies, and helps identify the correct information when it is unclear. Instead of relying on manual review, Smart Check Scan catches errors and provides clear, actionable insights as checks are scanned and processed. Checks scanned in batches load progressively and display validation status in real time. Additionally, this feature can automatically match the tenant, prospect, vendor, and owner to which the check is applied. For more information on scanning checks, refer to <a href="Checks-Scan-Tenant-Prospect.html" class="MCXref xref">Scan Tenant/Prospect Checks</a> and <a href="Checks-Scan-Vendor-Owner.html" class="MCXref xref">Scan Vendor/Owner Checks</a>.</p>
+                                                        <div class="info">
+                                                            <p class="label1">More Information</p>
+                                                            <p>This feature is licensed and must be purchased separately. For more information, contact your sales representative at <span class="mc-variable LCS.Sales-Email variable">sales@rentmanager.com</span>.</p>
+                                                        </div>
+                                                        <h2 id="CatchCheckScanningDiscrepancieswithOrionAI" data-magellan-target="CatchCheckScanningDiscrepancieswithOrionAI"><a name="H2_1"></a>Catch Check Scanning Discrepancies with <span class="mc-variable Products.Orion variable">Orion AI</span></h2>
+                                                        <p>When scanning a check, Smart Check Scan automatically reviews for discrepancies. If there is a discrepancy, such as the numeric and the written amounts of the check do not match, <span class="mc-variable Products.Orion variable">Orion AI</span> flags the error. The batch of scanned checks can be posted only if the user has the privileges to override the discrepancy. Without the override privilege, the check with the discrepancy must be removed before the batch can be processed, helping to maintain your financial data's integrity and reduce mistakes.</p>
+                                                        <div class="prefs">
+                                                            <p class="label1">Related Preferences</p>
+                                                            <p>If <span class="Field">Auto fill tenant balance when check scanner does not read amount</span> is enabled in system preferences, a scanned check’s <span class="Field">Amount</span> is automatically set to the account’s full balance when the scanner fails to read the written (non numeric) amount from the check's dollar line. If the check scanner successfully reads the written (non-numeric) amount from check, the amount read by the scanner is automatically entered in the <span class="Field">Amount</span> field. For more information, refer to <a href="../../System/System-Preferences/Check-Scanning.html" class="MCXref xref">Check Scanning (System Preferences)</a>.</p>
+                                                        </div>
+                                                        <p>
+                                                            <img src="../../../../assets/Resources/Images/PNGs/orion-smart-check-scan-error-numeric-written-amounts-1.png" alt="The Scan Tenant/Prospect Checks page displays a scanned check with a discrepancy between the numeric and written amounts." class="lightbox" />
+                                                        </p>
+                                                        <h2 id="MatchScannedCheckstoRentManagerEntityAccounts" data-magellan-target="MatchScannedCheckstoRentManagerEntityAccounts"><a name="H2_2"></a>Match Scanned Checks to <span class="mc-variable Products.RM variable">Rent Manager</span> Entity Accounts</h2>
+                                                        <p>Smart Check Scan can recognize the name on the scanned check and search your <span class="mc-variable Products.RM variable">Rent Manager</span> database for a matching account (tenant, prospect, vendor, or owner). If a single match is found with a high confidence score, the payer field is automatically populated with the matched account. </p>
+                                                        <p>Once an account has been matched, <span class="mc-variable Products.RM variable">Rent Manager</span> remembers the associated routing and account numbers and will match to that account whenever that routing and account number combination is scanned in the future. If the account and routing numbers do not have a matched account, <span class="mc-variable Products.RM variable">Rent Manager</span> examines the check's payer name and payer address and locates an account with matching information. If multiple accounts are identified with high confidence of possible matches, the <span class="Window">Account Matches</span> pop-up displays, where you can select the account to use from the drop-down list.</p>
+                                                        <p>
+                                                            <img src="../../../../assets/Resources/Images/PNGs/orion-smart-check-scan-tenant-match.png" alt="The Scan Tenant/Prospect Checks page displays a matched tenant account to the payer of the check." class="lightbox" />
+                                                        </p>
+                                                    
+</main>
+</body>
+</html>

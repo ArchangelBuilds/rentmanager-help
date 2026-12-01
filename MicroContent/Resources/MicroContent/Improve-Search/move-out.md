@@ -21,8 +21,10 @@ The Move Out wizard is designed to help you easily move a tenant out of an assoc
  Privilege
  Column
 
- Properties/Units
+ Properties / Units
+
  Make ready process
+
  Add, View
 
  For more information, refer to Control User Access .
@@ -37,8 +39,10 @@ The Move Out wizard is designed to help you easily move a tenant out of an assoc
  Privilege
  Column
 
- Properties/Units
+ Properties / Units
+
  Unit status types
+
  Add, View
 
  For more information, refer to Control User Access .
@@ -53,8 +57,10 @@ The Move Out wizard is designed to help you easily move a tenant out of an assoc
  Privilege
  Column
 
- Asset Management
+ Asset Management
+
  Asset Statuses
+
  Add, View
 
  For more information, refer to Control User Access .
@@ -69,8 +75,10 @@ The Move Out wizard is designed to help you easily move a tenant out of an assoc
  Privilege
  Column
 
- Tenants/Prospects
+ Tenants / Prospects
+
  Tenants
+
  View, Edit
 
  For more information, refer to Control User Access .
@@ -116,7 +124,7 @@ If the tenant is a commercial tenant, Is Company is checked by default.
 
  Home
 
- If the tenant is moving out of a property with a Property Type of Manufactured Housing , you can use the Home tile to update the asset's status. The Home tile simplifies recording if the home was moved and the date the home is to be removed. This tile displays for leases on units with rentable home assets if the home asset is still located on the unit as of the selected Move Out Date . For leases of home assets themselves, this tile always displays once a Move Out Date is selected.
+ If the tenant is moving out of a property with a Property Type of Manufactured Housing , you can use the Home tile to update the asset's status. The Home tile simplifies recording if the home was moved and the date the home is to be removed. This tile displays for leases on units with rentable home assets if the home asset is still located on the unit as of the selected Move Out Date . For leases of home assets themselves, this tile always displays once a Move Out Date is selected. If there are multiple home-type assets located on the unit as of the selected Move Out Date , each asset displays as its own subsection in this tile, allowing you to update either the Homeowner Status or Location End Date of each asset.
 
  The following fields are available on this tile:
 

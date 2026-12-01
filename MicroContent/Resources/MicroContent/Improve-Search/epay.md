@@ -150,6 +150,7 @@ The Merchant Information and General sections display.
  ePay
 
  Set up ePay Password
+
  Enabled
 
  For more information, refer to Control User Access .
@@ -219,7 +220,7 @@ The ePay account information is saved to the property.
 
  Apply Now allows prospective tenants to submit an online application and automates the process of receiving rental applications, collecting application fees through ePay , and screening prospects.
 
- For more information, refer to Tenant Web Access Apply Now ePay (System Web Preferences) .
+ For more information, refer to Default Application Settings (Pop-Up) .
 
  Deposits
 

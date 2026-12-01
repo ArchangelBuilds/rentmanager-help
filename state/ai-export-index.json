@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-01T12:50:11.152Z",
+  "generatedAt": "2026-12-01T19:23:23.998Z",
   "updatedBy": "rolando@archangelinvestments.com",
   "parentFolder": {
     "id": "1KpRbuxinA1h9MQz5NcMqwv_0I8vf2ISD",
@@ -20,14 +20,14 @@
     "webViewLink": "https://drive.google.com/drive/folders/1UfMpR3jiTElHORoXLZb0mlWuwvGknopO"
   },
   "counts": {
-    "topics": 2319,
+    "topics": 4570,
     "microcontent": 308,
-    "parts": 21
+    "parts": 41
   },
   "hashes": {
-    "markdown": "3151c8c3afe3ecec6f4ffb1e6f455682449552a21b4e28e27194d6b8e31bbd60",
-    "html": "0a3c402b04784129d92cbd834899e1752013485975b4fd57f8cf77f636f9f8c6",
-    "pdf": "82c510ea9e8cff33f83c38c8607a02fdd6e852c7c0abdcfe5fe4103acdca883c"
+    "markdown": "96441c6dfc7445547f7118dc9188c3cc72b7b23ea66e930cb17587a270d7608f",
+    "html": "a5b678bdb70ea2bd57e56ca8b5ea854c1b3c6ed4ca5e7a85327c023bb5b310f4",
+    "pdf": "13c004135ca8d79d650ae70dbdad8e76c117e50c85acc53e20f01974a03d0e5e"
   },
   "files": {
     "markdown": {
@@ -35,8 +35,8 @@
       "name": "rent-manager-help-complete.md",
       "mimeType": "text/markdown",
       "webContentLink": "https://drive.google.com/uc?id=17-UTVbmX3XcM0-kloAERqNjUzK568ir6&export=download",
-      "webViewLink": "https://drive.google.com/file/d/17-UTVbmX3XcM0-kloAERqNjUzK568ir6/view?usp=drivesdk",
-      "size": "12586982"
+      "webViewLink": "https://docs.google.com/document/d/17-UTVbmX3XcM0-kloAERqNjUzK568ir6/edit?usp=drivesdk&ouid=115720452632741444181&rtpof=true&sd=true",
+      "size": "24561681"
     },
     "html": {
       "id": "19ZjrADrafUwBqbLSGotUpofEJnOtDSy3",
@@ -44,7 +44,7 @@
       "mimeType": "text/html",
       "webContentLink": "https://drive.google.com/uc?id=19ZjrADrafUwBqbLSGotUpofEJnOtDSy3&export=download",
       "webViewLink": "https://drive.google.com/file/d/19ZjrADrafUwBqbLSGotUpofEJnOtDSy3/view?usp=drivesdk",
-      "size": "13994334"
+      "size": "27298606"
     },
     "pdf": {
       "id": "1VLp0OiAYlfFcJZULald6gSUa41KmR264",
@@ -52,7 +52,7 @@
       "mimeType": "application/pdf",
       "webContentLink": "https://drive.google.com/uc?id=1VLp0OiAYlfFcJZULald6gSUa41KmR264&export=download",
       "webViewLink": "https://drive.google.com/file/d/1VLp0OiAYlfFcJZULald6gSUa41KmR264/view?usp=drivesdk",
-      "size": "7967891"
+      "size": "15621731"
     },
     "indexDoc": {
       "id": "1CmW7eY494HV1w3der9gqtZwb7jdQXyt5NprncTbg_lE",
@@ -68,15 +68,15 @@
       "name": "Rent Manager Help Complete Export - Part 01",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1aNthFoqg0Eky3Bb57QdsE2k6tfhZ_PNQbJePjqckeGw/edit?usp=drivesdk",
-      "size": "235746",
+      "size": "191571",
       "part": 1,
       "sourceBytes": {
-        "markdown": 592545,
-        "html": 676583
+        "markdown": 597836,
+        "html": 644237
       },
       "hashes": {
-        "markdown": "cde482a40b49f9195c17e188b737491c55343eb536afefe4d5cbeeff860a8439",
-        "html": "5b6e54a725d3f037441c202afb0336093648a0bb0fa3b3b518c24f91ed18e3d2"
+        "markdown": "cf95782b9ac8c71e1ad69af28da424639065afc31f6e2f67ae2e55ade6d68ff9",
+        "html": "3f414d123a33926bff526d8df9a356bc7c2e88ec999d7806bf03ed31e805a19b"
       },
       "uploadStatus": "updated"
     },
@@ -85,15 +85,15 @@
       "name": "Rent Manager Help Complete Export - Part 02",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1UNymzOm6SbAJ9B92hP39y9fjoMdkwReRcta43Q7_oyQ/edit?usp=drivesdk",
-      "size": "236334",
+      "size": "191898",
       "part": 2,
       "sourceBytes": {
-        "markdown": 597985,
-        "html": 678471
+        "markdown": 599005,
+        "html": 656841
       },
       "hashes": {
-        "markdown": "549ffe6b20dc9dfc655f0154e7381245c2f462ccdbcb3427bbfeaf97e05e3116",
-        "html": "925c58f750e62974aecff34dbfd80d97a8ad8fb167099f2dff2721032735a1ff"
+        "markdown": "640828d6410eb65e0dacdf0007a2acea2f43151f71722d5b7e8d62d87a40fdcc",
+        "html": "f93fd4c04adfe38fcecc3b31e29bee1e08772b82832f2f639bbf47783d0544a7"
       },
       "uploadStatus": "updated"
     },
@@ -102,15 +102,15 @@
       "name": "Rent Manager Help Complete Export - Part 03",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1chUYc_TsvNHFwy1KhMsf3LjZOkDDejvyixSfeEXmdUg/edit?usp=drivesdk",
-      "size": "230859",
+      "size": "189000",
       "part": 3,
       "sourceBytes": {
-        "markdown": 600508,
-        "html": 673051
+        "markdown": 599735,
+        "html": 670500
       },
       "hashes": {
-        "markdown": "b00aee906496276434d15c5371fcfb10baaf111903f88e461c0128dfeb0e9753",
-        "html": "4045ba35563c310eb07501967043dd96a63955656ed1aab6bff9e4c97aadcae8"
+        "markdown": "82fc49ce56da6e243b748c24ca3ba4b323d64edf32b48be652057c54e742ca99",
+        "html": "c806ea60c155dfe04c37ad924ab71c9f6f39af79178d68873f3db991c8de7a0c"
       },
       "uploadStatus": "updated"
     },
@@ -119,15 +119,15 @@
       "name": "Rent Manager Help Complete Export - Part 04",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1ULabnaQ1dywglY1YNd4AqlQqymohEd0KBTIJ6BDI_1g/edit?usp=drivesdk",
-      "size": "222522",
+      "size": "182130",
       "part": 4,
       "sourceBytes": {
-        "markdown": 596892,
-        "html": 669769
+        "markdown": 597100,
+        "html": 666037
       },
       "hashes": {
-        "markdown": "f1b29d60caeb0c525ec27826213ac9f485a8d7c85b007d4dd79142a42ae7185a",
-        "html": "4734f0d677246dbe57cd8a29686a29ce40803b720474478ef81bd1cc0e750979"
+        "markdown": "a9fc1e8b45bb03a9cd356063b226292491350c70b4e41d26d479c7f9a282cde8",
+        "html": "b905fc07398d6cf32767b174dc644ab26d4aa025ddccf83a5d37a1bc85ee0aea"
       },
       "uploadStatus": "updated"
     },
@@ -136,15 +136,15 @@
       "name": "Rent Manager Help Complete Export - Part 05",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/15GedCMKAjv37-T7jBILMP594CVcp5qrcVrYBcsM-Pv8/edit?usp=drivesdk",
-      "size": "231291",
+      "size": "190304",
       "part": 5,
       "sourceBytes": {
-        "markdown": 598043,
-        "html": 665452
+        "markdown": 594926,
+        "html": 660950
       },
       "hashes": {
-        "markdown": "db855d5c5eb9dcfa0b27c9e835b0e178f4e86ce303736f6ee3e9699eb639e5fb",
-        "html": "47f9d087d3a55761bd86ba3d15ae2c854fa1c346de27eadc2dbee2d57e837094"
+        "markdown": "c04ca5f253a87c2992bd5611a5b0a3d712419697c0b87def865dfcc4c15aa3bc",
+        "html": "fbc2c2e938e458aa8ccea2142c7069480c687a5dfa6cc185c0e05e09075ac1dc"
       },
       "uploadStatus": "updated"
     },
@@ -153,15 +153,15 @@
       "name": "Rent Manager Help Complete Export - Part 06",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1qiXlnEpbQJ1nJdBzx196SmEcOl4EC2BkynROD4LTGzg/edit?usp=drivesdk",
-      "size": "233398",
+      "size": "187089",
       "part": 6,
       "sourceBytes": {
-        "markdown": 598498,
-        "html": 661818
+        "markdown": 597478,
+        "html": 665304
       },
       "hashes": {
-        "markdown": "1e5867c2bfc5510776408fab973aee2c2ff61413009c7b004d34547b206f82dc",
-        "html": "d2ae6604ef6b8e20a351d7994bc673e08fda8bc1537eefae52b7fbde1fd3c697"
+        "markdown": "3e87d8ef522b0b0887fb301f742df8d1b5982aa3df76a58dc566ff0a8a66abe0",
+        "html": "902f781ce488b557aef25060da293067537fe014cc235ce5c6f98c9e062f45a8"
       },
       "uploadStatus": "updated"
     },
@@ -170,15 +170,15 @@
       "name": "Rent Manager Help Complete Export - Part 07",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1CIR0K_TcHpROs3l3OhDsk8XjQfXFCB52mOS6B2YIa_M/edit?usp=drivesdk",
-      "size": "221767",
+      "size": "175790",
       "part": 7,
       "sourceBytes": {
-        "markdown": 583888,
-        "html": 641809
+        "markdown": 595859,
+        "html": 662959
       },
       "hashes": {
-        "markdown": "d63c7e64daf37d2a95e4136c4a6fbfa48b5f481c54787bf779a59fb6a6cf4707",
-        "html": "df1f72c46e7fd8532003e068fe48c76038dfb9e984142fcf8d38f1b51dda9e33"
+        "markdown": "4dce32e9ec7c3d2512aca9844f5f3e82ada7703963be864afbf407fd2f760c0f",
+        "html": "f820d774760fafaca21b8c221c3c23af2c95cde3ee6f2ca9622062d69213efd9"
       },
       "uploadStatus": "updated"
     },
@@ -187,15 +187,15 @@
       "name": "Rent Manager Help Complete Export - Part 08",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/198dlasTG1zGHvp0-flPYiJ_RVn8c9N8gYUFYKJ3haLo/edit?usp=drivesdk",
-      "size": "206484",
+      "size": "164813",
       "part": 8,
       "sourceBytes": {
-        "markdown": 587394,
-        "html": 648697
+        "markdown": 600432,
+        "html": 666557
       },
       "hashes": {
-        "markdown": "c0063e6e1511dbf8cf2d15ff621d968f88ae09b702a1e3c8211bb9314941daa9",
-        "html": "04fdce20dfe79b89ab02fa567266b294b20bfc5b2f1faf3b497a1ae14cecac8b"
+        "markdown": "e7ca58263f8db0acfb9c03f0ee2dc2fade5c728b936bf908bc27874a5570d8d2",
+        "html": "fc7d7cb050b3363c5c7b79513481ca5d636f93aad0ee4f8866f2e348f131a32a"
       },
       "uploadStatus": "updated"
     },
@@ -204,15 +204,15 @@
       "name": "Rent Manager Help Complete Export - Part 09",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1dp_D0trHjXgq75KAEoJzHvICrQac4WoLxu2Njl7z3xs/edit?usp=drivesdk",
-      "size": "176487",
+      "size": "135388",
       "part": 9,
       "sourceBytes": {
-        "markdown": 592006,
-        "html": 647680
+        "markdown": 599309,
+        "html": 656580
       },
       "hashes": {
-        "markdown": "f34a42ec5925b8d7eecd3c1410740d134c6339e619c41b0de600415d05c1dcea",
-        "html": "38d099e8e9a1784b1ea445507caaa561a60ad3d4e33ae5daa058e6035f0faa0b"
+        "markdown": "420af34902a4deb5f9e886f92355f8f18c43e9b8bb28dd702d1d0216b0191230",
+        "html": "a821b8e6182f7cc16087f65381fb97a8f1f16378be4db4432343432303c1bfee"
       },
       "uploadStatus": "updated"
     },
@@ -221,15 +221,15 @@
       "name": "Rent Manager Help Complete Export - Part 10",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1Dkm9yVHlG4Q_EFOTFhZBGVW5jfYTiCxERN4SrZfnjN0/edit?usp=drivesdk",
-      "size": "126725",
+      "size": "82950",
       "part": 10,
       "sourceBytes": {
-        "markdown": 599709,
-        "html": 646546
+        "markdown": 600527,
+        "html": 673488
       },
       "hashes": {
-        "markdown": "15817028599b8a10bb7922eff919b0e757b00b7e2e66f0cad8304d201cddb647",
-        "html": "b765e6175eee5832bc44bb8db098d5d16d7133a93cc646748d98492e288f1e2e"
+        "markdown": "cb3dbe16c618dd9060f0106af4b52c067e73babf2fa9b577959c4abe024db34b",
+        "html": "af08f29a899020b51941752064736b978e5029bce68503fa2ced52ce5c2cf035"
       },
       "uploadStatus": "updated"
     },
@@ -238,15 +238,15 @@
       "name": "Rent Manager Help Complete Export - Part 11",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/11qdfUxJOBc7IlYRIuZS6shThjGakhboGL9qoUkkufG0/edit?usp=drivesdk",
-      "size": "209918",
+      "size": "165031",
       "part": 11,
       "sourceBytes": {
-        "markdown": 594156,
-        "html": 668907
+        "markdown": 597784,
+        "html": 664442
       },
       "hashes": {
-        "markdown": "1dd958bbc3cec1fa184f27f4a8e6145aa48e7e8826b9446c2be516e7f5086a2d",
-        "html": "621fdbd531a2c753e9b1fe0f4f96b557035cc04840b81e37903b9c977beafc30"
+        "markdown": "7806555b0fe90ed8cd6ba3ae1a9678220cebcd1eedf28788a2ef4497a0f57f4a",
+        "html": "daf7814d6c6d73a357b11c5c4dca6290a20029e12d85b7f7863d322ea155f351"
       },
       "uploadStatus": "updated"
     },
@@ -255,15 +255,15 @@
       "name": "Rent Manager Help Complete Export - Part 12",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/109nuJBK_BYCOaXE6yfgaQDSMeskuEynbd1M9E-wt8a4/edit?usp=drivesdk",
-      "size": "177252",
+      "size": "134390",
       "part": 12,
       "sourceBytes": {
-        "markdown": 595326,
-        "html": 654547
+        "markdown": 593529,
+        "html": 656215
       },
       "hashes": {
-        "markdown": "0a13a981b8e5b5d6a1db09cb706cfabe28ab4d698972d632d04687b776e1cf0f",
-        "html": "ea440c92b8079b1cf7f36ebeb7531c1357c662b1cb8bd1ea54ae76f1ca531d3a"
+        "markdown": "11ba6cbb291c7f6b347e8d5fcc384e820f95088ef3dacd2abdbcc5b3d522f862",
+        "html": "05a6106555bc0ec05de6b88b5425015ac97058692baf6d3faeed5b917c3de2b9"
       },
       "uploadStatus": "updated"
     },
@@ -272,15 +272,15 @@
       "name": "Rent Manager Help Complete Export - Part 13",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1Z41lxhSiSVY_upTVxx-tiR6Qeag0i1is00mYnEhoIlM/edit?usp=drivesdk",
-      "size": "225497",
+      "size": "174000",
       "part": 13,
       "sourceBytes": {
-        "markdown": 579362,
-        "html": 644640
+        "markdown": 596864,
+        "html": 663829
       },
       "hashes": {
-        "markdown": "012f3e6885aaa9b248fd6fe3c63c6c6955e6dead196fd6ecb90f07e84eb61697",
-        "html": "6fb63deaa0a290f7dc5cb913706295d197e3cf472f6b6165a524adaf0eec6316"
+        "markdown": "5d9dc663a360dd55acfe2d71d1ce03b76ec738e85393e66377379abe8f6d3aa6",
+        "html": "cfb0ead69945b89434b4c3e0b09d555b21ba5cc62f0a57cc2f573c5217593486"
       },
       "uploadStatus": "updated"
     },
@@ -289,15 +289,15 @@
       "name": "Rent Manager Help Complete Export - Part 14",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1wP_ViJaURkOfafA3jPd2j2RXSulis84gk58pRYb2CWI/edit?usp=drivesdk",
-      "size": "193016",
+      "size": "151181",
       "part": 14,
       "sourceBytes": {
-        "markdown": 596274,
-        "html": 656772
+        "markdown": 599304,
+        "html": 664402
       },
       "hashes": {
-        "markdown": "5c273384d907fa6062b7b525b5085482407d1beeb9c6e27fdd156a234d87bfca",
-        "html": "5e550dd19bceac5edb59956a7922761277237d3d09d8396ff98fe2c7200cbeee"
+        "markdown": "c99149c2f8c9084413c1b7e5dbd9edc49cfe5ad716a9f7eec0ef9ee231c28340",
+        "html": "4388bb47a92a38f5336c216800436e919397aafecfe778b7031622971193e8b4"
       },
       "uploadStatus": "updated"
     },
@@ -306,15 +306,15 @@
       "name": "Rent Manager Help Complete Export - Part 15",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1JxELublX1eECVL-JiCZx1f7m58N9RI7rXtmC0HGpJFw/edit?usp=drivesdk",
-      "size": "189204",
+      "size": "148370",
       "part": 15,
       "sourceBytes": {
-        "markdown": 599326,
-        "html": 665857
+        "markdown": 599524,
+        "html": 667715
       },
       "hashes": {
-        "markdown": "192e86d586fd7da717853b1592377e7fa3f664b2f99f23110fa7ebf6d6ac1266",
-        "html": "401ff3574d337f00892dbc503513a58b0eb3d6abebbfcf7caf59f4d0bd5df45d"
+        "markdown": "520f6cfb6c814981deb924fdee25414648ba73d6870f7bb486028026b6e0b57d",
+        "html": "8ec77a287e478037b00ad86b3a2827df5be795b48a61f601bfa48fa88659a082"
       },
       "uploadStatus": "updated"
     },
@@ -323,15 +323,15 @@
       "name": "Rent Manager Help Complete Export - Part 16",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1wITlxlYgqTsvM4DI0HIfA-HLmp4l-O6L2WIGEsDu2qo/edit?usp=drivesdk",
-      "size": "181024",
+      "size": "139073",
       "part": 16,
       "sourceBytes": {
-        "markdown": 595967,
-        "html": 658363
+        "markdown": 599971,
+        "html": 671930
       },
       "hashes": {
-        "markdown": "3100ce4c6b8d35187a810a13765d61e66509ea3d49d972e6a78d97d76b280785",
-        "html": "3d6d73796f777472b79479e2da4873bba209ffce45c641aaa88da3d4895bf6c1"
+        "markdown": "4693da7a8e76b0fde3735c84e8d664d44becb6b33a5e4e0fdd13656e3f5fa441",
+        "html": "65b5fd6ed0c8952c9b84a60149d8ee5ced38754157705147a8ba5a6f3d7baf37"
       },
       "uploadStatus": "updated"
     },
@@ -340,15 +340,15 @@
       "name": "Rent Manager Help Complete Export - Part 17",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/15ezcbDcpn8z85aziJHmVVCJGvRdewfxHcmHZ_k1CoXE/edit?usp=drivesdk",
-      "size": "200297",
+      "size": "156049",
       "part": 17,
       "sourceBytes": {
-        "markdown": 599951,
-        "html": 667545
+        "markdown": 588374,
+        "html": 660962
       },
       "hashes": {
-        "markdown": "70d3e8cbdb1371bf16b33fec19f36b683352c687e131910cca5256b8acdf4b5e",
-        "html": "0920eaf5a7c292dad2a0b43580badd555fee801f6e3844bace39bef16750a257"
+        "markdown": "2c94b92accac8640ba1e93d6417e3a0946f18eebbe86568f4774338bf72935a5",
+        "html": "d314c0968f97ee6284fc407a7d64ec1936b75b737261216be22a8394ce9a2993"
       },
       "uploadStatus": "updated"
     },
@@ -357,15 +357,15 @@
       "name": "Rent Manager Help Complete Export - Part 18",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/16SETDFif-J3C-2JDJavmKsGiUxHI3AmtLyDh2P0mozg/edit?usp=drivesdk",
-      "size": "178307",
+      "size": "136127",
       "part": 18,
       "sourceBytes": {
-        "markdown": 597730,
-        "html": 666861
+        "markdown": 595018,
+        "html": 668677
       },
       "hashes": {
-        "markdown": "c43c65239b6a432a5c00c04ef62eae5029c1a86021abf766f4f769ce015f787d",
-        "html": "3206452293f265c0735cd1aaf522265760657ac7edf9ef3c9cafbf4fd3021639"
+        "markdown": "fe87410ccf10001bc6d934342405698de5692f01d392f87ea5f5d03327a419c6",
+        "html": "793b2814ec5c39051c3f88ce881bb31988eb79a8bd0976b8f65f179ae3fcc7c8"
       },
       "uploadStatus": "updated"
     },
@@ -374,15 +374,15 @@
       "name": "Rent Manager Help Complete Export - Part 19",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1QGjdycKXxCUXpDGXb9o-PwE1MER-aWI8uEKNvPIK8zk/edit?usp=drivesdk",
-      "size": "227431",
+      "size": "180134",
       "part": 19,
       "sourceBytes": {
-        "markdown": 598515,
-        "html": 667238
+        "markdown": 598365,
+        "html": 667915
       },
       "hashes": {
-        "markdown": "9707aa16ffb7cb146a798bc6afed0af25510e61a1eb76e9cf76ccdd227f8de58",
-        "html": "929755f21c5db338d8219b3ddc3fc417bcc0b234241d7c0fbb17247fb26a3072"
+        "markdown": "badd853176c2b267ff8cd77b21cea116de13618ce021ec1881c7eace27a56284",
+        "html": "9cea516db036b46e4619b555fd1018616b5a09fcb327f6b0b89dd348e6f1b8a7"
       },
       "uploadStatus": "updated"
     },
@@ -391,15 +391,15 @@
       "name": "Rent Manager Help Complete Export - Part 20",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1zY8dvVkJNqmXcSi5H7imoOjvf08NX_Ur44S63SE1n9c/edit?usp=drivesdk",
-      "size": "227129",
+      "size": "181742",
       "part": 20,
       "sourceBytes": {
-        "markdown": 593799,
-        "html": 655175
+        "markdown": 592423,
+        "html": 661195
       },
       "hashes": {
-        "markdown": "142eddc44f93636b001bebe38f0b9a753d55da21442e6ba6f6c386236d40c227",
-        "html": "be20d154ae7500e7dff202eefb6f7b6971a3888689398730a39a792b55e2718b"
+        "markdown": "d274912b05be2ed48fc41cd8f9a93db8867c93cd91ecc29d0c7a2eaacdd07273",
+        "html": "75712b37ced0ea6ea41f258dc11d1e67b42a22ac77b317bb012d1fe6304f61b0"
       },
       "uploadStatus": "updated"
     },
@@ -408,21 +408,361 @@
       "name": "Rent Manager Help Complete Export - Part 21",
       "mimeType": "application/vnd.google-apps.document",
       "webViewLink": "https://docs.google.com/document/d/1ZVuDLN2sxDsrRFgEtgwBweG3eY1OakIAPW3Wsl7SzDM/edit?usp=drivesdk",
-      "size": "218739",
+      "size": "194224",
       "part": 21,
       "sourceBytes": {
-        "markdown": 600447,
-        "html": 689184
+        "markdown": 600296,
+        "html": 675945
       },
       "hashes": {
-        "markdown": "d3ea53cb65a7b81ca10fb41bdfd03569fca84a8bc3beb97b50c119b19c3ad61f",
-        "html": "a910d424d0f5216cd1023fafb86ef6283c4a3e28abca608fa0716bf9b0a60b09"
+        "markdown": "ef20ca283f4a84eda6f388754729063e3424a0c0deca3d29b0b4b10d695d81e3",
+        "html": "b9c764fd5eaf327489e0888e7e379dd71f5d5ac3315dc197015afdfb180f0202"
       },
       "uploadStatus": "updated"
+    },
+    {
+      "id": "182tbiItVDFwM1TH-0KPisaGljwUfGbBxWqDKvKPExmw",
+      "name": "Rent Manager Help Complete Export - Part 22",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/182tbiItVDFwM1TH-0KPisaGljwUfGbBxWqDKvKPExmw/edit?usp=drivesdk",
+      "size": "1",
+      "part": 22,
+      "sourceBytes": {
+        "markdown": 595220,
+        "html": 678319
+      },
+      "hashes": {
+        "markdown": "e844a7427186b21b1c7978b98339fc7f2d2b90d08c52650793314d9b253d2d09",
+        "html": "5e27208a39e743d99f818588312c36eb0c44792a0934afc353c472f14b23ed53"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1B5gGr3xFq1tVWoXiAvoxNfPy5nV_Hj85HOslO9YJspk",
+      "name": "Rent Manager Help Complete Export - Part 23",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1B5gGr3xFq1tVWoXiAvoxNfPy5nV_Hj85HOslO9YJspk/edit?usp=drivesdk",
+      "size": "1",
+      "part": 23,
+      "sourceBytes": {
+        "markdown": 599375,
+        "html": 677175
+      },
+      "hashes": {
+        "markdown": "702551e787200e73377273c068cd8a209759b30c79cd6aadef6b07f2696e0115",
+        "html": "e0ec5f3ecf6b3031e50be5740656a80d4fd89cb7bdcaba3dd9984ceed99736bc"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "12RjgmtZ1O7u4DCC-KAz1BLGQcqzQzRCp1JiGgciMYx8",
+      "name": "Rent Manager Help Complete Export - Part 24",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/12RjgmtZ1O7u4DCC-KAz1BLGQcqzQzRCp1JiGgciMYx8/edit?usp=drivesdk",
+      "size": "1",
+      "part": 24,
+      "sourceBytes": {
+        "markdown": 599004,
+        "html": 666401
+      },
+      "hashes": {
+        "markdown": "92c4543e3f2cd62eda53e65f944e69146af6eeb12874be7304b8403df6c2f329",
+        "html": "2748db0ee9cf99de80ed1bd7c3c3e665a5e116c0eed72b445ad08191e4b6a4c4"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1VXmTpmAkS_EHv0o9pG1M09NTHTTt1Nhdr_6EcPUfIRQ",
+      "name": "Rent Manager Help Complete Export - Part 25",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1VXmTpmAkS_EHv0o9pG1M09NTHTTt1Nhdr_6EcPUfIRQ/edit?usp=drivesdk",
+      "size": "1",
+      "part": 25,
+      "sourceBytes": {
+        "markdown": 598860,
+        "html": 674807
+      },
+      "hashes": {
+        "markdown": "557e4df92900cb90fa5debf2afe59764d0c17f31ea324b3ba30768a1952164f3",
+        "html": "2982808aff1dc8400411d219624cf8ba1c525e6a0fd3d9a7e48537c64f921bac"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1y32fdkv79-r8TNhcrWAnq3MHIjDLOVUC5fcdMJADXls",
+      "name": "Rent Manager Help Complete Export - Part 26",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1y32fdkv79-r8TNhcrWAnq3MHIjDLOVUC5fcdMJADXls/edit?usp=drivesdk",
+      "size": "1",
+      "part": 26,
+      "sourceBytes": {
+        "markdown": 593482,
+        "html": 658562
+      },
+      "hashes": {
+        "markdown": "dd8da6478de94f21137210be62229e4dc73dd4004ed757c67c44133e94b9c16e",
+        "html": "15d8132c60636c52b95eb7b1f447cdd8750fb93dd4a49a28002d978ca6fc61b8"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1YWvnbhlQsZbwCXESxAjlllqwDX96BYU6nzociNqiwZ0",
+      "name": "Rent Manager Help Complete Export - Part 27",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1YWvnbhlQsZbwCXESxAjlllqwDX96BYU6nzociNqiwZ0/edit?usp=drivesdk",
+      "size": "1",
+      "part": 27,
+      "sourceBytes": {
+        "markdown": 598707,
+        "html": 656948
+      },
+      "hashes": {
+        "markdown": "bc650fe17c0a30dc71797d454ab237af7a44db15d252d449da88d8116dfb204d",
+        "html": "cb6c5829ee98c48f8a6d6fe69476cacb9c72b11b911e3f8d738815682093379d"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1ijvozJoMeU7XC87y517z8vPqrML4fYtIBciGgg5fBIw",
+      "name": "Rent Manager Help Complete Export - Part 28",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1ijvozJoMeU7XC87y517z8vPqrML4fYtIBciGgg5fBIw/edit?usp=drivesdk",
+      "size": "1",
+      "part": 28,
+      "sourceBytes": {
+        "markdown": 596325,
+        "html": 657141
+      },
+      "hashes": {
+        "markdown": "65377bb925f0a8143fc6f827c0af1d68f1f7da8bfadba0f49c609f951e7fa50f",
+        "html": "335571bdfe90756aab0de0267fa778673a19e3b88cbfaa7880d0eee13289839e"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1Gn-Sz5ELWxh2i5g8OEKKspOqsR4P0dF7YIYeiL8ijDE",
+      "name": "Rent Manager Help Complete Export - Part 29",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1Gn-Sz5ELWxh2i5g8OEKKspOqsR4P0dF7YIYeiL8ijDE/edit?usp=drivesdk",
+      "size": "1",
+      "part": 29,
+      "sourceBytes": {
+        "markdown": 596124,
+        "html": 661510
+      },
+      "hashes": {
+        "markdown": "54b284905af0c6e0a39aa8ce619a3a3c33ac69fff9e1c5ae579ff22ac4e667a3",
+        "html": "7f20b2c314377394c0b7a7972c7d725da423c2b626dc067d7c89d6b38d2e4d73"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1BZZX89i41PFE08WGss5KK-RTYtUtjeNGHD9jcl5ePzA",
+      "name": "Rent Manager Help Complete Export - Part 30",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1BZZX89i41PFE08WGss5KK-RTYtUtjeNGHD9jcl5ePzA/edit?usp=drivesdk",
+      "size": "1",
+      "part": 30,
+      "sourceBytes": {
+        "markdown": 587766,
+        "html": 633718
+      },
+      "hashes": {
+        "markdown": "d8d52f36e72142ac3887fc559969e1bcc4dfdba62eb1d8bdcab588a2fc117645",
+        "html": "cdcc14b1f464c5f7be1e13a3b4fd8b01396c15dd045fef03f7a551224c8c3dc6"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1ed3WGpG4bDEjoaHi3r_DP5iTdmg0olqxXdNGWjous70",
+      "name": "Rent Manager Help Complete Export - Part 31",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1ed3WGpG4bDEjoaHi3r_DP5iTdmg0olqxXdNGWjous70/edit?usp=drivesdk",
+      "size": "1",
+      "part": 31,
+      "sourceBytes": {
+        "markdown": 598576,
+        "html": 659477
+      },
+      "hashes": {
+        "markdown": "2e9530ad9404b5df16730bbc18e5fbe17888ab82f7962443a8b2a8fe232d1359",
+        "html": "b8ddfdeb937f03b2ff72d5e35a020da21f900c3eec7ad58408bbd5c18616e86e"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1lD9iLV6qCxXk6-WdY21a5_-1y8kEkF0HZI2A3E7WN88",
+      "name": "Rent Manager Help Complete Export - Part 32",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1lD9iLV6qCxXk6-WdY21a5_-1y8kEkF0HZI2A3E7WN88/edit?usp=drivesdk",
+      "size": "1",
+      "part": 32,
+      "sourceBytes": {
+        "markdown": 595649,
+        "html": 658901
+      },
+      "hashes": {
+        "markdown": "737a43a26583cfd5cae36b969e610aa021af0c4987b63969dfd10b91e006fda1",
+        "html": "8e698003902b8e8fac417bcaf1a104c04c2fab6be46ba18be4ed513029303839"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1NGZJ-Brexbpwm0zJIVlWSZn6uYdMOdRM3Y62jZMkqME",
+      "name": "Rent Manager Help Complete Export - Part 33",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1NGZJ-Brexbpwm0zJIVlWSZn6uYdMOdRM3Y62jZMkqME/edit?usp=drivesdk",
+      "size": "1",
+      "part": 33,
+      "sourceBytes": {
+        "markdown": 600169,
+        "html": 665334
+      },
+      "hashes": {
+        "markdown": "9c12c08b17ea61df0e629945895d120f8aca94d560cfabd9ff33aaa35f8f4439",
+        "html": "a6ff380de7c780fd6b5c32f44eeece0e42871f32724d9613759dbb5eb4f84640"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1ZsWWb7Z8dxWKMxuW5Q9fGETcb4a8pz8ndJBPNC90ebg",
+      "name": "Rent Manager Help Complete Export - Part 34",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1ZsWWb7Z8dxWKMxuW5Q9fGETcb4a8pz8ndJBPNC90ebg/edit?usp=drivesdk",
+      "size": "1",
+      "part": 34,
+      "sourceBytes": {
+        "markdown": 593447,
+        "html": 659376
+      },
+      "hashes": {
+        "markdown": "4a58819091b91d65e1618d8ba3a2c2f15ebbdb5913089b5462b695628e698683",
+        "html": "0a9338bc89c4d7c532b2940ac6f4edf1e6dee0d78d37b22830b8f29d1c3a3d9d"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1r6g8JWvjAThs4PZkRptSb8wTbBhOK_0l0iB7SuFCuJU",
+      "name": "Rent Manager Help Complete Export - Part 35",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1r6g8JWvjAThs4PZkRptSb8wTbBhOK_0l0iB7SuFCuJU/edit?usp=drivesdk",
+      "size": "1",
+      "part": 35,
+      "sourceBytes": {
+        "markdown": 599234,
+        "html": 663085
+      },
+      "hashes": {
+        "markdown": "9998ae7e9bc3aadbf22523726fd7d1b1478590adde7eb4d14e95f2c849e2d6c2",
+        "html": "464a8aa04b455095ca950f32c4bd0a8c988cd5a8c4f115cbb14db82bb5c5bcb6"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1Jhs44muH8kPWgL7XAZYEOp4oUY-GdyAfyf43fCa9hiw",
+      "name": "Rent Manager Help Complete Export - Part 36",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1Jhs44muH8kPWgL7XAZYEOp4oUY-GdyAfyf43fCa9hiw/edit?usp=drivesdk",
+      "size": "1",
+      "part": 36,
+      "sourceBytes": {
+        "markdown": 600718,
+        "html": 662997
+      },
+      "hashes": {
+        "markdown": "333f3e71df5b867d4b9bbe2cf155b6d3d200371b6e983a4559ead9cf6c3a0624",
+        "html": "8b67e0fdde1157c2ef61202a192ebb5c534d355c6c7621aa39faf13c09d13fd7"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1pvJR5EW6nkNRrC3_Mrclz-qJRkA5lYofdxCpRK3rM2U",
+      "name": "Rent Manager Help Complete Export - Part 37",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1pvJR5EW6nkNRrC3_Mrclz-qJRkA5lYofdxCpRK3rM2U/edit?usp=drivesdk",
+      "size": "1",
+      "part": 37,
+      "sourceBytes": {
+        "markdown": 597919,
+        "html": 664333
+      },
+      "hashes": {
+        "markdown": "43825b198394535c55dbfadb49ba1943a5f34400b49af375192da261d70377f2",
+        "html": "dd6b16dd3bdf60055d32def37a594b1f1e10252e91e690c5b50d9fafcfbd10b7"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1pmJjdBL1KssUH0mUpyzNuCUZSjuH8JSa-Cq9EOhKN5c",
+      "name": "Rent Manager Help Complete Export - Part 38",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1pmJjdBL1KssUH0mUpyzNuCUZSjuH8JSa-Cq9EOhKN5c/edit?usp=drivesdk",
+      "size": "1",
+      "part": 38,
+      "sourceBytes": {
+        "markdown": 600304,
+        "html": 667493
+      },
+      "hashes": {
+        "markdown": "c0aa111012271d25e039fa7507d0421fddd5496af854e84c98a6543c43b9ae4a",
+        "html": "533ce48e8aebed5b72208fd075981b3bfaaa4d4182495d43012a3ec8050f837c"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1eaacNjOMRfzR5yLx7U1cJci3fOZX-FTjD0rMTmcf2JE",
+      "name": "Rent Manager Help Complete Export - Part 39",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1eaacNjOMRfzR5yLx7U1cJci3fOZX-FTjD0rMTmcf2JE/edit?usp=drivesdk",
+      "size": "1",
+      "part": 39,
+      "sourceBytes": {
+        "markdown": 594293,
+        "html": 662252
+      },
+      "hashes": {
+        "markdown": "46d790a08cb6f31cafb6d9781ff7b4fd110ab7fb2166bd5629f018713c65852c",
+        "html": "2453e157984570965b17f26e0c2c115b15bc34aa0489dad4194ec25186d21b36"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1f1O4TjVFkZa38uUacBiRU4VSbsCvcjQWs99uTO9eZKQ",
+      "name": "Rent Manager Help Complete Export - Part 40",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1f1O4TjVFkZa38uUacBiRU4VSbsCvcjQWs99uTO9eZKQ/edit?usp=drivesdk",
+      "size": "1",
+      "part": 40,
+      "sourceBytes": {
+        "markdown": 596707,
+        "html": 669675
+      },
+      "hashes": {
+        "markdown": "0b3b56862a6a75d9b7e54911b7205408bee266a04d5925e9b9735f5e1c552a4b",
+        "html": "32b43a252226737efca44b469f91c8b035d84fa5a415b9a05309d16532959a55"
+      },
+      "uploadStatus": "created"
+    },
+    {
+      "id": "1axivSw5hI8ybHmXrC2qMDzLb-9RGlcOCrmX5iArAtUw",
+      "name": "Rent Manager Help Complete Export - Part 41",
+      "mimeType": "application/vnd.google-apps.document",
+      "webViewLink": "https://docs.google.com/document/d/1axivSw5hI8ybHmXrC2qMDzLb-9RGlcOCrmX5iArAtUw/edit?usp=drivesdk",
+      "size": "1",
+      "part": 41,
+      "sourceBytes": {
+        "markdown": 508084,
+        "html": 586528
+      },
+      "hashes": {
+        "markdown": "27bbb708978a10ac80621d347e242c28fa2cd0aedae08263749d0fa9ca1493fc",
+        "html": "40d1117702551bd8fe8eb546d3b0c69e7f363bebc1e4926ecfad908c38a48890"
+      },
+      "uploadStatus": "created"
     }
   ],
   "partUploads": {
-    "uploaded": 21,
+    "uploaded": 41,
     "skipped": 0,
     "trashed": 0
   },
